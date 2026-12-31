@@ -31,6 +31,10 @@ export const APP_ROOT_URL = detectAppRootUrl();
  */
 export function assetUrl(path?: string): string {
   if (!path) return '';
+  const localOriginMatch = path.match(/^https?:\/\/(?:localhost|127\.0\.0\.1)(?::\d+)?(\/.*)$/i);
+  if (localOriginMatch) {
+    path = localOriginMatch[1];
+  }
   if (
     path.startsWith('http://') ||
     path.startsWith('https://') ||
@@ -44,16 +48,25 @@ export function assetUrl(path?: string): string {
 }
 
 /**
- * Recursively rewrites `/images/...` and `/videos/...` strings inside the database payload
- * so dynamically loaded products, journey stages, factory gallery, and CMS media work on subpaths.
+ * Recursively rewrites `/images/...`, `/videos/...`, and `/uploads/...` strings (plus any
+ * accidentally saved `http://localhost:.../images/...` URLs) inside the database payload
+ * so dynamically loaded products, journey stages, factory gallery, and CMS media work everywhere.
  */
 export function normalizeAssetUrlsInData<T>(value: T): T {
   if (typeof value === 'string') {
+    const localMatch = value.match(
+      /^https?:\/\/(?:localhost|127\.0\.0\.1)(?::\d+)?(\/(?:images|videos|uploads)\/.*)$/i
+    );
+    if (localMatch) {
+      return assetUrl(localMatch[1]) as unknown as T;
+    }
     if (
       value.startsWith('/images/') ||
       value.startsWith('/videos/') ||
+      value.startsWith('/uploads/') ||
       value.startsWith('./images/') ||
-      value.startsWith('./videos/')
+      value.startsWith('./videos/') ||
+      value.startsWith('./uploads/')
     ) {
       return assetUrl(value) as unknown as T;
     }

@@ -734,7 +734,7 @@
       "primaryCta": "Explore the Collection",
       "secondaryCta": "Watch Village Documentary",
       "mediaType": "image",
-      "mediaUrl": "http://localhost:4000/images/village-dawn-harvest.jpg"
+      "mediaUrl": "//village-dawn-harvest.jpg"
     },
     "farmToTableVideo": {
       "eyebrow": "Mithila Heritage Film",
@@ -748,7 +748,7 @@
           "title": "Cultivation",
           "description": "How Makhana (Euryale ferox) is cultivated and grown naturally in freshwater ponds.",
           "overlayText": "01 · Born in Mithila’s Freshwater Ponds",
-          "imageUrl": "http://localhost:4000/images/journey-02-cultivation.jpg"
+          "imageUrl": "//journey-02-cultivation.jpg"
         },
         {
           "id": "sc-2",
@@ -756,7 +756,7 @@
           "title": "Harvesting",
           "description": "How farmers traditionally harvest submerged Makhana seeds from ponds at dawn.",
           "overlayText": "02 · Hand-Harvested by Skilled Pond Farmers",
-          "imageUrl": "http://localhost:4000/images/journey-03-harvesting.jpg"
+          "imageUrl": "//journey-03-harvesting.jpg"
         },
         {
           "id": "sc-3",
@@ -764,7 +764,7 @@
           "title": "Seed Collection",
           "description": "Separation, clean-water washing, and golden sun-drying of harvested seeds.",
           "overlayText": "03 · Cleaned & Sun-Dried in Natural Warmth",
-          "imageUrl": "http://localhost:4000/images/journey-04-cleaning-drying.jpg"
+          "imageUrl": "//journey-04-cleaning-drying.jpg"
         },
         {
           "id": "sc-4",
@@ -772,7 +772,7 @@
           "title": "Transportation to Factory",
           "description": "Direct, traceable transport of raw batch-tagged seeds from farms to our facility.",
           "overlayText": "04 · Direct Farm-to-Factory Transit",
-          "imageUrl": "http://localhost:4000/images/journey-05-transport.jpg"
+          "imageUrl": "//journey-05-transport.jpg"
         },
         {
           "id": "sc-5",
@@ -780,7 +780,7 @@
           "title": "Factory Processing",
           "description": "Precision cleaning, sorting, artisanal roasting, and traditional hand-popping.",
           "overlayText": "05 · Cleaned, Roasted & Traditionally Popped",
-          "imageUrl": "http://localhost:4000/images/journey-06-roasting-popping.jpg"
+          "imageUrl": "//journey-06-roasting-popping.jpg"
         },
         {
           "id": "sc-6",
@@ -788,7 +788,7 @@
           "title": "Quality Checking",
           "description": "Strict size grading (4–6 Suta+), texture check, and export hygiene inspection.",
           "overlayText": "06 · Triple-Inspected for Export Purity",
-          "imageUrl": "http://localhost:4000/images/journey-08-quality-grading.jpg"
+          "imageUrl": "//journey-08-quality-grading.jpg"
         },
         {
           "id": "sc-7",
@@ -796,7 +796,7 @@
           "title": "Packaging",
           "description": "Hygienic nitrogen-flushed sealing and preparation of retail & bulk finished packs.",
           "overlayText": "07 · Hygienically Sealed for Peak Crunch",
-          "imageUrl": "http://localhost:4000/images/journey-09-packaging-delivery.jpg"
+          "imageUrl": "//journey-09-packaging-delivery.jpg"
         },
         {
           "id": "sc-8",
@@ -804,7 +804,7 @@
           "title": "Delivery to Customers",
           "description": "How packaged Eatsnroots Makhana reaches distributors, retailers, and families worldwide.",
           "overlayText": "08 · Delivered from Our Roots to Your Table",
-          "imageUrl": "http://localhost:4000/images/about-farmers-portrait.jpg"
+          "imageUrl": "//about-farmers-portrait.jpg"
         }
       ]
     },
@@ -819,7 +819,7 @@
       "subtitle": "Direct factory supply for retailers, supermarkets, wholesalers, distributors, hotels, restaurants, and global food brands across India, UK, USA & Australia.",
       "moqHighlight": "MOQ starting from 50 kg · 4 Suta, 5 Suta & 6 Suta+ Export Grades · Custom Private-Label Packaging",
       "ctaLabel": "Explore Bulk Catalogue & Request Quote",
-      "imageUrl": "http://localhost:4000/images/product-bulk-sacks.jpg"
+      "imageUrl": "//product-bulk-sacks.jpg"
     },
     "ourStory": {
       "eyebrow": "Our Story · About Eatsnroots",
@@ -831,8 +831,8 @@
       "mission": "To elevate traditional Indian Makhana into a globally celebrated everyday superfood while creating dignified, transparent prosperity for our farming communities.",
       "vision": "To be the world’s most trusted farm-to-table Makhana house—synonymous with authenticity, purity, and farmer-first craftsmanship.",
       "quote": "“From our roots to your table, bringing nature closer to you.”",
-      "imageUrl": "http://localhost:4000/images/about-farmers-portrait.jpg",
-      "secondaryImageUrl": "http://localhost:4000/images/journey-03-harvesting.jpg"
+      "imageUrl": "//about-farmers-portrait.jpg",
+      "secondaryImageUrl": "//journey-03-harvesting.jpg"
     },
     "factorySection": {
       "eyebrow": "Inside Our Facility",
@@ -1185,7 +1185,7 @@
           "quantity": 1,
           "unitPriceINR": 279,
           "lineTotalINR": 279,
-          "image": "http://localhost:4000/images/product-himalayan-salt.jpg"
+          "image": "//product-himalayan-salt.jpg"
         }
       ],
       "currency": "INR",
@@ -1250,7 +1250,7 @@
           "quantity": 4,
           "unitPriceINR": 449,
           "lineTotalINR": 1796,
-          "image": "http://localhost:4000/images/product-bulk-sacks.jpg"
+          "image": "//product-bulk-sacks.jpg"
         }
       ],
       "currency": "INR",
@@ -1320,7 +1320,7 @@
           "quantity": 1,
           "unitPriceINR": 249,
           "lineTotalINR": 249,
-          "image": "http://localhost:4000/images/product-raw-phool.jpg"
+          "image": "//product-raw-phool.jpg"
         }
       ],
       "currency": "INR",
@@ -1380,7 +1380,7 @@
           "quantity": 1,
           "unitPriceINR": 569,
           "lineTotalINR": 569,
-          "image": "http://localhost:4000/images/product-raw-phool.jpg"
+          "image": "//product-raw-phool.jpg"
         },
         {
           "productId": "prod-royal-6suta",
@@ -1391,7 +1391,7 @@
           "quantity": 2,
           "unitPriceINR": 249,
           "lineTotalINR": 498,
-          "image": "http://localhost:4000/images/product-raw-phool.jpg"
+          "image": "//product-raw-phool.jpg"
         },
         {
           "productId": "prod-mint-pudina",
@@ -1402,7 +1402,7 @@
           "quantity": 1,
           "unitPriceINR": 269,
           "lineTotalINR": 269,
-          "image": "http://localhost:4000/images/product-mint-pudina.jpg"
+          "image": "//product-mint-pudina.jpg"
         }
       ],
       "currency": "INR",
