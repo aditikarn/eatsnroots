@@ -1,0 +1,19 @@
+services:
+  eatsnroots:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    container_name: eatsnroots-app
+    restart: unless-stopped
+    ports:
+      - "4000:4000"
+    environment:
+      - NODE_ENV=production
+      - PORT=4000
+    volumes:
+      - eatsnroots_data:/app/server/data
+      - eatsnroots_uploads:/app/server/uploads
+
+volumes:
+  eatsnroots_data:
+  eatsnroots_uploads:
