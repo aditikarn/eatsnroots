@@ -324,7 +324,7 @@ export function HeroMobileShowcaseStrip() {
                   key={prod.id}
                   type="button"
                   aria-label={`Select ${prod.name}`}
-                  onClick={() => selectFlavor(idx)}
+                  onClick={() => setActiveIdx(idx)}
                   className={`h-2.5 w-2.5 rounded-full border transition-transform ${idx === safeIdx
                     ? 'scale-125 border-[#D9A441]'
                     : 'border-[#F7EBCB]/40 opacity-70'
