@@ -17,32 +17,43 @@
       rel="stylesheet"
     />
     <style>
-      /* Zero-latency brand splash screen for slow networks before JS boots */
+      /* Zero-latency brand splash screen matching Eats nRoots preloader before JS boots */
       #boot-preloader {
         position: fixed;
         inset: 0;
         z-index: 9999;
         display: flex;
-        flex-direction: column;
         align-items: center;
         justify-content: center;
-        background-color: #F7EBCB;
-        transition: opacity 0.35s ease;
+        background-color: #1D261A;
+      }
+      #boot-preloader .boot-badge {
+        width: 176px;
+        height: 176px;
+        border-radius: 9999px;
+        background-color: #DFDDD2;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        padding: 24px;
+        animation: bootBadgeIn 0.55s cubic-bezier(0.22, 1, 0.36, 1) forwards;
       }
       #boot-preloader img {
-        width: 172px;
+        width: 100%;
         height: auto;
-        animation: bootPulse 1.8s ease-in-out infinite;
+        object-fit: contain;
       }
-      @keyframes bootPulse {
-        0%, 100% { transform: scale(0.97); opacity: 0.9; }
-        50% { transform: scale(1.02); opacity: 1; }
+      @keyframes bootBadgeIn {
+        0% { transform: scale(0.76); opacity: 0.25; }
+        100% { transform: scale(1); opacity: 1; }
       }
     </style>
   </head>
   <body class="bg-[#F7EBCB] text-[#4A2F24] antialiased selection:bg-[#A94F32] selection:text-[#F7EBCB]">
     <div id="boot-preloader" aria-label="Loading Eats nRoots">
-      <img src="./images/eatsnroots-logo.png" alt="Eats nRoots™" />
+      <div class="boot-badge">
+        <img src="./images/eatsnroots-logo.png" alt="Eats nRoots™" />
+      </div>
     </div>
     <div id="root"></div>
     <script type="module" src="/src/main.tsx"></script>

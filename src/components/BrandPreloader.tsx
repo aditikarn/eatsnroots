@@ -1,5 +1,5 @@
-import { useEffect, useRef, useState } from 'react';
-import { AnimatePresence, motion } from 'framer-motion';
+import { useEffect, useState } from 'react';
+import { motion } from 'framer-motion';
 import { assetUrl } from '../lib/assetUrl';
 
 interface BrandPreloaderProps {
@@ -8,16 +8,17 @@ interface BrandPreloaderProps {
 }
 
 /**
- * Full-screen Eats nRoots™ video pre-loader.
- * - Immediately hands off from #boot-preloader in index.html.
- * - Plays `/videos/preloader.mp4` on every storefront page reload.
- * - Holds gracefully if initial API/network loading is still in progress, and
- *   includes an error/autoplay safety fallback so the site is never blocked.
+ * Full-screen crisp Eats nRoots™ brand pre-loader matching the exact choreography:
+ * 1. Solid deep forest-green (#1D261A) canvas with centered stone-cream (#DFDDD2) circular emblem.
+ * 2. Smooth fade-in & gentle scale-up into resting emblem (0.0s -> 0.55s).
+ * 3. Clean hold state (0.55s -> 1.50s, or longer if initial API data is still loading).
+ * 4. Dramatic zoom-through reveal where the circular emblem scales up massively & fades
+ *    transparent while the dark green backdrop dissolves into the storefront (1.50s -> 2.15s).
  */
 export function BrandPreloader({ loading, isAdmin = false }: BrandPreloaderProps) {
-  const [videoFinished, setVideoFinished] = useState(isAdmin);
-  const [dismissed, setDismissed] = useState(isAdmin);
-  const videoRef = useRef<HTMLVideoElement>(null);
+  const [minHoldDone, setMinHoldDone] = useState(isAdmin);
+  const [safetyReady, setSafetyReady] = useState(isAdmin);
+  const [phase, setPhase] = useState<'enter' | 'reveal' | 'done'>(isAdmin ? 'done' : 'enter');
 
   // Remove the inline HTML boot splash once React pre-loader takes over
   useEffect(() => {
@@ -27,74 +28,65 @@ export function BrandPreloader({ loading, isAdmin = false }: BrandPreloaderProps
     }
   }, []);
 
-  // Ensure autoplay starts immediately and guard against stalled/blocked playback
+  // Hold the emblem cleanly for ~1.5s, plus a 4.5s safety fallback if network stalls
   useEffect(() => {
     if (isAdmin) return;
-
-    const vid = videoRef.current;
-    if (vid) {
-      vid.currentTime = 0;
-      const playPromise = vid.play();
-      if (playPromise && typeof playPromise.catch === 'function') {
-        playPromise.catch(() => {
-          setVideoFinished(true);
-        });
-      }
-    }
-
-    // Safety fallback (video is ~2.19s; never block longer than 3.6s if network stalls)
-    const fallbackTimer = window.setTimeout(() => {
-      setVideoFinished(true);
-    }, 3600);
-
-    return () => window.clearTimeout(fallbackTimer);
+    const holdTimer = window.setTimeout(() => setMinHoldDone(true), 1500);
+    const safetyTimer = window.setTimeout(() => setSafetyReady(true), 4500);
+    return () => {
+      window.clearTimeout(holdTimer);
+      window.clearTimeout(safetyTimer);
+    };
   }, [isAdmin]);
 
-  // Dismiss once both the preloader video has completed at least once and data is ready
+  // Trigger the zoom-through reveal once hold is complete and data is ready (or safety fires)
   useEffect(() => {
-    if (isAdmin) {
-      setDismissed(true);
-      return;
+    if (isAdmin || phase !== 'enter') return;
+    if ((minHoldDone && !loading) || safetyReady) {
+      setPhase('reveal');
+      const doneTimer = window.setTimeout(() => setPhase('done'), 680);
+      return () => window.clearTimeout(doneTimer);
     }
-    if (videoFinished && !loading) {
-      setDismissed(true);
-    }
-  }, [videoFinished, loading, isAdmin]);
+  }, [isAdmin, phase, minHoldDone, loading, safetyReady]);
 
-  const show = !dismissed;
+  if (phase === 'done') return null;
+
+  const isRevealing = phase === 'reveal';
 
   return (
-    <AnimatePresence>
-      {show && (
-        <motion.div
-          key="enr-brand-preloader"
-          role="status"
-          aria-live="polite"
-          aria-label="Loading Eats nRoots"
-          initial={{ opacity: 1 }}
-          exit={{
-            opacity: 0,
-            transition: { duration: 0.45, ease: 'easeOut' },
-          }}
-          className="fixed inset-0 z-[120] flex items-center justify-center bg-[#F7EBCB] select-none no-print overflow-hidden"
-        >
-          <video
-            ref={videoRef}
-            src={assetUrl('/videos/preloader.mp4')}
-            autoPlay
-            muted
-            playsInline
-            preload="auto"
-            onEnded={() => {
-              setVideoFinished(true);
-            }}
-            onError={() => {
-              setVideoFinished(true);
-            }}
-            className="h-full w-full object-contain sm:object-cover"
-          />
-        </motion.div>
-      )}
-    </AnimatePresence>
+    <motion.div
+      key="enr-brand-preloader"
+      role="status"
+      aria-live="polite"
+      aria-label="Loading Eats nRoots"
+      initial={{ opacity: 1 }}
+      animate={{ opacity: isRevealing ? 0 : 1 }}
+      transition={{ duration: 0.55, delay: isRevealing ? 0.1 : 0, ease: [0.4, 0, 0.2, 1] }}
+      className={`fixed inset-0 z-[120] flex items-center justify-center bg-[#1D261A] select-none no-print overflow-hidden ${
+        isRevealing ? 'pointer-events-none' : ''
+      }`}
+    >
+      {/* Centered Stone-Cream Circular Emblem with Official Eats nRoots™ Wordmark */}
+      <motion.div
+        initial={{ scale: 0.76, opacity: 0.25 }}
+        animate={
+          isRevealing
+            ? { scale: 6.5, opacity: 0 }
+            : { scale: 1, opacity: 1 }
+        }
+        transition={
+          isRevealing
+            ? { duration: 0.65, ease: [0.65, 0, 0.35, 1] }
+            : { duration: 0.55, ease: [0.22, 1, 0.36, 1] }
+        }
+        className="flex h-44 w-44 sm:h-48 sm:w-48 items-center justify-center rounded-full bg-[#DFDDD2] p-6 shadow-2xl will-change-transform"
+      >
+        <img
+          src={assetUrl('/images/eatsnroots-logo.png')}
+          alt="Eats nRoots™"
+          className="h-auto w-full object-contain"
+        />
+      </motion.div>
+    </motion.div>
   );
 }
