@@ -100,7 +100,7 @@ export function HomePage() {
               </div>
 
               <h2 className="mt-3 font-serif-display text-4xl font-bold leading-[1.18] text-[#263E24] sm:text-5xl">
-                Real Farmer. Real Ponds.{' '}
+                Real Farmers. Real Ponds.{' '}
                 <span className="italic text-[#A94F32]">Everyday Goodness.</span>
               </h2>
 
