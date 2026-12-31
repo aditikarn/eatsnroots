@@ -4,7 +4,7 @@ set -euo pipefail
 REPO_URL="https://github.com/aditikarn/eatsnroots.git"
 APP_DIR="${APP_DIR:-eatsnroots}"
 BRANCH="${BRANCH:-main}"
-PORT="${PORT:-4000}"
+HOST_PORT="${HOST_PORT:-4001}"
 
 echo "==> Eats nRoots VPS Docker Deployment"
 
@@ -45,13 +45,13 @@ else
   cd "$APP_DIR"
 fi
 
-echo "==> Building and starting Docker containers..."
-$COMPOSE_CMD up -d --build --remove-orphans
+echo "==> Building and starting Docker containers (host port ${HOST_PORT} -> container 4000)..."
+HOST_PORT="$HOST_PORT" $COMPOSE_CMD up -d --build --remove-orphans
 
-echo "==> Waiting for health check on http://127.0.0.1:${PORT}/api/health..."
+echo "==> Waiting for health check on http://127.0.0.1:${HOST_PORT}/api/health..."
 for i in $(seq 1 20); do
-  if curl -fsS "http://127.0.0.1:${PORT}/api/health" >/dev/null 2>&1; then
-    echo "==> Eats nRoots is LIVE on port ${PORT}!"
+  if curl -fsS "http://127.0.0.1:${HOST_PORT}/api/health" >/dev/null 2>&1; then
+    echo "==> Eats nRoots is LIVE on http://127.0.0.1:${HOST_PORT}!"
     $COMPOSE_CMD ps
     exit 0
   fi
