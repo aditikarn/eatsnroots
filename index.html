@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Eats nRoots™ — Goodness Has Roots | Pure Mithila Makhana</title>
+    <meta
+      name="description"
+      content="Goodness Has Roots. Contemporary Indian heritage Makhana from Mithila, Bihar by Eatsnroots LLP. Shop retail home packs (100g–1kg) or partner for B2B wholesale, export & private label across India, UK, USA & Australia."
+    />
+    <link rel="icon" type="image/svg+xml" href="./images/enr-monogram.svg" />
+    <link rel="preload" as="image" href="./images/eatsnroots-logo.png" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,400;0,9..40,500;0,9..40,600;0,9..40,700;1,9..40,400&family=Fraunces:ital,opsz,SOFT,WONK,wght@0,9..144,100,1,400;0,9..144,100,1,500;0,9..144,100,1,600;0,9..144,100,1,700;0,9..144,100,1,800;0,9..144,100,1,900;1,9..144,100,1,400;1,9..144,100,1,600&display=swap"
+      rel="stylesheet"
+    />
+    <style>
+      /* Zero-latency brand splash screen for slow networks before JS boots */
+      #boot-preloader {
+        position: fixed;
+        inset: 0;
+        z-index: 9999;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        justify-content: center;
+        background-color: #F7EBCB;
+        transition: opacity 0.35s ease;
+      }
+      #boot-preloader img {
+        width: 172px;
+        height: auto;
+        animation: bootPulse 1.8s ease-in-out infinite;
+      }
+      @keyframes bootPulse {
+        0%, 100% { transform: scale(0.97); opacity: 0.9; }
+        50% { transform: scale(1.02); opacity: 1; }
+      }
+    </style>
+  </head>
+  <body class="bg-[#F7EBCB] text-[#4A2F24] antialiased selection:bg-[#A94F32] selection:text-[#F7EBCB]">
+    <div id="boot-preloader" aria-label="Loading Eats nRoots">
+      <img src="./images/eatsnroots-logo.png" alt="Eats nRoots™" />
+    </div>
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>

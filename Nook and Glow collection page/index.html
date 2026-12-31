@@ -1,0 +1,245 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Nook and Glow collection page</title>
+<meta name="claude:search" content="An interactive shop collection page with eight home products shown in realistic studio photos: lamps, mug, teapot, vase, candle, clock and planter. Filter, sort, change colours, open a quick view, and add to cart: each product flies into a shopping bag that slides up from the bottom, then the bag flies to a mini cart card at top right. Includes a cart drawer and demo checkout. Warm coloured studio backdrops, plum text. Also: product listing page, Shopify-style collection grid.">
+<link href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;500;600&family=Gabarito:wght@500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#fff,#210d1d);--card:light-dark(#fff,#33182d);--ink:light-dark(#32122b,#fdeeea);--soft:light-dark(#6e4d67,#cfaec6);--line:light-dark(#eadbe6,#54334c);--btn:light-dark(#32122b,#ffd9d1);--btnink:light-dark(#fff,#32122b);--bag:light-dark(#5a2250,#a0598f);--bagback:light-dark(#3b1234,#6d3561);--spring:cubic-bezier(.2,1.25,.35,1);--out:cubic-bezier(.16,1,.3,1);
+--c:#e5452b;--wall:light-dark(#f9c4bd,#742c37);--table:light-dark(#d9786c,#4b1826);--tint:light-dark(#fde6e2,#4c2230)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+[data-c=tomato]{--c:#c4341c;--wall:light-dark(#f9c4bd,#742c37);--table:light-dark(#d9786c,#4b1826);--tint:light-dark(#fde6e2,#4c2230)}
+[data-c=butter]{--c:#e3a62e;--wall:light-dark(#fbd9a0,#6d4322);--table:light-dark(#d18f4a,#432414);--tint:light-dark(#fef0d6,#4a2c22)}
+[data-c=cobalt]{--c:#1f419f;--wall:light-dark(#bccdf8,#2c3576);--table:light-dark(#7188d3,#1a1c4b);--tint:light-dark(#e5ecfe,#332b57)}
+[data-c=blush]{--c:#dd8f8a;--wall:light-dark(#ffd9d1,#6b2f45);--table:light-dark(#e8958a,#431a30);--tint:light-dark(#ffece8,#4d2438)}
+[data-c=plum]{--c:#5b2650;--wall:light-dark(#e6c6e4,#4f2550);--table:light-dark(#a970a6,#301332);--tint:light-dark(#f6e8f5,#462344)}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:84px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Figtree,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3,p{margin:0}h1,h2,h3,.logo,.num{font-family:Gabarito,Figtree,sans-serif;line-height:1.08}
+button{font:inherit;color:inherit;background:none;border:0;cursor:pointer;min-height:44px;touch-action:manipulation}a{color:inherit}
+:focus-visible{outline:3px solid var(--c);outline-offset:3px}
+svg{display:block}.lamp{width:100%;height:auto;aspect-ratio:320/380;overflow:visible}
+.main,.alt{border-radius:16px;padding:12px 20px;font-weight:600;transition:transform .2s var(--out),box-shadow .2s}
+.main{background:var(--btn);color:var(--btnink)}.alt{box-shadow:inset 0 0 0 1.5px var(--ink)}
+.main:hover,.alt:hover{transform:translateY(-2px)}.main:active,.alt:active{transform:scale(.97)}
+.step{display:inline-flex;align-items:center;border-radius:14px;box-shadow:inset 0 0 0 1.5px var(--line)}
+.step button{width:44px;font-size:22px;line-height:1;border-radius:14px}.step button:hover{background:var(--tint)}.step button:disabled{opacity:.35;cursor:default}
+.step output{width:30px;text-align:center;font-weight:600;font-variant-numeric:tabular-nums}
+.thumb{background:var(--tint);border-radius:14px;width:68px;height:76px;padding:9px;display:grid;place-items:center;flex:none}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+<defs>
+<symbol id="cartIcon" viewBox="0 0 24 24"><path d="M5 8h14l1 12.5H4zM8.5 10.5V7a3.5 3.5 0 0 1 7 0v3.5" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+</defs></svg>
+<style>
+.top{position:sticky;top:0;z-index:40;background:var(--bg);display:flex;align-items:center;gap:24px;height:68px;padding-inline:max(16px,3vw)}
+.logo{font-size:24px;font-weight:700;text-decoration:none;margin-right:auto}
+.top nav{display:flex;gap:22px}.top nav a{text-decoration:none;font-weight:500;padding:10px 0}.top nav a:hover{text-decoration:underline;text-underline-offset:5px}
+#cartBtn{position:relative;width:48px;height:48px;border-radius:16px;background:var(--tint);display:grid;place-items:center}#cartBtn svg{width:25px;height:25px}
+#count{position:absolute;top:-5px;right:-6px;min-width:23px;height:23px;padding:0 6px;border-radius:12px;background:#c93018;color:#fff;font:600 13px/23px Figtree,sans-serif;text-align:center;transition:scale .3s var(--spring)}#count[data-n="0"]{scale:0}
+@media(max-width:520px){.top nav{display:none}}
+</style>
+<header class="top"><a class="logo" href="#top">Nook &amp; Glow</a><nav><a href="#products">Shop all</a></nav>
+<button id="cartBtn" aria-label="Open cart, 0 items"><svg aria-hidden="true"><use href="#cartIcon"/></svg><span id="count" data-n="0">0</span></button></header>
+
+<style>
+.hero{position:relative}.hero img{display:block;width:100%;height:clamp(270px,36vw,560px);object-fit:cover;object-position:100% 60%}
+.words{position:absolute;left:max(16px,3vw);top:50%;translate:0 -54%;width:32%;color:#32122b}.hero h1{font-size:clamp(30px,4.4vw,60px);font-weight:600;letter-spacing:-.01em}.hero p{margin-top:12px;max-width:30ch;font-weight:500}
+@media(max-width:700px){.hero img{height:auto;aspect-ratio:1/.56}.words{position:static;translate:none;width:auto;color:var(--ink);padding:22px 16px 0}.hero p{max-width:none;margin-top:8px}}
+</style>
+<main id="top">
+<section class="hero"><picture><source media="(max-width:700px)" srcset="img/hero-m.webp"><img src="img/hero.webp" alt="A potted snake plant, a blue vase, a yellow mug, a red table lamp, a candle and a teapot in window light"></picture><div class="words"><h1>Bright things for small rooms</h1><p>Lamps, pots and table pieces in colours you can mix.</p></div></section>
+
+<style>
+.wrap{max-width:1360px;margin:auto;padding:26px max(16px,3vw) 64px}
+.bar{display:flex;flex-wrap:wrap;gap:12px 20px;align-items:center;margin-bottom:22px}.chips{display:flex;flex-wrap:wrap;gap:8px;margin-right:auto}
+.chips button{padding:8px 18px;border-radius:14px;font-weight:600;box-shadow:inset 0 0 0 1.5px var(--line);transition:background .2s}.chips button:hover{background:var(--tint)}.chips [aria-pressed=true]{background:var(--btn);color:var(--btnink);box-shadow:none}
+.bar label{font-weight:500;display:flex;align-items:center;gap:10px}select{font:inherit;font-weight:600;color:var(--ink);background:var(--card);border:1.5px solid var(--line);border-radius:14px;min-height:44px;padding:0 12px}
+#grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:32px 20px}
+.card{display:flex;flex-direction:column}
+.tile{position:relative;display:block;width:100%;aspect-ratio:1/1.08;border-radius:26px;background:var(--wall);overflow:hidden;padding:0;transition:box-shadow .3s}
+.tile:hover{box-shadow:0 22px 40px -22px #32062a99}
+.photo{display:block;width:100%;height:100%;object-fit:cover;transition:transform .7s var(--out)}.tile:hover .photo{transform:scale(1.05)}.prod{position:absolute;left:11%;top:8.75%;width:78%;height:85.76%;pointer-events:none}.cut{display:block;width:100%;height:100%}
+.inc{position:absolute;top:12px;left:12px;background:var(--card);border-radius:10px;padding:3px 10px;font-weight:600;font-size:14px}.inc:empty{display:none}
+.card h2{font-size:19px;font-weight:600}.meta{display:flex;justify-content:space-between;gap:4px 10px;align-items:baseline;margin-top:14px;flex-wrap:wrap}.meta .num{font-size:19px;font-weight:600}
+.star{font-size:14px;color:var(--soft);display:flex;gap:5px;align-items:center;margin-top:2px}.star svg{width:15px;height:15px;color:#d98a00}
+.sw{display:flex;margin:4px 0 8px -9px}.sw button{width:44px;height:44px;padding:9px}.sw button::before{content:"";display:block;width:26px;height:26px;border-radius:50%;background:var(--c);transition:box-shadow .2s}.sw [aria-pressed=true]::before{box-shadow:0 0 0 2.5px var(--bg),0 0 0 5px var(--ink)}
+.card .main{margin-top:auto;width:100%;display:flex;align-items:center;justify-content:center;gap:8px;padding-inline:8px;white-space:nowrap}.add svg{width:20px;height:20px}.note{font-size:14px;color:var(--soft)}
+@media(max-width:1000px){#grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:600px){#grid{gap:26px 12px}.tile{border-radius:20px}.card h2,.meta .num{font-size:17px}.sw button{width:38px;padding:9px 6px}.sw{margin-left:-6px}.inc{top:8px;left:8px}}
+footer{background:var(--wall)}footer>div{max-width:1360px;margin:auto;padding:36px max(16px,3vw);display:flex;flex-wrap:wrap;gap:14px 32px;align-items:center}footer p{margin-right:auto;max-width:52ch}
+</style>
+<section class="wrap" id="products" aria-label="Products"><div class="bar"><div class="chips" id="chips" role="group" aria-label="Filter by category"></div><span class="note" id="found"></span><label for="sort">Sort<select id="sort"><option value="top">Featured</option><option value="low">Price, low to high</option><option value="high">Price, high to low</option><option value="rate">Top rated</option></select></label></div>
+<div id="grid"></div></section></main>
+<footer data-c="blush"><div><p><b class="logo" style="font-size:20px">Nook &amp; Glow</b><br>Demo shop. Products, prices and ratings are samples; the photos are 3D renders.</p><a href="#top">Back to top</a></div></footer>
+
+<style>
+#quick{border:0;padding:0;margin:auto;width:min(860px,calc(100% - 32px));max-height:calc(100% - 32px);background:var(--card);color:var(--ink);border-radius:30px;overflow:auto;box-shadow:0 40px 90px -20px #32062a80}
+#quick[open]{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);animation:pop .4s var(--out)}@keyframes pop{from{opacity:0;transform:translateY(30px) scale(.96)}}#quick::backdrop{background:#32062a80}
+#qStage{position:relative;min-height:440px;background:var(--wall)}#qStage .photo{position:absolute;inset:0}
+.qi{padding:20px 26px 28px;display:grid;gap:14px;align-content:center}.qi h2{font-size:32px;font-weight:600}.qi .x{justify-self:end}.qi .price{font-size:26px;font-weight:600}.qi .row{display:flex;gap:12px}.qi .main{flex:1;white-space:nowrap;padding-inline:10px}
+@media(max-width:640px){#quick[open]{grid-template-columns:minmax(0,1fr)}#qStage{min-height:0;height:36svh}#qStage .prod{left:50%;width:auto;aspect-ratio:320/380;translate:-50% 0}.qi{padding:8px 18px 22px}.qi h2{font-size:26px}}
+</style>
+<dialog id="quick" aria-labelledby="qName"><div id="qStage"><img class="photo" id="qPhoto" alt=""><div class="prod"></div></div><div class="qi"><button class="x" id="closeQuick" aria-label="Close quick view">×</button><h2 id="qName"></h2><div class="star" id="qStar"></div><div class="price num" id="qPrice"></div><p id="qText"></p><div class="sw" id="qSw"></div><div class="row"><div class="step" id="qStep" role="group" aria-label="Quantity"><button data-d="-1" aria-label="Decrease quantity">−</button><output id="qQ">1</output><button data-d="1" aria-label="Increase quantity">+</button></div><button class="main" id="qAdd">Add to cart</button></div></div></dialog>
+<style>
+.thumb{padding:0;overflow:hidden}#sheet{position:fixed;z-index:50;bottom:0;left:50%;width:min(780px,100%);margin-left:calc(min(780px,100%)/-2);background:var(--card);border-radius:30px 30px 0 0;box-shadow:0 -18px 60px -12px #32062a59,0 0 0 1px var(--line);padding:26px 28px max(26px,env(safe-area-inset-bottom));display:grid;grid-template-columns:190px minmax(0,1fr);gap:4px 28px;transform:translateY(125%);visibility:hidden;transition:transform .65s var(--out),visibility 0s .65s}
+#sheet.open{transform:none;visibility:visible;transition:transform .65s var(--out),visibility 0s}
+.bag{position:relative;grid-row:1/3;width:190px;height:209px;margin-top:-70px;align-self:end;transform-origin:50% 100%}
+.bag>img{position:absolute;inset:0;width:100%;height:100%}.bag::before{content:"";position:absolute;left:4%;right:0;bottom:-3%;height:12%;background:radial-gradient(closest-side,#1a0615a6,#1a061500)}
+.slot{position:absolute;left:18%;top:-6%;width:64%;height:69%}#inBag{height:100%}
+.sheetTop{display:flex;justify-content:space-between;align-items:center;gap:12px}.sheetTop h2{font-size:24px;font-weight:600}
+.x{width:44px;height:44px;border-radius:14px;font-size:26px;line-height:1;flex:none;margin-right:-8px}.x:hover{background:var(--tint)}
+.item{display:flex;gap:14px;align-items:center;margin:10px 0 16px}.item h3{font-size:17px;font-weight:600}.item .g{flex:1}.item .g span{display:block;color:var(--soft);font-size:15px}
+.tot{font-weight:600;font-size:18px;font-variant-numeric:tabular-nums;white-space:nowrap}
+.acts{display:grid;grid-template-columns:1fr 1fr;gap:12px}.acts button{white-space:nowrap;padding-inline:8px;min-height:50px}
+@media(max-width:600px){#sheet{grid-template-columns:104px minmax(0,1fr);padding:18px 16px max(18px,env(safe-area-inset-bottom));gap:0 14px}.bag{width:104px;height:114px;margin-top:-46px;align-self:start;grid-row:auto}#sheet>.r{display:contents}.item,.acts{grid-column:1/-1}.sheetTop h2{font-size:21px}#sheet .item{display:grid;grid-template-columns:68px minmax(0,1fr) auto;gap:8px 14px}#sheet .thumb{grid-row:1/3;height:92px}#sheet .g{grid-column:2/4}#sheet .step{justify-self:start}}
+#mini{position:fixed;z-index:55;top:80px;right:max(16px,3vw);width:min(330px,calc(100vw - 32px));background:var(--card);border-radius:24px;padding:16px;box-shadow:0 24px 60px -16px #32062a73,0 0 0 1px var(--line);transform-origin:calc(100% - 24px) -14px;opacity:0;visibility:hidden;transform:scale(.3) translateY(-20px);transition:transform .3s var(--out),opacity .2s,visibility 0s .3s}
+#mini.open{opacity:1;visibility:visible;transform:none;transition:transform .55s var(--spring),opacity .2s,visibility 0s}
+#mini .item{margin:0 0 12px;flex-wrap:nowrap}#mini .sub{display:flex;justify-content:space-between;margin-bottom:12px}#mini .main{width:100%}
+.fly{position:fixed;z-index:60;left:0;top:0;pointer-events:none;will-change:transform;margin:0}
+</style>
+<section id="sheet" aria-label="Added to cart" data-c="tomato">
+<div class="bag" id="bag" aria-hidden="true"><img src="img/bag-back.webp" alt=""><div class="slot"><div id="inBag"><img class="cut pic" alt=""></div></div><img src="img/bag-front.webp" alt=""></div>
+<div class="sheetTop"><h2>Added to cart</h2><button class="x" id="closeSheet" aria-label="Close">×</button></div>
+<div class="r" style="grid-column:2"><div class="item"><div class="thumb"><img class="photo shot" alt=""></div><div class="g"><h3 id="sName"></h3><span id="sDesc"></span></div><div class="step" id="sStep" role="group" aria-label="Quantity in cart"><button data-d="-1" aria-label="Decrease quantity">−</button><output id="sQ">1</output><button data-d="1" aria-label="Increase quantity">+</button></div><div class="tot" id="sTot"></div></div>
+<div class="acts"><button class="alt" data-go="cart">View cart</button><button class="main" data-go="checkout">Checkout</button></div></div>
+</section>
+<aside id="mini" aria-label="Mini cart" data-c="tomato"><div class="item"><div class="thumb"><img class="photo shot" alt=""></div><div class="g"><h3 id="mName"></h3><span id="mDesc"></span></div><button class="x" id="closeMini" aria-label="Close mini cart">×</button></div><div class="sub"><span id="mCount"></span><b class="tot" id="mTot"></b></div><button class="main" data-go="cart">View cart</button></aside>
+
+<style>
+#drawer{border:0;margin:0 0 0 auto;width:min(440px,100%);height:100%;max-height:none;max-width:none;background:var(--card);color:var(--ink);padding:22px 24px;border-radius:30px 0 0 30px;box-shadow:-20px 0 60px #32062a4d}
+#drawer[open]{display:flex;flex-direction:column;animation:in .5s var(--out)}@keyframes in{from{transform:translateX(100%)}}
+#drawer::backdrop{background:#32062a80;animation:fade .3s}@keyframes fade{from{opacity:0}}
+#drawer h2{font-size:28px;font-weight:600}#lines{flex:1;overflow-y:auto;margin-top:10px}#lines .item{padding:14px 0;margin:0;border-bottom:1px solid var(--line);align-items:flex-start}
+#lines .bot{display:flex;justify-content:space-between;align-items:center;gap:8px;margin-top:8px;flex-wrap:wrap}.rm{color:var(--soft);text-decoration:underline;text-underline-offset:4px;font-size:15px;padding:0 4px}
+.sum{display:flex;justify-content:space-between;padding:18px 0;font-size:20px}.empty{padding:50px 0;text-align:center;color:var(--soft)}.empty div{width:110px;margin:0 auto 20px;opacity:.9}#foot .main{width:100%;min-height:54px}
+@media(max-width:480px){#drawer{border-radius:0;padding:16px}}
+</style>
+<dialog id="drawer" aria-labelledby="dTitle"><div class="sheetTop"><h2 id="dTitle">Your cart</h2><button class="x" id="closeDrawer" aria-label="Close cart">×</button></div><div id="lines"></div><div id="foot"></div></dialog>
+<div class="sr" role="status" id="say"></div>
+
+<script>
+{
+const $=i=>document.getElementById(i),MAX=20,still=matchMedia('(prefers-reduced-motion:reduce)');
+const ITEMS=[
+{id:'lamp',name:'Morel lamp',cat:'Lighting',price:4490,rate:4.8,cols:['tomato','butter','cobalt'],text:'A cordless table lamp with a soft, downward glow. Tap the brass button to dim it.'},
+{id:'mug',name:'Pip mug',cat:'Kitchen',price:690,rate:4.6,cols:['butter','cobalt','blush'],text:'A wide stoneware mug with a handle that fits three fingers. Holds 350 ml.'},
+{id:'vase',name:'Dune vase',cat:'Decor',price:1890,rate:4.7,cols:['cobalt','plum','tomato'],text:'A narrow neck and a heavy base, so tall stems stay where you put them.'},
+{id:'planter',name:'Sill planter',cat:'Decor',price:1290,rate:4.5,cols:['plum','tomato','butter'],text:'A tapered ceramic pot with a drainage hole and matching saucer. Snake plant not included.'},
+{id:'teapot',name:'Brew teapot',cat:'Kitchen',price:2490,rate:4.9,cols:['blush','cobalt','tomato'],text:'A round 900 ml teapot with a built-in strainer and a wooden handle that stays cool.'},
+{id:'lantern',name:'Orb lantern',cat:'Lighting',price:3290,rate:4.4,cols:['tomato','blush','plum'],text:'A ribbed lantern with a rechargeable light inside. Hang it, or stand it on its base.'},
+{id:'clock',name:'Tock clock',cat:'Decor',price:1590,rate:4.3,cols:['cobalt','butter','plum'],text:'A twin-bell alarm clock with a silent sweep hand and a proper loud ring.'},
+{id:'candle',name:'Ember candle',cat:'Decor',price:890,rate:4.7,cols:['butter','plum','blush'],text:'Fig and cedar soy wax in a ceramic cup you can keep. Burns for about 45 hours.'}];
+const NAMES={tomato:'Tomato',butter:'Butter',cobalt:'Cobalt',blush:'Blush',plum:'Plum'},by=Object.fromEntries(ITEMS.map(p=>[p.id,p]));
+const inr=n=>'₹'+n.toLocaleString('en-IN'),shot=(id,c)=>`img/${id}-${c}.webp`,cutout=(id,c)=>`img/${id}-${c}-cut.webp`,photo=(id,c)=>`<img class="photo" src="${shot(id,c)}" alt="">`,bagIcon='<svg aria-hidden="true"><use href="#cartIcon"/></svg>';
+const star=n=>`<svg viewBox="0 0 20 20" aria-hidden="true"><path fill="currentColor" d="M10 1.500l2.600 5.500 6 .8-4.400 4.200 1.100 6-5.300-3-5.300 3 1.100-6-4.400-4.200 6-.8z"/></svg><span>${n} out of 5</span>`;
+const pick=Object.fromEntries(ITEMS.map(p=>[p.id,p.cols[0]]));
+// cart is {"product:colour": quantity}
+let cart={},last='lamp:tomato',run=0,timer,sheetTimer,view='cart',cat='All',sort='top',qid='lamp',qn=1;
+try{const s=JSON.parse(localStorage.getItem('nook-cart')||'{}');for(const k in s){const[a,b]=k.split(':');if(by[a]?.cols.includes(b)&&s[k]>0)cart[k]=Math.min(MAX,s[k]|0)}}catch{}
+last=Object.keys(cart)[0]||last;
+const part=k=>{const[a,b]=k.split(':');return{p:by[a],c:b}},count=()=>Object.values(cart).reduce((a,b)=>a+b,0),sum=()=>Object.keys(cart).reduce((a,k)=>a+cart[k]*part(k).p.price,0),items=n=>n+(n===1?' item':' items');
+
+// load the cut-out used in the flight before it is needed
+const warm=id=>{new Image().src=cutout(id,pick[id])};
+// ---------- product grid ----------
+const swatches=(p,on)=>p.cols.map(c=>`<button data-c="${c}" data-sw="${p.id}" aria-pressed="${c===on}" aria-label="${p.name} in ${NAMES[c]}"></button>`).join('');
+function drawGrid(){const l=ITEMS.filter(p=>cat==='All'||p.cat===cat);if(sort!=='top')l.sort((a,b)=>sort==='low'?a.price-b.price:sort==='high'?b.price-a.price:b.rate-a.rate);
+  $('chips').querySelectorAll('button').forEach(b=>b.setAttribute('aria-pressed',b.dataset.cat===cat));$('found').textContent=l.length+' products';
+  $('grid').innerHTML=l.map(p=>`<article class="card" id="p-${p.id}"><button class="tile" data-quick="${p.id}" data-c="${pick[p.id]}" aria-label="Quick view, ${p.name}">${photo(p.id,pick[p.id])}<span class="inc"></span><span class="prod"></span></button><div class="meta"><h2>${p.name}</h2><span class="num">${inr(p.price)}</span></div><div class="star">${star(p.rate)}</div><div class="sw">${swatches(p,pick[p.id])}</div><button class="main add" data-add="${p.id}" aria-label="Add ${p.name} to cart">${bagIcon}<span>Add to cart</span></button></article>`).join('');
+  drawBadges();[...$('grid').children].forEach((c,i)=>play(c,[{opacity:0,transform:'translateY(18px)'},{opacity:1,transform:'none'}],{duration:380,delay:i*35,easing:'cubic-bezier(.16,1,.3,1)',fill:'backwards'}))}
+function drawBadges(){for(const p of ITEMS){const n=p.cols.reduce((a,c)=>a+(cart[p.id+':'+c]||0),0),e=$('p-'+p.id)?.querySelector('.inc');if(e)e.textContent=n?n+' in cart':''}}
+function setColor(id,c){pick[id]=c;const card=$('p-'+id);if(card){card.querySelector('.tile').dataset.c=c;card.querySelector('.photo').src=shot(id,c);warm(id);card.querySelectorAll('[data-sw]').forEach(b=>b.setAttribute('aria-pressed',b.dataset.c===c))}if($('quick').open)drawQuick()}
+function drawQuick(){const p=by[qid];$('qStage').dataset.c=pick[qid];$('qPhoto').src=shot(qid,pick[qid]);$('qName').textContent=p.name;$('qStar').innerHTML=star(p.rate);$('qPrice').textContent=inr(p.price);$('qText').textContent=p.text;$('qQ').textContent=qn;
+  if($('qSw').dataset.p!==qid){$('qSw').innerHTML=swatches(p,pick[qid]);$('qSw').dataset.p=qid}else $('qSw').querySelectorAll('button').forEach(b=>b.setAttribute('aria-pressed',b.dataset.c===pick[qid]));
+  const b=$('qStep').querySelectorAll('button');b[0].disabled=qn<=1;b[1].disabled=qn>=10}
+
+// ---------- cart to screen ----------
+function drawHead(){const n=count(),{p,c}=part(last);$('count').textContent=n;$('count').dataset.n=n;$('cartBtn').setAttribute('aria-label','Open cart, '+items(n));
+  $('mini').dataset.c=c;$('mini').querySelector('.shot').src=shot(p.id,c);$('mName').textContent=p.name;$('mDesc').textContent=`${NAMES[c]}, ${inr(p.price)} × ${cart[last]||0}`;$('mCount').textContent=items(n)+' in cart';$('mTot').textContent=inr(sum())}
+function drawSheet(){const n=cart[last]||0,{p,c}=part(last);$('sheet').dataset.c=c;$('sheet').querySelector('.pic').src=cutout(p.id,c);$('sheet').querySelector('.shot').src=shot(p.id,c);$('sName').textContent=p.name;$('sDesc').textContent=`${NAMES[c]}, ${inr(p.price)} each`;$('sQ').textContent=n;$('sTot').textContent=inr(n*p.price);
+  const b=$('sStep').querySelectorAll('button');b[0].disabled=n<=1;b[1].disabled=n>=MAX}
+function drawDrawer(){const n=count(),pay=view==='checkout';$('dTitle').textContent=pay&&n?'Checkout':'Your cart';
+  $('lines').innerHTML=n?Object.keys(cart).map(k=>{const{p,c}=part(k),q=cart[k];return`<div class="item" data-c="${c}"><div class="thumb">${photo(p.id,c)}</div><div class="g"><h3>${p.name}</h3><span>${NAMES[c]}${pay?', quantity '+q:''}</span>${pay?'':`<div class="bot"><div class="step" role="group" aria-label="${p.name} quantity"><button data-k="${k}" data-d="-1" aria-label="Decrease" ${q<=1?'disabled':''}>−</button><output>${q}</output><button data-k="${k}" data-d="1" aria-label="Increase" ${q>=MAX?'disabled':''}>+</button></div><button class="rm" data-k="${k}" data-d="0" aria-label="Remove ${p.name}">Remove</button></div>`}</div><div class="tot">${inr(q*p.price)}</div></div>`}).join(''):`<div class="empty" data-c="tomato">Your cart is empty.</div>`;
+  $('foot').innerHTML=!n?'<button class="main" data-go="shop">Continue shopping</button>':`<div class="sum"><span>Total</span><b class="tot">${inr(sum())}</b></div>`+(pay?'<p class="note" style="margin-bottom:14px">This is a demo shop, so no payment is taken. Connect your payment provider here.</p><button class="main" data-go="cart">Back to cart</button>':'<button class="main" data-go="checkout">Checkout</button>')}
+function save(){try{localStorage.setItem('nook-cart',JSON.stringify(cart))}catch{}}
+function change(k,d){if(d===0)delete cart[k];else cart[k]=Math.max(1,Math.min(MAX,(cart[k]||0)+d));if(!cart[last])last=Object.keys(cart)[0]||last;save();drawHead();drawSheet();drawDrawer();drawBadges()}
+
+// ---------- motion ----------
+const play=(el,frames,o)=>still.matches?Promise.resolve():el.animate(frames,{fill:'none',...o}).finished.catch(()=>{});
+const ease=t=>t<.5?4*t*t*t:1-Math.pow(-2*t+2,3)/2;
+// where an element inside the sheet will rest once the sheet has finished sliding
+function restRect(el){const r=el.getBoundingClientRect(),y=new DOMMatrix(getComputedStyle($('sheet')).transform).m42;return{x:r.x,y:r.y-y,w:r.width,h:r.height}}
+// move a clone along a curved path between two rectangles
+function arc(node,a,b,{lift,spin,ms}){node.classList.add('fly');node.style.width=a.w+'px';node.style.height=a.h+'px';document.body.append(node);
+  const ax=a.x+a.w/2,ay=a.y+a.h/2,bx=b.x+b.w/2,by=b.y+b.h/2,cx=ax+(bx-ax)*.55,cy=Math.max(-40,Math.min(ay,by)-lift),f=[];
+  for(let i=0;i<=40;i++){const t=ease(i/40),u=1-t,x=u*u*ax+2*u*t*cx+t*t*bx,y=u*u*ay+2*u*t*cy+t*t*by,s=1+(b.w/a.w-1)*t+Math.sin(Math.PI*t)*.06;
+    f.push({transform:`translate(${x-a.w/2}px,${y-a.h/2}px) rotate(${Math.sin(Math.PI*t)*spin}deg) scale(${s})`})}
+  return play(node,f,{duration:ms,easing:'linear',fill:'forwards'})}
+const clearFly=()=>document.querySelectorAll('.fly').forEach(e=>e.remove());
+function showMini(){drawHead();drawBadges();$('mini').classList.add('open');hideSoon();sheetSoon()}
+function hideMini(){clearTimeout(timer);$('mini').classList.remove('open')}
+function hideSoon(){clearTimeout(timer);timer=setTimeout(()=>{$('mini').matches(':hover,:focus-within')?hideSoon():hideMini()},6000)}
+// the popup tidies itself away so the grid stays easy to shop
+function sheetSoon(){clearTimeout(sheetTimer);sheetTimer=setTimeout(()=>{$('sheet').matches(':hover,:focus-within')?sheetSoon():closeSheet()},6000)}
+function closeSheet(){clearTimeout(sheetTimer);const s=$('sheet');if(s.contains(document.activeElement))(document.querySelector(`[data-add="${part(last).p.id}"]`)||$('cartBtn')).focus({preventScroll:true});
+  s.classList.remove('open');if(run%2){run++;clearFly();$('inBag').style.opacity='';showMini();clearTimeout(sheetTimer)}}
+
+async function add(id,n,source,label){
+  const key=id+':'+pick[id];
+  if((cart[key]||0)>=MAX){label.textContent=`Limit is ${MAX}`;$('say').textContent='Limit reached';setTimeout(()=>label.textContent='Add to cart',1600);return}
+  // odd run number = a sequence is in progress; a newer click takes over from an older one
+  run+=run%2?2:1;const me=run,on=()=>me===run,p=source.getBoundingClientRect();
+  if($('quick').open)$('quick').close();
+  clearTimeout(sheetTimer);clearFly();hideMini();last=key;cart[key]=Math.min(MAX,(cart[key]||0)+n);save();drawSheet();
+  $('say').textContent=`${by[id].name} added. ${items(count())}, ${inr(sum())}`;
+  label.textContent='Added';setTimeout(()=>label.textContent='Add to cart',1300);
+  const inBag=$('inBag'),bag=$('bag');inBag.getAnimations().forEach(a=>a.cancel());inBag.style.opacity=still.matches?'':0;$('sheet').classList.add('open');
+  if(still.matches){run++;showMini();return}
+  // 1. product leaves its tile and arcs to just above the bag
+  const from={x:p.x,y:Math.max(p.y,76-p.height*.6),w:p.width,h:p.height},slot=restRect(inBag),drop=slot.h*.95,node=document.createElement('div');
+  node.dataset.c=pick[id];node.innerHTML=`<img class="cut" src="${cutout(id,pick[id])}" alt="">`;
+  const ph=source.parentElement.querySelector('.photo');play(ph,[{filter:'brightness(1)'},{filter:'brightness(1.12)',offset:.2},{filter:'brightness(1)'}],{duration:600,easing:'ease-out'});
+  await arc(node,from,{...slot,y:slot.y-drop},{lift:90,spin:14,ms:980});if(!on())return;
+  // 2. it drops in behind the bag front, and the bag takes the weight
+  node.remove();inBag.style.opacity='';
+  setTimeout(()=>on()&&play(bag,[{transform:'none'},{transform:'scale(1.09,.9)'},{transform:'scale(.95,1.06)'},{transform:'scale(1.02,.98)'},{transform:'none'}],{duration:520,easing:'ease-out'}),230);
+  await play(inBag,[{transform:`translateY(${-drop}px)`,easing:'cubic-bezier(.5,0,.9,.6)'},{transform:'translateY(14%)',offset:.5,easing:'ease-out'},{transform:'translateY(-5%)',offset:.75,easing:'ease-in-out'},{transform:'none'}],{duration:560});
+  await new Promise(r=>setTimeout(r,280));if(!on())return;
+  // 3. the packed bag flies up to the cart button
+  const b=bag.getBoundingClientRect(),t=$('cartBtn').getBoundingClientRect(),c=bag.cloneNode(true);c.removeAttribute('id');c.querySelector('#inBag').removeAttribute('id');c.style.margin=0;c.style.transformOrigin='50% 50%';c.dataset.c=pick[id];
+  play(bag,[{transform:'scale(.82)',opacity:.25},{transform:'none',opacity:1}],{duration:600,delay:120,easing:'cubic-bezier(.2,1.25,.35,1)',fill:'backwards'});
+  await arc(c,{x:b.x,y:b.y,w:b.width,h:b.height},{x:t.x+t.width/2-13,y:t.y+t.height/2-14,w:26,h:28},{lift:30,spin:-12,ms:820});if(!on())return;
+  // 4. cart button reacts, count updates, mini cart opens out of it
+  c.remove();run++;showMini();
+  play($('cartBtn'),[{transform:'none'},{transform:'scale(1.25) rotate(-9deg)'},{transform:'scale(.94) rotate(6deg)'},{transform:'none'}],{duration:520,easing:'ease-out'});
+  play($('count'),[{scale:.2},{scale:1.5},{scale:1}],{duration:480,easing:'ease-out'})}
+
+// ---------- controls ----------
+function openDrawer(v){view=v;closeSheet();hideMini();drawDrawer();if(!$('drawer').open)$('drawer').showModal()}
+function setCat(c){cat=c;drawGrid()}
+$('chips').innerHTML=['All','Lighting','Kitchen','Decor'].map(c=>`<button data-cat="${c}">${c}</button>`).join('');
+$('sort').onchange=e=>{sort=e.target.value;drawGrid()};
+$('qStep').onclick=e=>{const b=e.target.closest('button');if(b){qn=Math.max(1,Math.min(10,qn+ +b.dataset.d));drawQuick()}};
+$('qAdd').onclick=()=>add(qid,qn,$('qStage').querySelector('.prod'),$('qAdd'));
+$('sStep').onclick=e=>{const b=e.target.closest('button');if(b)change(last,+b.dataset.d)};
+$('closeSheet').onclick=closeSheet;$('closeMini').onclick=hideMini;$('cartBtn').onclick=()=>openDrawer('cart');$('closeDrawer').onclick=()=>$('drawer').close();$('closeQuick').onclick=()=>$('quick').close();
+$('quick').onclick=e=>{if(e.target===$('quick'))$('quick').close()};
+$('drawer').onclick=e=>{if(e.target===$('drawer')&&e.clientX<$('drawer').getBoundingClientRect().left)return $('drawer').close();const b=e.target.closest('[data-k]');if(b)change(b.dataset.k,+b.dataset.d)};
+document.addEventListener('click',e=>{const b=e.target.closest('[data-go],[data-cat],[data-sw],[data-add],[data-quick]');if(!b)return;const d=b.dataset;
+  if(d.go==='shop')$('drawer').close();else if(d.go)openDrawer(d.go);else if(d.cat)setCat(d.cat);else if(d.sw)setColor(d.sw,d.c);
+  else if(d.add)add(d.add,1,$('p-'+d.add).querySelector('.prod'),b.querySelector('span'));
+  else{qid=d.quick;qn=1;closeSheet();hideMini();drawQuick();$('quick').showModal()}});
+document.addEventListener('keydown',e=>{if(e.key==='Escape'&&!$('drawer').open&&!$('quick').open){closeSheet();hideMini()}});
+drawGrid();drawHead();drawSheet();ITEMS.forEach(p=>warm(p.id));
+}
+</script>
+</body>
+</html>

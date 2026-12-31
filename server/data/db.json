@@ -1,0 +1,3145 @@
+{
+  "categories": [
+    {
+      "id": "cat-raw",
+      "name": "Raw Phool Makhana",
+      "slug": "raw-phool-makhana",
+      "description": "Hand-graded, sun-dried, pure GI-origin Mithila lotus seeds ready for roasting, kheer, or export.",
+      "image": "/images/product-raw-phool.jpg",
+      "active": true
+    },
+    {
+      "id": "cat-roasted",
+      "name": "Roasted & Savoury",
+      "slug": "roasted-savoury",
+      "description": "Slow-roasted in small batches using cold-pressed oils and whole Indian spices.",
+      "image": "/images/product-himalayan-salt.jpg",
+      "active": true
+    },
+    {
+      "id": "cat-sweet",
+      "name": "Sweet & Jaggery",
+      "slug": "sweet-jaggery",
+      "description": "Artisanal organic jaggery, cardamom, and caramelized festive Makhana treats.",
+      "image": "/images/product-caramel-jaggery.jpg",
+      "active": true
+    },
+    {
+      "id": "cat-bulk",
+      "name": "Export & Bulk Packs",
+      "slug": "export-bulk-packs",
+      "description": "Food-grade vacuum and multi-layer wholesale packs graded 4 Suta to 6 Suta+.",
+      "image": "/images/product-bulk-sacks.jpg",
+      "active": true
+    }
+  ],
+  "products": [
+    {
+      "id": "prod-royal-6suta",
+      "slug": "royal-6-suta-handpicked-phool-makhana",
+      "name": "Royal 6-Suta Handpicked Phool Makhana",
+      "tagline": "Extra-large snow-white Mithila export-grade raw lotus seeds",
+      "description": "Harvested from pristine freshwater ponds of Darbhanga and Madhubani in Mithila, our flagship 6-Suta+ Phool Makhana undergoes traditional hearth popping and triple optical grading. Extra-plump, zero shell fragments, and naturally crisp—crafted for discerning kitchens in India, the UK, USA, and Australia.",
+      "categoryId": "cat-raw",
+      "grade": "6 Suta+ (16mm+ Export Jumbo)",
+      "badge": "Bestseller",
+      "images": [
+        "/images/product-raw-phool.jpg",
+        "/images/journey-08-quality-grading.jpg",
+        "/images/journey-06-roasting-popping.jpg"
+      ],
+      "variants": [
+        {
+          "id": "v-r6-100",
+          "label": "100g Pouch",
+          "weightGrams": 100,
+          "priceINR": 249,
+          "compareAtPriceINR": 299,
+          "sku": "ENR-R6-100",
+          "stock": 144,
+          "isWholesaleEligible": true
+        },
+        {
+          "id": "v-r6-250",
+          "label": "250g Family Pack",
+          "weightGrams": 250,
+          "priceINR": 569,
+          "compareAtPriceINR": 675,
+          "sku": "ENR-R6-250",
+          "stock": 93,
+          "isWholesaleEligible": true
+        },
+        {
+          "id": "v-r6-500",
+          "label": "500g Value Tin",
+          "weightGrams": 500,
+          "priceINR": 1089,
+          "compareAtPriceINR": 1290,
+          "sku": "ENR-R6-500",
+          "stock": 42,
+          "isWholesaleEligible": true
+        },
+        {
+          "id": "v-r6-1000",
+          "label": "1kg Chef Reserve",
+          "weightGrams": 1000,
+          "priceINR": 2049,
+          "compareAtPriceINR": 2450,
+          "sku": "ENR-R6-1000",
+          "stock": 18,
+          "isWholesaleEligible": true
+        }
+      ],
+      "nutrition": {
+        "servingSize": "100g",
+        "calories": "347 kcal",
+        "protein": "9.7 g",
+        "carbs": "76.9 g",
+        "fiber": "14.5 g",
+        "fat": "0.1 g",
+        "calcium": "60 mg"
+      },
+      "highlights": [
+        "100% Direct from Mithila Freshwater Ponds",
+        "Naturally Gluten-Free, Vegan & Low Glycemic Index",
+        "Zero Preservatives, Zero Bleaching, Unpolished Purity",
+        "Nitrogen-Flushed Lock-Fresh Export Packaging"
+      ],
+      "featured": true,
+      "status": "active",
+      "seo": {
+        "title": "Royal 6-Suta Handpicked Phool Makhana | Eatsnroots LLP",
+        "description": "Buy export-grade 6-Suta Mithila Phool Makhana online from Eatsnroots LLP. Direct from Indian farmers, ships to India, UK, USA & Australia.",
+        "keywords": "6 suta makhana, phool makhana export, fox nuts india, eatsnroots makhana"
+      },
+      "rating": 4.9,
+      "reviewCount": 42,
+      "createdAt": "2026-09-16T10:00:00.000Z"
+    },
+    {
+      "id": "prod-himalayan-salt",
+      "slug": "himalayan-pink-salt-cracked-pepper-makhana",
+      "name": "Himalayan Pink Salt & Cracked Pepper",
+      "tagline": "Slow-roasted in olive oil with hand-crushed Malabar pepper",
+      "description": "Light, airy 5-Suta+ popped Makhana slowly drum-roasted to golden perfection and tumbled with mineral-rich Himalayan pink salt and freshly cracked Tellicherry black pepper. A guilt-free, high-fiber everyday crunch that pairs effortlessly with evening chai or wine.",
+      "categoryId": "cat-roasted",
+      "grade": "5 Suta+ Roasted Crisp",
+      "badge": "Chef Favourite",
+      "images": [
+        "/images/product-himalayan-salt.jpg",
+        "/images/product-raw-phool.jpg"
+      ],
+      "variants": [
+        {
+          "id": "v-hs-100",
+          "label": "100g Resealable Pack",
+          "weightGrams": 100,
+          "priceINR": 279,
+          "compareAtPriceINR": 325,
+          "sku": "ENR-HS-100",
+          "stock": 109
+        },
+        {
+          "id": "v-hs-250",
+          "label": "250g Sharing Jar",
+          "weightGrams": 250,
+          "priceINR": 629,
+          "compareAtPriceINR": 749,
+          "sku": "ENR-HS-250",
+          "stock": 64
+        },
+        {
+          "id": "v-hs-500",
+          "label": "500g Pantry Pack",
+          "weightGrams": 500,
+          "priceINR": 1189,
+          "compareAtPriceINR": 1399,
+          "sku": "ENR-HS-500",
+          "stock": 26
+        }
+      ],
+      "nutrition": {
+        "servingSize": "100g",
+        "calories": "412 kcal",
+        "protein": "9.2 g",
+        "carbs": "69.4 g",
+        "fiber": "12.1 g",
+        "fat": "9.8 g",
+        "calcium": "58 mg"
+      },
+      "highlights": [
+        "Slow-Roasted — Never Deep Fried",
+        "Real Tellicherry Pepper & Pure Himalayan Pink Salt",
+        "68% Less Fat Than Traditional Potato Chips",
+        "Packed Within 24 Hours of Roasting"
+      ],
+      "featured": true,
+      "status": "active",
+      "seo": {
+        "title": "Himalayan Pink Salt & Cracked Pepper Roasted Makhana | Eatsnroots",
+        "description": "Crunchy roasted Makhana seasoned with Himalayan pink salt and cracked black pepper. Healthy gluten-free Indian superfood snack.",
+        "keywords": "roasted makhana, himalayan pink salt fox nuts, healthy indian snacks"
+      },
+      "rating": 4.8,
+      "reviewCount": 31,
+      "createdAt": "2026-10-01T10:00:00.000Z"
+    },
+    {
+      "id": "prod-peri-peri",
+      "slug": "smoky-peri-peri-kashmiri-chili-makhana",
+      "name": "Smoky Peri-Peri & Kashmiri Chili",
+      "tagline": "Bold fiery spice blend tempered with zesty citrus notes",
+      "description": "Crafted for spice lovers who refuse to compromise on nutrition. Our extra-crunchy popped lotus seeds are coated in an artisanal spice dust of sun-dried Kashmiri red chilies, smoked paprika, garlic, oregano, and tangy lime—delivering bold warmth with zero MSG or artificial colours.",
+      "categoryId": "cat-roasted",
+      "grade": "5 Suta+ Export Crisp",
+      "badge": "Trending",
+      "images": [
+        "/images/product-peri-peri.jpg",
+        "/images/journey-09-packaging-delivery.jpg"
+      ],
+      "variants": [
+        {
+          "id": "v-pp-100",
+          "label": "100g Pack",
+          "weightGrams": 100,
+          "priceINR": 289,
+          "compareAtPriceINR": 340,
+          "sku": "ENR-PP-100",
+          "stock": 87
+        },
+        {
+          "id": "v-pp-250",
+          "label": "250g Pack",
+          "weightGrams": 250,
+          "priceINR": 649,
+          "compareAtPriceINR": 760,
+          "sku": "ENR-PP-250",
+          "stock": 39
+        },
+        {
+          "id": "v-pp-500",
+          "label": "500g Party Pack",
+          "weightGrams": 500,
+          "priceINR": 1229,
+          "compareAtPriceINR": 1450,
+          "sku": "ENR-PP-500",
+          "stock": 12
+        }
+      ],
+      "nutrition": {
+        "servingSize": "100g",
+        "calories": "421 kcal",
+        "protein": "9.1 g",
+        "carbs": "68.8 g",
+        "fiber": "11.9 g",
+        "fat": "10.6 g",
+        "calcium": "54 mg"
+      },
+      "highlights": [
+        "Zero MSG, Zero Artificial Colours or Flavours",
+        "Authentic Kashmiri Chili & Smoked Paprika",
+        "High Plant Protein & Rich Antioxidants",
+        "Loved Across UK, USA & Australian Snack Aisles"
+      ],
+      "featured": true,
+      "status": "active",
+      "seo": {
+        "title": "Smoky Peri-Peri & Kashmiri Chili Makhana | Eatsnroots LLP",
+        "description": "Fiery yet wholesome peri-peri roasted Makhana made with Kashmiri chili and whole spices.",
+        "keywords": "peri peri makhana, spicy fox nuts, roasted lotus seeds"
+      },
+      "rating": 4.9,
+      "reviewCount": 27,
+      "createdAt": "2026-10-14T10:00:00.000Z"
+    },
+    {
+      "id": "prod-jaggery-cardamom",
+      "slug": "organic-jaggery-cardamom-gur-makhana",
+      "name": "Organic Jaggery & Green Cardamom",
+      "tagline": "Traditional festive Gur Makhana glazed with Idukki elaichi",
+      "description": "A nostalgic Indian heirloom treat elevated to export perfection. Crisp popped Makhana is delicately lacquered in single-origin organic sugarcane jaggery, crushed Idukki green cardamom pods, and toasted white sesame—refined-sugar-free sweetness that melts into a warm crunch.",
+      "categoryId": "cat-sweet",
+      "grade": "6 Suta Glazed Reserve",
+      "badge": "No Refined Sugar",
+      "images": [
+        "/images/product-caramel-jaggery.jpg",
+        "/images/about-farmers-portrait.jpg"
+      ],
+      "variants": [
+        {
+          "id": "v-jc-100",
+          "label": "100g Pouch",
+          "weightGrams": 100,
+          "priceINR": 299,
+          "compareAtPriceINR": 350,
+          "sku": "ENR-JC-100",
+          "stock": 74
+        },
+        {
+          "id": "v-jc-250",
+          "label": "250g Gift Tin",
+          "weightGrams": 250,
+          "priceINR": 689,
+          "compareAtPriceINR": 799,
+          "sku": "ENR-JC-250",
+          "stock": 31
+        },
+        {
+          "id": "v-jc-500",
+          "label": "500g Festive Box",
+          "weightGrams": 500,
+          "priceINR": 1299,
+          "compareAtPriceINR": 1499,
+          "sku": "ENR-JC-500",
+          "stock": 9
+        }
+      ],
+      "nutrition": {
+        "servingSize": "100g",
+        "calories": "394 kcal",
+        "protein": "7.8 g",
+        "carbs": "81.2 g",
+        "fiber": "9.6 g",
+        "fat": "3.2 g",
+        "calcium": "82 mg"
+      },
+      "highlights": [
+        "100% Refined-Sugar-Free Organic Jaggery Glaze",
+        "Aromatic Hand-Pounded Kerala Green Cardamom",
+        "Rich in Iron & Natural Minerals",
+        "Ideal Healthy Dessert & Festive Gift"
+      ],
+      "featured": true,
+      "status": "active",
+      "seo": {
+        "title": "Organic Jaggery & Cardamom Gur Makhana | Eatsnroots",
+        "description": "Healthy sweet Makhana glazed with pure organic jaggery and Idukki green cardamom.",
+        "keywords": "gur makhana, jaggery makhana, sweet fox nuts, sugar free indian snack"
+      },
+      "rating": 5,
+      "reviewCount": 19,
+      "createdAt": "2026-10-26T10:00:00.000Z"
+    },
+    {
+      "id": "prod-mint-pudina",
+      "slug": "garden-mint-pudina-chaat-makhana",
+      "name": "Garden Mint & Pudina Zing",
+      "tagline": "Refreshing dehydrated mint leaves, black salt & dry mango",
+      "description": "Bright, herbaceous, and irresistibly fresh. Crisp roasted Makhana tossed with shade-dried Indian garden pudina, roasted cumin, Himalayan black salt (kala namak), and tangy amchur—capturing the vibrant soul of traditional Indian street flavours in a clean, light superfood.",
+      "categoryId": "cat-roasted",
+      "grade": "5 Suta+ Crisp",
+      "badge": "Fresh Harvest",
+      "images": [
+        "/images/product-mint-pudina.jpg",
+        "/images/product-raw-phool.jpg"
+      ],
+      "variants": [
+        {
+          "id": "v-mp-100",
+          "label": "100g Pack",
+          "weightGrams": 100,
+          "priceINR": 269,
+          "compareAtPriceINR": 315,
+          "sku": "ENR-MP-100",
+          "stock": 94
+        },
+        {
+          "id": "v-mp-250",
+          "label": "250g Family Pack",
+          "weightGrams": 250,
+          "priceINR": 609,
+          "compareAtPriceINR": 720,
+          "sku": "ENR-MP-250",
+          "stock": 47
+        },
+        {
+          "id": "v-mp-500",
+          "label": "500g Value Pack",
+          "weightGrams": 500,
+          "priceINR": 1149,
+          "compareAtPriceINR": 1350,
+          "sku": "ENR-MP-500",
+          "stock": 20
+        }
+      ],
+      "nutrition": {
+        "servingSize": "100g",
+        "calories": "408 kcal",
+        "protein": "9.3 g",
+        "carbs": "70.1 g",
+        "fiber": "12.4 g",
+        "fat": "9.4 g",
+        "calcium": "61 mg"
+      },
+      "highlights": [
+        "Real Shade-Dried Mint & Roasted Jeera",
+        "Digestive Kala Namak & Natural Amchur Tang",
+        "Zero Trans Fat & Cholesterol Free",
+        "Light, Crisp Texture Sealed for Peak Freshness"
+      ],
+      "featured": true,
+      "status": "active",
+      "seo": {
+        "title": "Garden Mint & Pudina Roasted Makhana | Eatsnroots LLP",
+        "description": "Tangy pudina roasted lotus seeds made with real mint, roasted cumin, and kala namak.",
+        "keywords": "pudina makhana, mint fox nuts, tangy healthy snacks"
+      },
+      "rating": 4.8,
+      "reviewCount": 22,
+      "createdAt": "2026-11-04T10:00:00.000Z"
+    },
+    {
+      "id": "prod-5suta-classic",
+      "slug": "classic-5-suta-everyday-raw-makhana",
+      "name": "Classic 5-Suta Everyday Raw Makhana",
+      "tagline": "Uniform, snow-white everyday staple for cooking, roasting & kheer",
+      "description": "Sourced directly from our partner farmer collectives in Bihar, our Classic 5-Suta Makhana offers an exceptional balance of plump pop size, creamy texture, and everyday value. Cleaned through multi-stage air aspiration and hand-inspected in our hygienic facility.",
+      "categoryId": "cat-raw",
+      "grade": "5 Suta Standard (13–15mm)",
+      "badge": "Everyday Value",
+      "images": [
+        "/images/product-bulk-sacks.jpg",
+        "/images/product-raw-phool.jpg"
+      ],
+      "variants": [
+        {
+          "id": "v-c5-250",
+          "label": "250g Pack",
+          "weightGrams": 250,
+          "priceINR": 449,
+          "compareAtPriceINR": 525,
+          "sku": "ENR-C5-250",
+          "stock": 126,
+          "isWholesaleEligible": true
+        },
+        {
+          "id": "v-c5-500",
+          "label": "500g Pack",
+          "weightGrams": 500,
+          "priceINR": 859,
+          "compareAtPriceINR": 999,
+          "sku": "ENR-C5-500",
+          "stock": 68,
+          "isWholesaleEligible": true
+        },
+        {
+          "id": "v-c5-1000",
+          "label": "1kg Bulk Pouch",
+          "weightGrams": 1000,
+          "priceINR": 1649,
+          "compareAtPriceINR": 1950,
+          "sku": "ENR-C5-1000",
+          "stock": 8,
+          "isWholesaleEligible": true
+        }
+      ],
+      "nutrition": {
+        "servingSize": "100g",
+        "calories": "347 kcal",
+        "protein": "9.7 g",
+        "carbs": "76.9 g",
+        "fiber": "14.5 g",
+        "fat": "0.1 g",
+        "calcium": "60 mg"
+      },
+      "highlights": [
+        "Clean, Shell-Free Graded Lotus Seeds",
+        "Ideal for Home Roasting, Curries & Makhana Kheer",
+        "Direct Farmer Fair-Price Sourcing",
+        "Available in Retail & Wholesale Master Packs"
+      ],
+      "featured": true,
+      "status": "active",
+      "seo": {
+        "title": "Classic 5-Suta Raw Makhana | Eatsnroots LLP",
+        "description": "Everyday 5-Suta raw Phool Makhana directly from Bihar farmers in 250g, 500g, and 1kg packs.",
+        "keywords": "5 suta makhana, raw fox nuts 1kg, buy makhana online"
+      },
+      "rating": 4.7,
+      "reviewCount": 16,
+      "createdAt": "2026-11-10T10:00:00.000Z"
+    }
+  ],
+  "bulkCatalogue": [
+    {
+      "id": "bulk-6suta-plus",
+      "grade": "6 Suta+ (Export Jumbo)",
+      "name": "Premium Export Jumbo Phool Makhana",
+      "sizeMm": "16mm – 20mm+",
+      "moistureMax": "≤ 5.5%",
+      "availableKg": 4800,
+      "moqKg": 50,
+      "indicativePriceRangeINR": "₹1,380 – ₹1,620 / kg",
+      "packagingOptions": [
+        "5kg Nitrogen Vacuum Bags",
+        "10kg Food-Grade HDPE Sacks",
+        "Private Label Retail Pouches"
+      ],
+      "idealFor": "International Supermarkets (UK/USA/AU), Luxury D2C Brands & Export Distributors",
+      "image": "/images/product-raw-phool.jpg"
+    },
+    {
+      "id": "bulk-5suta",
+      "grade": "5 Suta (Premium Commercial)",
+      "name": "Graded 5-Suta Handpicked Makhana",
+      "sizeMm": "13mm – 16mm",
+      "moistureMax": "≤ 6.0%",
+      "availableKg": 7500,
+      "moqKg": 100,
+      "indicativePriceRangeINR": "₹1,120 – ₹1,320 / kg",
+      "packagingOptions": [
+        "10kg Master Cartons",
+        "15kg Laminated Poly-Lined Sacks",
+        "Custom Branded Pouches"
+      ],
+      "idealFor": "Retailers, Regional Wholesalers, Snack Manufacturers & Hotels",
+      "image": "/images/product-bulk-sacks.jpg"
+    },
+    {
+      "id": "bulk-4suta",
+      "grade": "4 Suta (Culinary & Processing)",
+      "name": "Standard 4-Suta Processing Grade",
+      "sizeMm": "11mm – 13mm",
+      "moistureMax": "≤ 6.5%",
+      "availableKg": 6200,
+      "moqKg": 150,
+      "indicativePriceRangeINR": "₹920 – ₹1,080 / kg",
+      "packagingOptions": [
+        "15kg Vacuum Packs",
+        "20kg Bulk Gunny + Liner Bags"
+      ],
+      "idealFor": "Restaurants, Catering Kitchens, Sweet Makers & Flour/Protein Processors",
+      "image": "/images/journey-08-quality-grading.jpg"
+    },
+    {
+      "id": "bulk-flavoured-oem",
+      "grade": "Private Label / OEM Flavoured",
+      "name": "Custom Roasted & Flavoured Bulk Makhana",
+      "sizeMm": "5 Suta+ / 6 Suta",
+      "moistureMax": "≤ 3.5%",
+      "availableKg": 3000,
+      "moqKg": 100,
+      "indicativePriceRangeINR": "₹1,450 – ₹1,890 / kg",
+      "packagingOptions": [
+        "Custom Printed Stand-Up Pouches (30g–250g)",
+        "Nitrogen-Flushed Bulk Liners",
+        "Export-Ready Retail Display Boxes"
+      ],
+      "idealFor": "Health Food Brands, Airlines, Corporate Gifting & Global Private Label",
+      "image": "/images/product-himalayan-salt.jpg"
+    }
+  ],
+  "journeyStages": [
+    {
+      "id": "stage-1",
+      "order": 1,
+      "title": "Origin of Makhana",
+      "subtitle": "The Ancient Aquatic Superfood (Euryale ferox)",
+      "phase": "Farm",
+      "description": "Makhana—also known as Fox Nuts or Gorgon Nuts—originates from Euryale ferox, an extraordinary aquatic water-lily native to the fertile freshwater wetlands of Mithila in Bihar, India. Revered in Ayurveda for centuries, every plump white puff begins life deep beneath calm pond waters.",
+      "farmerQuote": "“Our ponds have nourished generations. Makhana is not just a crop—it is our living heritage.”",
+      "image": "/images/hero-pond-harvest.jpg",
+      "published": true,
+      "durationLabel": "Heritage Origin"
+    },
+    {
+      "id": "stage-2",
+      "order": 2,
+      "title": "Cultivation in Freshwater Ponds",
+      "subtitle": "Nurtured Naturally in Mineral-Rich Waters",
+      "phase": "Farm",
+      "description": "Between December and February, skilled farming families broadcast healthy Makhana seeds into shallow, nutrient-rich freshwater ponds and wetlands. Grown harmoniously with natural aquatic ecosystems, the crop thrives in warm sunshine and alluvial silt without harsh synthetic interventions.",
+      "farmerQuote": "“Pure water and patient care are the secret to sweet, snow-white seeds.”",
+      "image": "/images/journey-02-cultivation.jpg",
+      "published": true,
+      "durationLabel": "Months 1–2"
+    },
+    {
+      "id": "stage-3",
+      "order": 3,
+      "title": "Plant Growth & Flowering",
+      "subtitle": "Giant Floating Leaves & Violet Blossoms",
+      "phase": "Farm",
+      "description": "By spring, massive circular leaves spanning over a metre blanket the pond surface, crowned with striking purple-violet blossoms. Beneath the water, spongy fruits slowly mature—each cradling dozens of glossy dark seeds waiting to ripen naturally and settle onto the soft pond bed.",
+      "image": "/images/journey-01-origin.jpg",
+      "published": true,
+      "durationLabel": "Months 3–6"
+    },
+    {
+      "id": "stage-4",
+      "order": 4,
+      "title": "Traditional Harvesting",
+      "subtitle": "Skilled Hand-Harvesting by Mithila Farmers",
+      "phase": "Farm",
+      "description": "Harvesting Makhana is one of India’s most demanding traditional agricultural crafts. Farmers wade chest-deep into the ponds at dawn, sweeping the muddy pond floor using traditional bamboo sieves (ganja) to carefully gather every sunken seed by hand.",
+      "farmerQuote": "“Every handful requires breath, balance, and decades of generational skill.”",
+      "image": "/images/journey-03-harvesting.jpg",
+      "published": true,
+      "durationLabel": "Months 7–8"
+    },
+    {
+      "id": "stage-5",
+      "order": 5,
+      "title": "Seed Separation, Cleaning & Drying",
+      "subtitle": "Washing Away Pond Silt & Golden Sun-Drying",
+      "phase": "Farm",
+      "description": "Freshly harvested black seeds (guri) are thoroughly washed in clean water to remove aquatic pulp and silt, gently trampled to separate outer membranes, and spread across woven bamboo mats under the warm Indian sun until ideal moisture balance is reached.",
+      "image": "/images/village-courtyard-craft.jpg",
+      "published": true,
+      "durationLabel": "3–5 Days"
+    },
+    {
+      "id": "stage-6",
+      "order": 6,
+      "title": "Transportation to Factory",
+      "subtitle": "Traceable Farm-Gate Procurement & Transit",
+      "phase": "Transit",
+      "description": "We procure directly from partner farmer collectives at fair, transparent prices. Breathable, batch-tagged jute sacks of sun-dried raw seeds are transported straight from village collection centres to the Eatsnroots processing facility—eliminating middlemen and preserving full batch traceability.",
+      "image": "/images/journey-05-transport.jpg",
+      "published": true,
+      "durationLabel": "Farm-to-Factory"
+    },
+    {
+      "id": "stage-7",
+      "order": 7,
+      "title": "Factory Processing & Sorting",
+      "subtitle": "Precision Pre-Cleaning & Size Calibration",
+      "phase": "Factory",
+      "description": "At our modern, FSSAI-compliant facility, raw seeds pass through gentle destoners, air aspirators, and calibrated mesh graders. Sorting seeds by diameter before roasting ensures uniform heat transfer and consistently plump pops across every batch.",
+      "image": "/images/journey-07-factory-processing.jpg",
+      "published": true,
+      "durationLabel": "Pre-Processing"
+    },
+    {
+      "id": "stage-8",
+      "order": 8,
+      "title": "Traditional Roasting & Popping",
+      "subtitle": "Fire, Timing & Artisanal Hand-Popping Mastery",
+      "phase": "Factory",
+      "description": "Seeds are tempered, roasted in cast-iron pans at exact high temperatures, and struck swiftly with a seasoned wooden mallet (thapi). In a split second, the dark hard shell shatters and the inner kernel blossoms into a crisp, snow-white Makhana puff.",
+      "farmerQuote": "“A second too early or too late changes everything—our artisans listen for the perfect pop.”",
+      "image": "/images/journey-06-roasting-popping.jpg",
+      "published": true,
+      "durationLabel": "Artisan Popping"
+    },
+    {
+      "id": "stage-9",
+      "order": 9,
+      "title": "Quality Checking & Grading",
+      "subtitle": "Strict Multi-Stage Suta Grading & Purity Audits",
+      "phase": "Factory",
+      "description": "Every popped batch is meticulously graded into 4 Suta, 5 Suta, and Export Jumbo 6 Suta+ tiers. Our quality specialists inspect puff diameter, crispness, snow-white appearance, moisture levels, and zero-husk purity to meet Indian, UK, US, and Australian food safety standards.",
+      "image": "/images/journey-08-quality-grading.jpg",
+      "published": true,
+      "durationLabel": "QA Certified"
+    },
+    {
+      "id": "stage-10",
+      "order": 10,
+      "title": "Hygienic Packaging",
+      "subtitle": "Lock-Fresh Sealing for Domestic & Export Longevity",
+      "phase": "Factory",
+      "description": "In climate-controlled hygiene zones, graded raw and slow-roasted flavoured Makhana are weighed and nitrogen-flushed into moisture-barrier retail pouches, gourmet tins, or vacuum-sealed wholesale master cartons—locking in crunch for months without preservatives.",
+      "image": "/images/journey-09-packaging-delivery.jpg",
+      "published": true,
+      "durationLabel": "Nitrogen Flushed"
+    },
+    {
+      "id": "stage-11",
+      "order": 11,
+      "title": "Final Journey to Your Table",
+      "subtitle": "From Mithila Roots to Homes & Retailers Worldwide",
+      "phase": "Delivery",
+      "description": "From our dispatch bays, packaged Eatsnroots Makhana travels seamlessly to doorstep customers across India and export partners in the UK, USA, and Australia—delivering the pure labour of Indian farmers straight to your family’s bowl.",
+      "image": "/images/about-farmers-portrait.jpg",
+      "published": true,
+      "durationLabel": "Global Delivery"
+    }
+  ],
+  "factoryMedia": [
+    {
+      "id": "fm-1",
+      "title": "Modern Hygienic Processing Hall",
+      "category": "Infrastructure",
+      "mediaType": "image",
+      "url": "/images/journey-07-factory-processing.jpg",
+      "description": "Climate-controlled stainless-steel processing bays built to ISO & FSSAI hygiene benchmarks for domestic and export compliance.",
+      "published": true,
+      "createdAt": "2026-11-05T10:00:00.000Z"
+    },
+    {
+      "id": "fm-2",
+      "title": "Optical & Calibrated Suta Grading Line",
+      "category": "Machinery & Equipment",
+      "mediaType": "image",
+      "url": "/images/journey-08-quality-grading.jpg",
+      "description": "Precision vibratory sieves and multi-stage grading benches separating 4 Suta, 5 Suta, and 6 Suta+ export jumbo kernels.",
+      "published": true,
+      "createdAt": "2026-11-07T10:00:00.000Z"
+    },
+    {
+      "id": "fm-3",
+      "title": "Traditional Hearth Roasting & Popping Craft",
+      "category": "Processing Videos",
+      "mediaType": "video",
+      "url": "/images/journey-06-roasting-popping.jpg",
+      "posterUrl": "/images/journey-06-roasting-popping.jpg",
+      "description": "Watch how master roasters bring raw guri seeds to exact popping temperature before crafting crisp snow-white puffs.",
+      "published": true,
+      "createdAt": "2026-11-10T10:00:00.000Z"
+    },
+    {
+      "id": "fm-4",
+      "title": "Nitrogen-Flush Pouch Sealing & Export Packing",
+      "category": "Worker & Packaging",
+      "mediaType": "image",
+      "url": "/images/journey-09-packaging-delivery.jpg",
+      "description": "Trained packaging teams in full food-safety gear sealing moisture-barrier pouches and export-ready corrugated master cartons.",
+      "published": true,
+      "createdAt": "2026-11-15T10:00:00.000Z"
+    },
+    {
+      "id": "fm-5",
+      "title": "Moisture, Crispness & Zero-Shell QC Audit",
+      "category": "Quality Checking",
+      "mediaType": "video",
+      "url": "/images/journey-08-quality-grading.jpg",
+      "posterUrl": "/images/journey-08-quality-grading.jpg",
+      "description": "Every single lot is lab-tested for moisture (<5.5%), bulk density, micro-safety, and manual visual purity before dispatch.",
+      "published": true,
+      "createdAt": "2026-11-20T10:00:00.000Z"
+    },
+    {
+      "id": "fm-6",
+      "title": "Direct Farm-Gate Raw Seed Intake Bay",
+      "category": "Infrastructure",
+      "mediaType": "image",
+      "url": "/images/journey-05-transport.jpg",
+      "description": "Batch-coded farm intake weighing and moisture logging directly from Mithila grower cooperatives.",
+      "published": true,
+      "createdAt": "2026-11-25T10:00:00.000Z"
+    }
+  ],
+  "homepageCMS": {
+    "announcementBar": {
+      "enabled": true,
+      "text": "Direct from Mithila, Bihar · Free India Delivery above ₹999 · Ships to India, UK, USA & Australia · Code ROOTS15",
+      "ctaLabel": "Explore Store",
+      "ctaLink": "/shop"
+    },
+    "hero": {
+      "badgeText": "Mithila, Bihar · Freshwater Pond Harvest",
+      "headline": "From Mithila’s Sacred Ponds to Your Table.",
+      "subheadline": "Hand-harvested at dawn by village farming families, sun-dried in rural courtyards, traditionally popped, and sealed at peak purity for homes and global partners.",
+      "primaryCta": "Explore the Collection",
+      "secondaryCta": "Watch Village Documentary",
+      "mediaType": "image",
+      "mediaUrl": "http://localhost:4000/images/village-dawn-harvest.jpg"
+    },
+    "farmToTableVideo": {
+      "eyebrow": "Mithila Heritage Film",
+      "title": "From Farm to Your Table",
+      "subtitle": "Experience the authentic 8-scene journey connecting Mithila’s pond farmers, our hygienic processing facility, and kitchens across the globe.",
+      "customVideoUrl": "",
+      "scenes": [
+        {
+          "id": "sc-1",
+          "sceneNumber": 1,
+          "title": "Cultivation",
+          "description": "How Makhana (Euryale ferox) is cultivated and grown naturally in freshwater ponds.",
+          "overlayText": "01 · Born in Mithila’s Freshwater Ponds",
+          "imageUrl": "http://localhost:4000/images/journey-02-cultivation.jpg"
+        },
+        {
+          "id": "sc-2",
+          "sceneNumber": 2,
+          "title": "Harvesting",
+          "description": "How farmers traditionally harvest submerged Makhana seeds from ponds at dawn.",
+          "overlayText": "02 · Hand-Harvested by Skilled Pond Farmers",
+          "imageUrl": "http://localhost:4000/images/journey-03-harvesting.jpg"
+        },
+        {
+          "id": "sc-3",
+          "sceneNumber": 3,
+          "title": "Seed Collection",
+          "description": "Separation, clean-water washing, and golden sun-drying of harvested seeds.",
+          "overlayText": "03 · Cleaned & Sun-Dried in Natural Warmth",
+          "imageUrl": "http://localhost:4000/images/journey-04-cleaning-drying.jpg"
+        },
+        {
+          "id": "sc-4",
+          "sceneNumber": 4,
+          "title": "Transportation to Factory",
+          "description": "Direct, traceable transport of raw batch-tagged seeds from farms to our facility.",
+          "overlayText": "04 · Direct Farm-to-Factory Transit",
+          "imageUrl": "http://localhost:4000/images/journey-05-transport.jpg"
+        },
+        {
+          "id": "sc-5",
+          "sceneNumber": 5,
+          "title": "Factory Processing",
+          "description": "Precision cleaning, sorting, artisanal roasting, and traditional hand-popping.",
+          "overlayText": "05 · Cleaned, Roasted & Traditionally Popped",
+          "imageUrl": "http://localhost:4000/images/journey-06-roasting-popping.jpg"
+        },
+        {
+          "id": "sc-6",
+          "sceneNumber": 6,
+          "title": "Quality Checking",
+          "description": "Strict size grading (4–6 Suta+), texture check, and export hygiene inspection.",
+          "overlayText": "06 · Triple-Inspected for Export Purity",
+          "imageUrl": "http://localhost:4000/images/journey-08-quality-grading.jpg"
+        },
+        {
+          "id": "sc-7",
+          "sceneNumber": 7,
+          "title": "Packaging",
+          "description": "Hygienic nitrogen-flushed sealing and preparation of retail & bulk finished packs.",
+          "overlayText": "07 · Hygienically Sealed for Peak Crunch",
+          "imageUrl": "http://localhost:4000/images/journey-09-packaging-delivery.jpg"
+        },
+        {
+          "id": "sc-8",
+          "sceneNumber": 8,
+          "title": "Delivery to Customers",
+          "description": "How packaged Eatsnroots Makhana reaches distributors, retailers, and families worldwide.",
+          "overlayText": "08 · Delivered from Our Roots to Your Table",
+          "imageUrl": "http://localhost:4000/images/about-farmers-portrait.jpg"
+        }
+      ]
+    },
+    "collectionSection": {
+      "eyebrow": "Explore Our Makhana Collection",
+      "title": "Pure, Crisp & Hand-Graded Varieties",
+      "subtitle": "Every pouch carries full pond-to-pack traceability—available in flexible weights from 100g tasting packs to 1kg reserve tins."
+    },
+    "wholesaleBanner": {
+      "eyebrow": "Wholesale, Export & Private Label",
+      "title": "Partner With Eatsnroots for Bulk & Export Makhana",
+      "subtitle": "Direct factory supply for retailers, supermarkets, wholesalers, distributors, hotels, restaurants, and global food brands across India, UK, USA & Australia.",
+      "moqHighlight": "MOQ starting from 50 kg · 4 Suta, 5 Suta & 6 Suta+ Export Grades · Custom Private-Label Packaging",
+      "ctaLabel": "Explore Bulk Catalogue & Request Quote",
+      "imageUrl": "http://localhost:4000/images/product-bulk-sacks.jpg"
+    },
+    "ourStory": {
+      "eyebrow": "Our Story · About Eatsnroots",
+      "title": "Rooted in Soil, Driven by Farmers, Crafted for the World",
+      "intro": "Eatsnroots LLP was born from a simple conviction: the world deserves to experience India’s most sacred aquatic superfood exactly as nature intended—pure, traceable, and deeply respectful of the hands that harvest it.",
+      "beginning": "What started as a grassroots journey across the freshwater wetlands of Mithila grew into a vertically integrated farm-to-factory movement—bridging traditional pond agriculture with modern global food safety.",
+      "farmerConnection": "We work side-by-side with over 250 Mithila farming families, guaranteeing fair farm-gate pricing, direct procurement without middlemen, and year-round support for sustainable wetland cultivation.",
+      "qualityCommitment": "Every lot undergoes rigorous moisture testing, Suta size grading, zero-shell optical sorting, and nitrogen-flushed packaging inside our hygienic facility—ready for families from Mumbai to London, New York, and Sydney.",
+      "mission": "To elevate traditional Indian Makhana into a globally celebrated everyday superfood while creating dignified, transparent prosperity for our farming communities.",
+      "vision": "To be the world’s most trusted farm-to-table Makhana house—synonymous with authenticity, purity, and farmer-first craftsmanship.",
+      "quote": "“From our roots to your table, bringing nature closer to you.”",
+      "imageUrl": "http://localhost:4000/images/about-farmers-portrait.jpg",
+      "secondaryImageUrl": "http://localhost:4000/images/journey-03-harvesting.jpg"
+    },
+    "factorySection": {
+      "eyebrow": "Inside Our Facility",
+      "title": "Where Tradition Meets Hygienic Precision",
+      "subtitle": "Take a transparent look inside our sorting halls, roasting hearths, quality labs, and export packaging lines."
+    },
+    "testimonialsSection": {
+      "eyebrow": "Loved Across Continents",
+      "title": "Stories From Our Global Community",
+      "subtitle": "Verified reviews from families, chefs, and wholesale partners across India, UK, USA, and Australia."
+    },
+    "visibility": {
+      "hero": true,
+      "video": true,
+      "collection": true,
+      "wholesale": true,
+      "journey": true,
+      "factory": true,
+      "ourStory": true,
+      "testimonials": true,
+      "promoStrip": true
+    },
+    "priceTicker": {
+      "enabled": true,
+      "badgeLabel": "Today’s Mithila Makhana Rates (Per 1 kg)",
+      "updatedLabel": "Direct From Darbhanga & Madhubani Mandi",
+      "items": [
+        {
+          "id": "pt-3suta",
+          "grade": "3+ SUTA",
+          "subtitle": "Budget Grade · Clean & Crisp",
+          "sizeSpec": "~10–13 mm",
+          "priceRange": "~₹800 / kg",
+          "bulkNote": "Mandi estimates vary by cleanliness",
+          "highlight": true
+        },
+        {
+          "id": "pt-4suta",
+          "grade": "4 SUTA",
+          "subtitle": "Economy · Everyday Cooking & Roasting",
+          "sizeSpec": "12–14 mm",
+          "priceRange": "₹700–₹1500/ kg",
+          "bulkNote": "Wholesale & Online",
+          "highlight": true
+        },
+        {
+          "id": "pt-5suta",
+          "grade": "5+ SUTA",
+          "subtitle": "Handpicked · Larger & Uniform",
+          "sizeSpec": "14–16 mm",
+          "priceRange": "₹1,299–₹1,351 / kg",
+          "bulkNote": "Retail & Bulk Packs",
+          "highlight": true
+        },
+        {
+          "id": "pt-6hp",
+          "grade": "6+ HP SUTA",
+          "subtitle": "Jumbo Export Grade · Handpicked",
+          "sizeSpec": "16–20+ mm",
+          "priceRange": "~₹1,499 / kg",
+          "bulkNote": "Bulk/Wholesale ₹1,200–₹1,700 / kg",
+          "highlight": true
+        },
+        {
+          "id": "pt-my2yeio9",
+          "grade": "2+ SUTA",
+          "subtitle": "Handpicked Grade",
+          "sizeSpec": "16–20 mm",
+          "priceRange": "100009 / kg",
+          "bulkNote": "Bulk & Export",
+          "highlight": true
+        }
+      ]
+    }
+  },
+  "customers": [
+    {
+      "id": "cust-mxzr8pu6-839e47",
+      "name": "ankita",
+      "email": "naiankita57@gmail.com",
+      "phone": "7861801556",
+      "countryCode": "+91",
+      "country": "India",
+      "registrationDate": "2026-12-23T06:31:39.726Z",
+      "status": "Active",
+      "whatsappOptIn": true,
+      "whatsappMarketingOptIn": true,
+      "preferredLanguage": "hi",
+      "totalOrders": 3,
+      "totalSpentINR": 3629,
+      "savedAddresses": []
+    },
+    {
+      "id": "cust-1",
+      "name": "Ananya Sharma",
+      "email": "ananya.sharma@example.com",
+      "phone": "9820145678",
+      "countryCode": "+91",
+      "country": "India",
+      "registrationDate": "2026-10-31T10:00:00.000Z",
+      "status": "Active",
+      "whatsappOptIn": true,
+      "whatsappMarketingOptIn": true,
+      "preferredLanguage": "hi",
+      "totalOrders": 3,
+      "totalSpentINR": 4165,
+      "savedAddresses": [
+        {
+          "fullName": "Ananya Sharma",
+          "phone": "+91 9820145678",
+          "line1": "1402 Sea Breeze Towers, Bandra West",
+          "city": "Mumbai",
+          "state": "Maharashtra",
+          "postalCode": "400050",
+          "country": "India"
+        }
+      ]
+    },
+    {
+      "id": "cust-2",
+      "name": "Oliver Bennett",
+      "email": "oliver.bennett@example.co.uk",
+      "phone": "7700900412",
+      "countryCode": "+44",
+      "country": "UK",
+      "registrationDate": "2026-11-13T10:00:00.000Z",
+      "status": "Active",
+      "whatsappOptIn": true,
+      "whatsappMarketingOptIn": true,
+      "preferredLanguage": "en",
+      "totalOrders": 2,
+      "totalSpentINR": 6840,
+      "savedAddresses": [
+        {
+          "fullName": "Oliver Bennett",
+          "phone": "+44 7700900412",
+          "line1": "48 Kensington Park Road",
+          "city": "London",
+          "state": "Greater London",
+          "postalCode": "W11 3BU",
+          "country": "UK"
+        }
+      ]
+    },
+    {
+      "id": "cust-3",
+      "name": "Priya Patel",
+      "email": "priya.patel@example.com",
+      "phone": "4155550194",
+      "countryCode": "+1",
+      "country": "USA",
+      "registrationDate": "2026-11-24T10:00:00.000Z",
+      "status": "Active",
+      "whatsappOptIn": true,
+      "whatsappMarketingOptIn": false,
+      "preferredLanguage": "en",
+      "totalOrders": 2,
+      "totalSpentINR": 7420,
+      "savedAddresses": [
+        {
+          "fullName": "Priya Patel",
+          "phone": "+1 4155550194",
+          "line1": "820 Mission Street, Apt 6B",
+          "city": "San Francisco",
+          "state": "California",
+          "postalCode": "94103",
+          "country": "USA"
+        }
+      ]
+    },
+    {
+      "id": "cust-4",
+      "name": "Liam Carter",
+      "email": "liam.carter@example.com.au",
+      "phone": "412345678",
+      "countryCode": "+61",
+      "country": "Australia",
+      "registrationDate": "2026-12-03T10:00:00.000Z",
+      "status": "Active",
+      "whatsappOptIn": true,
+      "whatsappMarketingOptIn": true,
+      "preferredLanguage": "en",
+      "totalOrders": 1,
+      "totalSpentINR": 4950,
+      "savedAddresses": [
+        {
+          "fullName": "Liam Carter",
+          "phone": "+61 412345678",
+          "line1": "27 Crown Street, Surry Hills",
+          "city": "Sydney",
+          "state": "NSW",
+          "postalCode": "2010",
+          "country": "Australia"
+        }
+      ]
+    },
+    {
+      "id": "cust-5",
+      "name": "Rajesh Verma",
+      "email": "rajesh.verma@example.in",
+      "phone": "9811223344",
+      "countryCode": "+91",
+      "country": "India",
+      "registrationDate": "2026-12-10T10:00:00.000Z",
+      "status": "Active",
+      "whatsappOptIn": true,
+      "whatsappMarketingOptIn": true,
+      "preferredLanguage": "hi",
+      "totalOrders": 1,
+      "totalSpentINR": 2348,
+      "savedAddresses": [
+        {
+          "fullName": "Rajesh Verma",
+          "phone": "+91 9811223344",
+          "line1": "C-42 Defence Colony",
+          "city": "New Delhi",
+          "state": "Delhi",
+          "postalCode": "110024",
+          "country": "India"
+        }
+      ]
+    }
+  ],
+  "orders": [
+    {
+      "id": "ENR-2026-1010",
+      "customerName": "riya",
+      "customerEmail": "ankita57@gmail.com",
+      "customerPhone": "6354351080",
+      "country": "India",
+      "shippingAddress": {
+        "fullName": "riya",
+        "phone": "6354351080",
+        "line1": "57, DHARA COLONY OPP. KASHI VIDHYALAY",
+        "line2": "",
+        "city": "AHMEDABAD",
+        "state": "Gujarat",
+        "postalCode": "382418",
+        "country": "India"
+      },
+      "items": [
+        {
+          "productId": "prod-himalayan-salt",
+          "productName": "Himalayan Pink Salt & Cracked Pepper",
+          "variantId": "v-hs-100",
+          "variantLabel": "100g Resealable Pack",
+          "sku": "ENR-HS-100",
+          "quantity": 2,
+          "unitPriceINR": 279,
+          "lineTotalINR": 558,
+          "image": "/images/product-himalayan-salt.jpg"
+        },
+        {
+          "productId": "prod-royal-6suta",
+          "productName": "Royal 6-Suta Handpicked Phool Makhana",
+          "variantId": "v-r6-100",
+          "variantLabel": "100g Pouch",
+          "sku": "ENR-R6-100",
+          "quantity": 1,
+          "unitPriceINR": 249,
+          "lineTotalINR": 249,
+          "image": "/images/product-raw-phool.jpg"
+        },
+        {
+          "productId": "prod-peri-peri",
+          "productName": "Smoky Peri-Peri & Kashmiri Chili",
+          "variantId": "v-pp-100",
+          "variantLabel": "100g Pack",
+          "sku": "ENR-PP-100",
+          "quantity": 1,
+          "unitPriceINR": 289,
+          "lineTotalINR": 289,
+          "image": "/images/product-peri-peri.jpg"
+        },
+        {
+          "productId": "prod-mint-pudina",
+          "productName": "Garden Mint & Pudina Zing",
+          "variantId": "v-mp-500",
+          "variantLabel": "500g Value Pack",
+          "sku": "ENR-MP-500",
+          "quantity": 1,
+          "unitPriceINR": 1149,
+          "lineTotalINR": 1149,
+          "image": "/images/product-mint-pudina.jpg"
+        }
+      ],
+      "currency": "INR",
+      "exchangeRate": 1,
+      "subtotalINR": 2245,
+      "discountINR": 0,
+      "shippingINR": 0,
+      "taxINR": 112,
+      "isExportOrder": false,
+      "totalINR": 2357,
+      "paymentMethod": "COD",
+      "paymentStatus": "Pending",
+      "paymentRef": "PAY-COD-226712",
+      "refundedAmountINR": 0,
+      "status": "Packed",
+      "statusHistory": [
+        {
+          "status": "New Order",
+          "timestamp": "2026-12-29T13:33:46.712Z",
+          "note": "Order placed via COD."
+        },
+        {
+          "status": "Processing",
+          "timestamp": "2026-12-29T13:34:11.736Z",
+          "note": "Status updated to Processing by Ankita Deshmukh."
+        },
+        {
+          "status": "Confirmed",
+          "timestamp": "2026-12-29T13:34:19.502Z",
+          "note": "Status updated to Confirmed by Ankita Deshmukh."
+        },
+        {
+          "status": "Packed",
+          "timestamp": "2026-12-29T13:34:33.577Z",
+          "note": "Status updated to Packed by Ankita Deshmukh."
+        }
+      ],
+      "whatsappOptIn": true,
+      "emailOptIn": true,
+      "createdAt": "2026-12-29T13:33:46.712Z",
+      "updatedAt": "2026-12-29T13:34:33.577Z"
+    },
+    {
+      "id": "ENR-2026-1009",
+      "customerName": "karan",
+      "customerEmail": "karanmack5356@gmail.com",
+      "customerPhone": "+916354351080",
+      "country": "India",
+      "shippingAddress": {
+        "fullName": "karan",
+        "phone": "+916354351080",
+        "line1": "Nr Topi Mill Behind Gomtipur Garden",
+        "line2": "",
+        "city": "Ahmedabad",
+        "state": "Gujarat",
+        "postalCode": "380021",
+        "country": "India"
+      },
+      "items": [
+        {
+          "productId": "prod-himalayan-salt",
+          "productName": "Himalayan Pink Salt & Cracked Pepper",
+          "variantId": "v-hs-100",
+          "variantLabel": "100g Resealable Pack",
+          "sku": "ENR-HS-100",
+          "quantity": 1,
+          "unitPriceINR": 279,
+          "lineTotalINR": 279,
+          "image": "http://localhost:4000/images/product-himalayan-salt.jpg"
+        }
+      ],
+      "currency": "INR",
+      "exchangeRate": 1,
+      "subtotalINR": 279,
+      "discountINR": 0,
+      "shippingINR": 79,
+      "taxINR": 14,
+      "isExportOrder": false,
+      "totalINR": 372,
+      "paymentMethod": "UPI",
+      "paymentStatus": "Paid",
+      "paymentRef": "PAY-UPI-011433",
+      "refundedAmountINR": 0,
+      "status": "New Order",
+      "statusHistory": [
+        {
+          "status": "New Order",
+          "timestamp": "2026-12-29T09:03:31.433Z",
+          "note": "Order placed via UPI."
+        },
+        {
+          "status": "Confirmed",
+          "timestamp": "2026-12-29T09:03:31.433Z",
+          "note": "Payment verified automatically by gateway."
+        },
+        {
+          "status": "New Order",
+          "timestamp": "2026-12-29T09:04:19.225Z",
+          "note": "Status updated to New Order by Ankita Deshmukh."
+        }
+      ],
+      "whatsappOptIn": true,
+      "emailOptIn": true,
+      "createdAt": "2026-12-29T09:03:31.433Z",
+      "updatedAt": "2026-12-29T09:04:19.225Z"
+    },
+    {
+      "id": "ENR-2026-1008",
+      "customerId": "cust-mxzr8pu6-839e47",
+      "customerName": "ankita",
+      "customerEmail": "naiankita57@gmail.com",
+      "customerPhone": "6354351080",
+      "country": "India",
+      "shippingAddress": {
+        "fullName": "ankita",
+        "phone": "6354351080",
+        "line1": "57, DHARA COLONY OPP. KASHI VIDHYALAY",
+        "line2": "",
+        "city": "AHMEDABAD",
+        "state": "Gujarat",
+        "postalCode": "382418",
+        "country": "India"
+      },
+      "items": [
+        {
+          "productId": "prod-5suta-classic",
+          "productName": "Classic 5-Suta Everyday Raw Makhana",
+          "variantId": "v-c5-250",
+          "variantLabel": "250g Pack",
+          "sku": "ENR-C5-250",
+          "quantity": 4,
+          "unitPriceINR": 449,
+          "lineTotalINR": 1796,
+          "image": "http://localhost:4000/images/product-bulk-sacks.jpg"
+        }
+      ],
+      "currency": "INR",
+      "exchangeRate": 1,
+      "subtotalINR": 1796,
+      "discountINR": 0,
+      "shippingINR": 0,
+      "taxINR": 90,
+      "isExportOrder": false,
+      "totalINR": 1886,
+      "paymentMethod": "UPI",
+      "paymentStatus": "Paid",
+      "paymentRef": "PAY-UPI-705100",
+      "refundedAmountINR": 0,
+      "status": "Shipped",
+      "statusHistory": [
+        {
+          "status": "New Order",
+          "timestamp": "2026-12-24T13:41:45.100Z",
+          "note": "Order placed via UPI."
+        },
+        {
+          "status": "Confirmed",
+          "timestamp": "2026-12-24T13:41:45.100Z",
+          "note": "Payment verified automatically by gateway."
+        },
+        {
+          "status": "Processing",
+          "timestamp": "2026-12-25T12:13:21.698Z",
+          "note": "Status updated to Processing by Ankita Deshmukh."
+        },
+        {
+          "status": "Shipped",
+          "timestamp": "2026-12-25T12:13:24.652Z",
+          "note": "Status updated to Shipped by Ankita Deshmukh."
+        }
+      ],
+      "whatsappOptIn": true,
+      "emailOptIn": true,
+      "createdAt": "2026-12-24T13:41:45.100Z",
+      "updatedAt": "2026-12-25T12:13:24.652Z"
+    },
+    {
+      "id": "ENR-2026-1007",
+      "customerId": "cust-mxzr8pu6-839e47",
+      "customerName": "ankita",
+      "customerEmail": "naiankita57@gmail.com",
+      "customerPhone": "+91 7861801556",
+      "country": "India",
+      "shippingAddress": {
+        "fullName": "ankita",
+        "phone": "+91 7861801556",
+        "line1": "202, shiti ratna complex panchvati circle",
+        "line2": "Panchvati circle ",
+        "city": "Ahmedabad",
+        "state": "Gujarat",
+        "postalCode": "380006",
+        "country": "India"
+      },
+      "items": [
+        {
+          "productId": "prod-royal-6suta",
+          "productName": "Royal 6-Suta Handpicked Phool Makhana",
+          "variantId": "v-r6-100",
+          "variantLabel": "100g Pouch",
+          "sku": "ENR-R6-100",
+          "quantity": 1,
+          "unitPriceINR": 249,
+          "lineTotalINR": 249,
+          "image": "http://localhost:4000/images/product-raw-phool.jpg"
+        }
+      ],
+      "currency": "INR",
+      "exchangeRate": 1,
+      "subtotalINR": 249,
+      "discountINR": 0,
+      "shippingINR": 79,
+      "taxINR": 12,
+      "isExportOrder": false,
+      "totalINR": 340,
+      "paymentMethod": "UPI",
+      "paymentStatus": "Paid",
+      "paymentRef": "PAY-UPI-473915",
+      "refundedAmountINR": 0,
+      "status": "Confirmed",
+      "statusHistory": [
+        {
+          "status": "New Order",
+          "timestamp": "2026-12-24T13:37:53.914Z",
+          "note": "Order placed via UPI."
+        },
+        {
+          "status": "Confirmed",
+          "timestamp": "2026-12-24T13:37:53.914Z",
+          "note": "Payment verified automatically by gateway."
+        }
+      ],
+      "whatsappOptIn": true,
+      "emailOptIn": true,
+      "createdAt": "2026-12-24T13:37:53.914Z",
+      "updatedAt": "2026-12-24T13:37:53.914Z"
+    },
+    {
+      "id": "ENR-2026-1006",
+      "customerId": "cust-mxzr8pu6-839e47",
+      "customerName": "ankita",
+      "customerEmail": "naiankita57@gmail.com",
+      "customerPhone": "+91 7861801556",
+      "country": "India",
+      "shippingAddress": {
+        "fullName": "ankita",
+        "phone": "+91 7861801556",
+        "line1": "57, DHARA COLONY OPP. KASHI VIDHYALAY",
+        "line2": "",
+        "city": "AHMEDABAD",
+        "state": "Gujarat",
+        "postalCode": "382418",
+        "country": "India"
+      },
+      "items": [
+        {
+          "productId": "prod-royal-6suta",
+          "productName": "Royal 6-Suta Handpicked Phool Makhana",
+          "variantId": "v-r6-250",
+          "variantLabel": "250g Family Pack",
+          "sku": "ENR-R6-250",
+          "quantity": 1,
+          "unitPriceINR": 569,
+          "lineTotalINR": 569,
+          "image": "http://localhost:4000/images/product-raw-phool.jpg"
+        },
+        {
+          "productId": "prod-royal-6suta",
+          "productName": "Royal 6-Suta Handpicked Phool Makhana",
+          "variantId": "v-r6-100",
+          "variantLabel": "100g Pouch",
+          "sku": "ENR-R6-100",
+          "quantity": 2,
+          "unitPriceINR": 249,
+          "lineTotalINR": 498,
+          "image": "http://localhost:4000/images/product-raw-phool.jpg"
+        },
+        {
+          "productId": "prod-mint-pudina",
+          "productName": "Garden Mint & Pudina Zing",
+          "variantId": "v-mp-100",
+          "variantLabel": "100g Pack",
+          "sku": "ENR-MP-100",
+          "quantity": 1,
+          "unitPriceINR": 269,
+          "lineTotalINR": 269,
+          "image": "http://localhost:4000/images/product-mint-pudina.jpg"
+        }
+      ],
+      "currency": "INR",
+      "exchangeRate": 1,
+      "subtotalINR": 1336,
+      "discountINR": 0,
+      "shippingINR": 0,
+      "taxINR": 67,
+      "isExportOrder": false,
+      "totalINR": 1403,
+      "paymentMethod": "UPI",
+      "paymentStatus": "Paid",
+      "paymentRef": "PAY-UPI-633671",
+      "refundedAmountINR": 0,
+      "status": "Processing",
+      "statusHistory": [
+        {
+          "status": "New Order",
+          "timestamp": "2026-12-23T06:33:53.671Z",
+          "note": "Order placed via UPI."
+        },
+        {
+          "status": "Confirmed",
+          "timestamp": "2026-12-23T06:33:53.671Z",
+          "note": "Payment verified automatically by gateway."
+        },
+        {
+          "status": "Processing",
+          "timestamp": "2026-12-23T12:51:56.159Z",
+          "note": "Status updated to Processing by Ankita Deshmukh."
+        }
+      ],
+      "whatsappOptIn": true,
+      "emailOptIn": true,
+      "createdAt": "2026-12-23T06:33:53.671Z",
+      "updatedAt": "2026-12-23T12:51:56.159Z"
+    },
+    {
+      "id": "ENR-2026-1001",
+      "customerId": "cust-1",
+      "customerName": "Ananya Sharma",
+      "customerEmail": "ananya.sharma@example.com",
+      "customerPhone": "+91 9820145678",
+      "country": "India",
+      "shippingAddress": {
+        "fullName": "Ananya Sharma",
+        "phone": "+91 9820145678",
+        "line1": "1402 Sea Breeze Towers, Bandra West",
+        "city": "Mumbai",
+        "state": "Maharashtra",
+        "postalCode": "400050",
+        "country": "India"
+      },
+      "items": [
+        {
+          "productId": "prod-royal-6suta",
+          "productName": "Royal 6-Suta Handpicked Phool Makhana",
+          "variantId": "v-r6-500",
+          "variantLabel": "500g Value Tin",
+          "sku": "ENR-R6-500",
+          "quantity": 1,
+          "unitPriceINR": 1089,
+          "lineTotalINR": 1089,
+          "image": "/images/product-raw-phool.jpg"
+        },
+        {
+          "productId": "prod-jaggery-cardamom",
+          "productName": "Organic Jaggery & Green Cardamom",
+          "variantId": "v-jc-250",
+          "variantLabel": "250g Gift Tin",
+          "sku": "ENR-JC-250",
+          "quantity": 1,
+          "unitPriceINR": 689,
+          "lineTotalINR": 689,
+          "image": "/images/product-caramel-jaggery.jpg"
+        }
+      ],
+      "currency": "INR",
+      "exchangeRate": 1,
+      "subtotalINR": 1778,
+      "discountINR": 267,
+      "couponCode": "ROOTS15",
+      "shippingINR": 0,
+      "taxINR": 76,
+      "isExportOrder": false,
+      "totalINR": 1587,
+      "paymentMethod": "UPI",
+      "paymentStatus": "Paid",
+      "paymentRef": "PAY-UPI-993841",
+      "refundedAmountINR": 0,
+      "status": "Delivered",
+      "statusHistory": [
+        {
+          "status": "New Order",
+          "timestamp": "2026-11-27T10:00:00.000Z",
+          "note": "Order placed via UPI checkout."
+        },
+        {
+          "status": "Confirmed",
+          "timestamp": "2026-11-27T10:00:00.000Z",
+          "note": "Payment verified automatically."
+        },
+        {
+          "status": "Processing",
+          "timestamp": "2026-11-28T10:00:00.000Z",
+          "note": "Batch assigned from Darbhanga harvest lot."
+        },
+        {
+          "status": "Packed",
+          "timestamp": "2026-11-28T10:00:00.000Z",
+          "note": "Nitrogen-sealed and quality checked."
+        },
+        {
+          "status": "Shipped",
+          "timestamp": "2026-11-29T10:00:00.000Z",
+          "note": "Dispatched via BlueDart Express."
+        },
+        {
+          "status": "Out for Delivery",
+          "timestamp": "2026-11-30T10:00:00.000Z",
+          "note": "Courier out for delivery in Mumbai."
+        },
+        {
+          "status": "Delivered",
+          "timestamp": "2026-11-30T10:00:00.000Z",
+          "note": "Signed by recipient."
+        }
+      ],
+      "whatsappOptIn": true,
+      "emailOptIn": true,
+      "createdAt": "2026-11-27T10:00:00.000Z",
+      "updatedAt": "2026-11-30T10:00:00.000Z"
+    },
+    {
+      "id": "ENR-2026-1002",
+      "customerId": "cust-2",
+      "customerName": "Oliver Bennett",
+      "customerEmail": "oliver.bennett@example.co.uk",
+      "customerPhone": "+44 7700900412",
+      "country": "UK",
+      "shippingAddress": {
+        "fullName": "Oliver Bennett",
+        "phone": "+44 7700900412",
+        "line1": "48 Kensington Park Road",
+        "city": "London",
+        "state": "Greater London",
+        "postalCode": "W11 3BU",
+        "country": "UK"
+      },
+      "items": [
+        {
+          "productId": "prod-royal-6suta",
+          "productName": "Royal 6-Suta Handpicked Phool Makhana",
+          "variantId": "v-r6-1000",
+          "variantLabel": "1kg Chef Reserve",
+          "sku": "ENR-R6-1000",
+          "quantity": 1,
+          "unitPriceINR": 2049,
+          "lineTotalINR": 2049,
+          "image": "/images/product-raw-phool.jpg"
+        },
+        {
+          "productId": "prod-himalayan-salt",
+          "productName": "Himalayan Pink Salt & Cracked Pepper",
+          "variantId": "v-hs-250",
+          "variantLabel": "250g Sharing Jar",
+          "sku": "ENR-HS-250",
+          "quantity": 2,
+          "unitPriceINR": 629,
+          "lineTotalINR": 1258,
+          "image": "/images/product-himalayan-salt.jpg"
+        }
+      ],
+      "currency": "GBP",
+      "exchangeRate": 0.0094,
+      "subtotalINR": 3307,
+      "discountINR": 0,
+      "shippingINR": 1450,
+      "taxINR": 0,
+      "isExportOrder": true,
+      "totalINR": 4757,
+      "paymentMethod": "InternationalCard",
+      "paymentStatus": "Paid",
+      "paymentRef": "PAY-INTL-UK-77219",
+      "refundedAmountINR": 0,
+      "status": "Shipped",
+      "statusHistory": [
+        {
+          "status": "New Order",
+          "timestamp": "2026-12-09T10:00:00.000Z",
+          "note": "International GBP order placed."
+        },
+        {
+          "status": "Confirmed",
+          "timestamp": "2026-12-09T10:00:00.000Z",
+          "note": "Export LUT zero-rated invoice generated."
+        },
+        {
+          "status": "Processing",
+          "timestamp": "2026-12-10T10:00:00.000Z",
+          "note": "Export quality phytosanitary lot tagged."
+        },
+        {
+          "status": "Packed",
+          "timestamp": "2026-12-11T10:00:00.000Z",
+          "note": "Export carton sealed."
+        },
+        {
+          "status": "Shipped",
+          "timestamp": "2026-12-12T10:00:00.000Z",
+          "note": "Dispatched via DHL Express International."
+        }
+      ],
+      "whatsappOptIn": true,
+      "emailOptIn": true,
+      "createdAt": "2026-12-09T10:00:00.000Z",
+      "updatedAt": "2026-12-12T10:00:00.000Z"
+    },
+    {
+      "id": "ENR-2026-1003",
+      "customerId": "cust-3",
+      "customerName": "Priya Patel",
+      "customerEmail": "priya.patel@example.com",
+      "customerPhone": "+1 4155550194",
+      "country": "USA",
+      "shippingAddress": {
+        "fullName": "Priya Patel",
+        "phone": "+1 4155550194",
+        "line1": "820 Mission Street, Apt 6B",
+        "city": "San Francisco",
+        "state": "California",
+        "postalCode": "94103",
+        "country": "USA"
+      },
+      "items": [
+        {
+          "productId": "prod-peri-peri",
+          "productName": "Smoky Peri-Peri & Kashmiri Chili",
+          "variantId": "v-pp-500",
+          "variantLabel": "500g Party Pack",
+          "sku": "ENR-PP-500",
+          "quantity": 2,
+          "unitPriceINR": 1229,
+          "lineTotalINR": 2458,
+          "image": "/images/product-peri-peri.jpg"
+        },
+        {
+          "productId": "prod-mint-pudina",
+          "productName": "Garden Mint & Pudina Zing",
+          "variantId": "v-mp-500",
+          "variantLabel": "500g Value Pack",
+          "sku": "ENR-MP-500",
+          "quantity": 1,
+          "unitPriceINR": 1149,
+          "lineTotalINR": 1149,
+          "image": "/images/product-mint-pudina.jpg"
+        }
+      ],
+      "currency": "USD",
+      "exchangeRate": 0.0119,
+      "subtotalINR": 3607,
+      "discountINR": 361,
+      "couponCode": "EXPORT10",
+      "shippingINR": 1650,
+      "taxINR": 0,
+      "isExportOrder": true,
+      "totalINR": 4896,
+      "paymentMethod": "InternationalCard",
+      "paymentStatus": "Paid",
+      "paymentRef": "PAY-INTL-US-55102",
+      "refundedAmountINR": 0,
+      "status": "Processing",
+      "statusHistory": [
+        {
+          "status": "New Order",
+          "timestamp": "2026-12-13T10:00:00.000Z",
+          "note": "USD international card order placed."
+        },
+        {
+          "status": "Confirmed",
+          "timestamp": "2026-12-13T10:00:00.000Z",
+          "note": "Payment captured successfully."
+        },
+        {
+          "status": "Processing",
+          "timestamp": "2026-12-14T10:00:00.000Z",
+          "note": "Fresh batch roasting & export labelling in progress."
+        }
+      ],
+      "whatsappOptIn": true,
+      "emailOptIn": true,
+      "createdAt": "2026-12-13T10:00:00.000Z",
+      "updatedAt": "2026-12-14T10:00:00.000Z"
+    },
+    {
+      "id": "ENR-2026-1004",
+      "customerId": "cust-4",
+      "customerName": "Liam Carter",
+      "customerEmail": "liam.carter@example.com.au",
+      "customerPhone": "+61 412345678",
+      "country": "Australia",
+      "shippingAddress": {
+        "fullName": "Liam Carter",
+        "phone": "+61 412345678",
+        "line1": "27 Crown Street, Surry Hills",
+        "city": "Sydney",
+        "state": "NSW",
+        "postalCode": "2010",
+        "country": "Australia"
+      },
+      "items": [
+        {
+          "productId": "prod-royal-6suta",
+          "productName": "Royal 6-Suta Handpicked Phool Makhana",
+          "variantId": "v-r6-500",
+          "variantLabel": "500g Value Tin",
+          "sku": "ENR-R6-500",
+          "quantity": 2,
+          "unitPriceINR": 1089,
+          "lineTotalINR": 2178,
+          "image": "/images/product-raw-phool.jpg"
+        },
+        {
+          "productId": "prod-jaggery-cardamom",
+          "productName": "Organic Jaggery & Green Cardamom",
+          "variantId": "v-jc-500",
+          "variantLabel": "500g Festive Box",
+          "sku": "ENR-JC-500",
+          "quantity": 1,
+          "unitPriceINR": 1299,
+          "lineTotalINR": 1299,
+          "image": "/images/product-caramel-jaggery.jpg"
+        }
+      ],
+      "currency": "AUD",
+      "exchangeRate": 0.0184,
+      "subtotalINR": 3477,
+      "discountINR": 0,
+      "shippingINR": 1550,
+      "taxINR": 0,
+      "isExportOrder": true,
+      "totalINR": 5027,
+      "paymentMethod": "InternationalCard",
+      "paymentStatus": "Paid",
+      "paymentRef": "PAY-INTL-AU-88410",
+      "refundedAmountINR": 0,
+      "status": "Packed",
+      "statusHistory": [
+        {
+          "status": "New Order",
+          "timestamp": "2026-12-12T10:00:00.000Z",
+          "note": "AUD export order received."
+        },
+        {
+          "status": "Confirmed",
+          "timestamp": "2026-12-12T10:00:00.000Z",
+          "note": "Payment settled."
+        },
+        {
+          "status": "Processing",
+          "timestamp": "2026-12-13T10:00:00.000Z",
+          "note": "Picked from export grade vault."
+        },
+        {
+          "status": "Packed",
+          "timestamp": "2026-12-14T10:00:00.000Z",
+          "note": "Awaiting DHL Australia pickup."
+        },
+        {
+          "status": "Out for Delivery",
+          "timestamp": "2026-12-28T09:59:20.166Z",
+          "note": "Status updated to Out for Delivery by Ankita Deshmukh."
+        },
+        {
+          "status": "Packed",
+          "timestamp": "2026-12-28T10:00:06.287Z",
+          "note": "Status updated to Packed by Ankita Deshmukh."
+        }
+      ],
+      "whatsappOptIn": true,
+      "emailOptIn": true,
+      "createdAt": "2026-12-12T10:00:00.000Z",
+      "updatedAt": "2026-12-28T10:00:06.287Z"
+    },
+    {
+      "id": "ENR-2026-1005",
+      "customerId": "cust-5",
+      "customerName": "Rajesh Verma",
+      "customerEmail": "rajesh.verma@example.in",
+      "customerPhone": "+91 9811223344",
+      "country": "India",
+      "shippingAddress": {
+        "fullName": "Rajesh Verma",
+        "phone": "+91 9811223344",
+        "line1": "C-42 Defence Colony",
+        "city": "New Delhi",
+        "state": "Delhi",
+        "postalCode": "110024",
+        "country": "India"
+      },
+      "items": [
+        {
+          "productId": "prod-5suta-classic",
+          "productName": "Classic 5-Suta Everyday Raw Makhana",
+          "variantId": "v-c5-1000",
+          "variantLabel": "1kg Bulk Pouch",
+          "sku": "ENR-C5-1000",
+          "quantity": 1,
+          "unitPriceINR": 1649,
+          "lineTotalINR": 1649,
+          "image": "/images/product-bulk-sacks.jpg"
+        },
+        {
+          "productId": "prod-himalayan-salt",
+          "productName": "Himalayan Pink Salt & Cracked Pepper",
+          "variantId": "v-hs-250",
+          "variantLabel": "250g Sharing Jar",
+          "sku": "ENR-HS-250",
+          "quantity": 1,
+          "unitPriceINR": 629,
+          "lineTotalINR": 629,
+          "image": "/images/product-himalayan-salt.jpg"
+        }
+      ],
+      "currency": "INR",
+      "exchangeRate": 1,
+      "subtotalINR": 2278,
+      "discountINR": 100,
+      "couponCode": "WELCOME100",
+      "shippingINR": 0,
+      "taxINR": 109,
+      "isExportOrder": false,
+      "totalINR": 2287,
+      "paymentMethod": "Card",
+      "paymentStatus": "Paid",
+      "paymentRef": "PAY-CRD-201948",
+      "refundedAmountINR": 0,
+      "status": "New Order",
+      "statusHistory": [
+        {
+          "status": "New Order",
+          "timestamp": "2026-12-15T10:00:00.000Z",
+          "note": "Order received via domestic card."
+        }
+      ],
+      "whatsappOptIn": true,
+      "emailOptIn": true,
+      "createdAt": "2026-12-15T10:00:00.000Z",
+      "updatedAt": "2026-12-15T10:00:00.000Z"
+    }
+  ],
+  "inventory": {
+    "rawMakhanaKg": 6620,
+    "rawLowThresholdKg": 1500,
+    "processedMakhanaKg": 2890,
+    "processedLowThresholdKg": 600,
+    "finishedLowThresholdPacks": 20,
+    "damagedRecords": [
+      {
+        "id": "dmg-1",
+        "stage": "Raw",
+        "itemName": "Raw Guri Lot #MTH-204",
+        "quantity": 18,
+        "unit": "kg",
+        "reason": "Excess pond moisture during monsoon transit",
+        "date": "2026-12-04T10:00:00.000Z",
+        "recordedBy": "Aarav Mishra (Product Manager)"
+      },
+      {
+        "id": "dmg-2",
+        "stage": "Finished",
+        "itemName": "Smoky Peri-Peri 500g Party Pack",
+        "quantity": 4,
+        "unit": "packs",
+        "reason": "Nitrogen seal failure during QC pressure check",
+        "date": "2026-12-11T10:00:00.000Z",
+        "recordedBy": "Aarav Mishra (Product Manager)"
+      }
+    ],
+    "history": [
+      {
+        "id": "inv-h-my8qyoa1-94c8a7",
+        "type": "Order Fulfillment",
+        "stage": "Finished",
+        "itemName": "Garden Mint & Pudina Zing (500g Value Pack)",
+        "productId": "prod-mint-pudina",
+        "variantId": "v-mp-500",
+        "quantityDelta": -1,
+        "unit": "packs",
+        "note": "Auto-deducted for Order ENR-2026-1010",
+        "timestamp": "2026-12-29T13:33:46.712Z",
+        "performedBy": "System Auto-Sync"
+      },
+      {
+        "id": "inv-h-my8qyoa0-e861a7",
+        "type": "Order Fulfillment",
+        "stage": "Finished",
+        "itemName": "Smoky Peri-Peri & Kashmiri Chili (100g Pack)",
+        "productId": "prod-peri-peri",
+        "variantId": "v-pp-100",
+        "quantityDelta": -1,
+        "unit": "packs",
+        "note": "Auto-deducted for Order ENR-2026-1010",
+        "timestamp": "2026-12-29T13:33:46.712Z",
+        "performedBy": "System Auto-Sync"
+      },
+      {
+        "id": "inv-h-my8qyoa0-11f09d",
+        "type": "Order Fulfillment",
+        "stage": "Finished",
+        "itemName": "Royal 6-Suta Handpicked Phool Makhana (100g Pouch)",
+        "productId": "prod-royal-6suta",
+        "variantId": "v-r6-100",
+        "quantityDelta": -1,
+        "unit": "packs",
+        "note": "Auto-deducted for Order ENR-2026-1010",
+        "timestamp": "2026-12-29T13:33:46.712Z",
+        "performedBy": "System Auto-Sync"
+      },
+      {
+        "id": "inv-h-my8qyo9m-5036e4",
+        "type": "Order Fulfillment",
+        "stage": "Finished",
+        "itemName": "Himalayan Pink Salt & Cracked Pepper (100g Resealable Pack)",
+        "productId": "prod-himalayan-salt",
+        "variantId": "v-hs-100",
+        "quantityDelta": -2,
+        "unit": "packs",
+        "note": "Auto-deducted for Order ENR-2026-1010",
+        "timestamp": "2026-12-29T13:33:46.712Z",
+        "performedBy": "System Auto-Sync"
+      },
+      {
+        "id": "inv-h-my8hb4h7-f2a186",
+        "type": "Order Fulfillment",
+        "stage": "Finished",
+        "itemName": "Himalayan Pink Salt & Cracked Pepper (100g Resealable Pack)",
+        "productId": "prod-himalayan-salt",
+        "variantId": "v-hs-100",
+        "quantityDelta": -1,
+        "unit": "packs",
+        "note": "Auto-deducted for Order ENR-2026-1009",
+        "timestamp": "2026-12-29T09:03:31.433Z",
+        "performedBy": "System Auto-Sync"
+      },
+      {
+        "id": "inv-h-my1m1o25-876c9c",
+        "type": "Order Fulfillment",
+        "stage": "Finished",
+        "itemName": "Classic 5-Suta Everyday Raw Makhana (250g Pack)",
+        "productId": "prod-5suta-classic",
+        "variantId": "v-c5-250",
+        "quantityDelta": -4,
+        "unit": "packs",
+        "note": "Auto-deducted for Order ENR-2026-1008",
+        "timestamp": "2026-12-24T13:41:45.100Z",
+        "performedBy": "System Auto-Sync"
+      },
+      {
+        "id": "inv-h-my1lwpob-139b33",
+        "type": "Order Fulfillment",
+        "stage": "Finished",
+        "itemName": "Royal 6-Suta Handpicked Phool Makhana (100g Pouch)",
+        "productId": "prod-royal-6suta",
+        "variantId": "v-r6-100",
+        "quantityDelta": -1,
+        "unit": "packs",
+        "note": "Auto-deducted for Order ENR-2026-1007",
+        "timestamp": "2026-12-24T13:37:53.914Z",
+        "performedBy": "System Auto-Sync"
+      },
+      {
+        "id": "inv-h-my1k8vx8-ca8ab5",
+        "type": "Stock In",
+        "stage": "Raw",
+        "itemName": "Raw Makhana Guri Bulk",
+        "quantityDelta": 100,
+        "unit": "kg",
+        "note": "Stock In adjustment",
+        "timestamp": "2026-12-24T12:51:22.652Z",
+        "performedBy": "Ankita Deshmukh"
+      },
+      {
+        "id": "inv-h-my1k8v81-98e4fe",
+        "type": "Stock In",
+        "stage": "Raw",
+        "itemName": "Raw Makhana Guri Bulk",
+        "quantityDelta": 100,
+        "unit": "kg",
+        "note": "Stock In adjustment",
+        "timestamp": "2026-12-24T12:51:21.745Z",
+        "performedBy": "Ankita Deshmukh"
+      },
+      {
+        "id": "inv-h-mxzrbl6v-a7f7b1",
+        "type": "Order Fulfillment",
+        "stage": "Finished",
+        "itemName": "Garden Mint & Pudina Zing (100g Pack)",
+        "productId": "prod-mint-pudina",
+        "variantId": "v-mp-100",
+        "quantityDelta": -1,
+        "unit": "packs",
+        "note": "Auto-deducted for Order ENR-2026-1006",
+        "timestamp": "2026-12-23T06:33:53.671Z",
+        "performedBy": "System Auto-Sync"
+      },
+      {
+        "id": "inv-h-mxzrbl6v-74339c",
+        "type": "Order Fulfillment",
+        "stage": "Finished",
+        "itemName": "Royal 6-Suta Handpicked Phool Makhana (100g Pouch)",
+        "productId": "prod-royal-6suta",
+        "variantId": "v-r6-100",
+        "quantityDelta": -2,
+        "unit": "packs",
+        "note": "Auto-deducted for Order ENR-2026-1006",
+        "timestamp": "2026-12-23T06:33:53.671Z",
+        "performedBy": "System Auto-Sync"
+      },
+      {
+        "id": "inv-h-mxzrbl6v-002e28",
+        "type": "Order Fulfillment",
+        "stage": "Finished",
+        "itemName": "Royal 6-Suta Handpicked Phool Makhana (250g Family Pack)",
+        "productId": "prod-royal-6suta",
+        "variantId": "v-r6-250",
+        "quantityDelta": -1,
+        "unit": "packs",
+        "note": "Auto-deducted for Order ENR-2026-1006",
+        "timestamp": "2026-12-23T06:33:53.671Z",
+        "performedBy": "System Auto-Sync"
+      },
+      {
+        "id": "inv-h-1",
+        "type": "Stock In",
+        "stage": "Raw",
+        "itemName": "Darbhanga Farmer Cooperative Lot #D-88",
+        "quantityDelta": 1200,
+        "unit": "kg",
+        "note": "Direct farm-gate intake verified at 11.2% moisture",
+        "timestamp": "2026-12-06T10:00:00.000Z",
+        "performedBy": "Aarav Mishra"
+      },
+      {
+        "id": "inv-h-2",
+        "type": "Stock Out",
+        "stage": "Raw",
+        "itemName": "Raw Guri issued to Roasting Hearth",
+        "quantityDelta": -450,
+        "unit": "kg",
+        "note": "Converted to 6-Suta & 5-Suta popped yield",
+        "timestamp": "2026-12-09T10:00:00.000Z",
+        "performedBy": "Aarav Mishra"
+      },
+      {
+        "id": "inv-h-3",
+        "type": "Stock In",
+        "stage": "Processed",
+        "itemName": "Popped 6-Suta+ Graded Yield",
+        "quantityDelta": 215,
+        "unit": "kg",
+        "note": "Passed optical grading & moisture test (<5.1%)",
+        "timestamp": "2026-12-10T10:00:00.000Z",
+        "performedBy": "Aarav Mishra"
+      },
+      {
+        "id": "inv-h-4",
+        "type": "Order Fulfillment",
+        "stage": "Finished",
+        "itemName": "Royal 6-Suta 500g Value Tin",
+        "productId": "prod-royal-6suta",
+        "variantId": "v-r6-500",
+        "quantityDelta": -2,
+        "unit": "packs",
+        "note": "Allocated to Export Order ENR-2026-1004 (Sydney)",
+        "timestamp": "2026-12-13T10:00:00.000Z",
+        "performedBy": "System Auto-Sync"
+      }
+    ]
+  },
+  "wholesaleEnquiries": [
+    {
+      "id": "B2B-2026-04",
+      "businessName": "sdr",
+      "contactName": "sdfg",
+      "contactNumber": "+91 9664924427",
+      "email": "naiankita57@gmail.com",
+      "businessType": "Wholesaler",
+      "productRequirement": "4 SUTA Makhana (₹700–₹1,000 / kg)",
+      "gradePreference": "4 Suta (Culinary & Processing)",
+      "quantityKg": 150,
+      "moqInfo": "MOQ 50 kg+ acknowledged",
+      "location": "AHMEDABAD",
+      "country": "India",
+      "customPackaging": true,
+      "privateLabel": false,
+      "notes": "asdef",
+      "status": "New",
+      "followUpNotes": [],
+      "createdAt": "2026-12-23T06:03:38.482Z"
+    },
+    {
+      "id": "B2B-2026-01",
+      "businessName": "Mayfair Wholefoods & Organics Ltd",
+      "contactName": "Eleanor Wright",
+      "contactNumber": "+44 20 7946 0921",
+      "email": "buying@mayfairwholefoods.co.uk",
+      "businessType": "Supermarket",
+      "productRequirement": "6 Suta+ Export Jumbo Raw & Himalayan Pink Salt Private Label",
+      "gradePreference": "6 Suta+ (Export Jumbo)",
+      "quantityKg": 500,
+      "moqInfo": "50 kg MOQ acknowledged",
+      "location": "London, United Kingdom",
+      "country": "UK",
+      "customPackaging": true,
+      "privateLabel": true,
+      "notes": "Seeking quarterly container/air supply with UK allergen-compliant retail pouches (100g & 200g).",
+      "status": "Quotation Sent",
+      "quotation": {
+        "quoteNumber": "QT-ENR-2026-019",
+        "pricePerKgINR": 1520,
+        "totalEstimateINR": 760000,
+        "validUntil": "2027-01-15",
+        "terms": "CIF London Heathrow · 30% Advance, 70% Against B/L · Phytosanitary & COA included.",
+        "generatedAt": "2026-12-11T10:00:00.000Z"
+      },
+      "followUpNotes": [
+        {
+          "id": "fn-1",
+          "note": "Sent physical 6-Suta tasting samples via DHL; buyer confirmed crispness and white grade.",
+          "nextFollowUpDate": "2026-12-18",
+          "createdAt": "2026-12-12T10:00:00.000Z",
+          "by": "Vikram Singh (Wholesale Manager)"
+        }
+      ],
+      "createdAt": "2026-12-07T10:00:00.000Z"
+    },
+    {
+      "id": "B2B-2026-02",
+      "businessName": "Saffron Bay Hospitality Group",
+      "contactName": "Chef Kabir Malhotra",
+      "contactNumber": "+91 98204 77812",
+      "email": "procurement@saffronbayhotels.in",
+      "businessType": "Hotel & Restaurant",
+      "productRequirement": "5 Suta Raw Makhana & Roasted Pudina Minibar Packs",
+      "gradePreference": "5 Suta (Premium Commercial)",
+      "quantityKg": 180,
+      "moqInfo": "100 kg MOQ acknowledged",
+      "location": "Mumbai & Goa, India",
+      "country": "India",
+      "customPackaging": true,
+      "privateLabel": false,
+      "notes": "Monthly recurring contract for 6 luxury properties.",
+      "status": "Negotiation",
+      "quotation": {
+        "quoteNumber": "QT-ENR-2026-022",
+        "pricePerKgINR": 1210,
+        "totalEstimateINR": 217800,
+        "validUntil": "2027-01-10",
+        "terms": "Ex-Factory + GST 5% · Monthly scheduled delivery across 6 hotels.",
+        "generatedAt": "2026-12-13T10:00:00.000Z"
+      },
+      "followUpNotes": [
+        {
+          "id": "fn-2",
+          "note": "Discussed branded 45g hotel minibar tins; final rate sign-off scheduled Friday.",
+          "nextFollowUpDate": "2026-12-17",
+          "createdAt": "2026-12-14T10:00:00.000Z",
+          "by": "Vikram Singh (Wholesale Manager)"
+        }
+      ],
+      "createdAt": "2026-12-10T10:00:00.000Z"
+    },
+    {
+      "id": "B2B-2026-03",
+      "businessName": "Pacific Roots Natural Distributors",
+      "contactName": "Marcus Chen",
+      "contactNumber": "+61 3 9018 4420",
+      "email": "imports@pacificroots.com.au",
+      "businessType": "Distributor",
+      "productRequirement": "6 Suta+ Raw & Peri-Peri Bulk Nitrogen Liners",
+      "gradePreference": "6 Suta+ (Export Jumbo)",
+      "quantityKg": 850,
+      "moqInfo": "50 kg MOQ acknowledged",
+      "location": "Melbourne, Australia",
+      "country": "Australia",
+      "customPackaging": false,
+      "privateLabel": true,
+      "notes": "Requires Australian biosecurity import documentation & vacuum packs.",
+      "status": "New",
+      "followUpNotes": [],
+      "createdAt": "2026-12-14T10:00:00.000Z"
+    }
+  ],
+  "whatsappTemplates": [
+    {
+      "id": "wa-welcome-hi",
+      "trigger": "welcome_hi",
+      "name": "Welcome Message (Hindi)",
+      "language": "hi",
+      "category": "Transactional",
+      "active": true,
+      "body": "नमस्ते {{customer_name}}! ❤️\nEatsnroots परिवार में आपका हार्दिक स्वागत है! 🌱\nहर मखाने के पीछे एक खूबसूरत कहानी है। हमारे किसानों की मेहनत, प्रकृति का प्यार और शुद्धता की एक अनोखी यात्रा।\nहमें खुशी है कि आप हमारी इस यात्रा का हिस्सा बने।\nखेतों की मिट्टी से आपके घर की थाली तक, प्रकृति का प्यार पहुँचाने का हमारा वादा। 🌾\nस्नेह सहित,\nTeam Eatsnroots ❤️"
+    },
+    {
+      "id": "wa-welcome-en",
+      "trigger": "welcome_en",
+      "name": "Welcome Message (English)",
+      "language": "en",
+      "category": "Transactional",
+      "active": true,
+      "body": "Hello {{customer_name}}! ❤️\nWelcome to the Eatsnroots family! 🌱\nEvery little seed has a beautiful story. Behind every Makhana is the hard work of farmers, the love of nature and a journey of care.\nWe're happy to have you as a part of our journey.\nFrom our roots to your table, bringing nature closer to you. 🌾\nWith love,\nTeam Eatsnroots ❤️"
+    },
+    {
+      "id": "wa-order-confirmed",
+      "trigger": "order_confirmed",
+      "name": "Order Confirmation",
+      "language": "en",
+      "category": "Transactional",
+      "active": true,
+      "body": "Thank you {{customer_name}}! 🌿 Your Eatsnroots order #{{order_id}} ({{order_total}}) is confirmed. Our Mithila facility is preparing your fresh, crisp Makhana batch with care. Track anytime on our website!"
+    },
+    {
+      "id": "wa-order-shipped",
+      "trigger": "order_shipped",
+      "name": "Order Shipping Notification",
+      "language": "en",
+      "category": "Transactional",
+      "active": true,
+      "body": "Great news, {{customer_name}}! 📦 Your Eatsnroots order #{{order_id}} has been packed with love and dispatched from our facility. Status: {{order_status}}. From our roots to your table soon!"
+    },
+    {
+      "id": "wa-order-delivered",
+      "trigger": "order_delivered",
+      "name": "Delivery Confirmation",
+      "language": "en",
+      "category": "Transactional",
+      "active": true,
+      "body": "Delivered! ✨ Hi {{customer_name}}, your Eatsnroots order #{{order_id}} has arrived. Enjoy the pure crunch of hand-harvested Mithila Makhana!"
+    },
+    {
+      "id": "wa-thank-you",
+      "trigger": "thank_you",
+      "name": "Post-Purchase Thank You",
+      "language": "en",
+      "category": "Transactional",
+      "active": true,
+      "body": "Warm thanks, {{customer_name}} ❤️ Every purchase of Eatsnroots directly supports Mithila's freshwater pond farmers. We're honoured to be part of your family's healthy snacking ritual!"
+    },
+    {
+      "id": "wa-feedback",
+      "trigger": "feedback_request",
+      "name": "Customer Feedback & Review Request",
+      "language": "en",
+      "category": "Marketing",
+      "active": true,
+      "body": "Hi {{customer_name}} 🌱 How did you enjoy your recent Eatsnroots Makhana (#{{order_id}})? Share a quick review on our website and help fellow healthy snackers discover farmer-direct purity! Reply STOP to opt out."
+    },
+    {
+      "id": "wa-abandoned-cart",
+      "trigger": "abandoned_cart",
+      "name": "Abandoned Cart Reminder",
+      "language": "en",
+      "category": "Marketing",
+      "active": true,
+      "body": "Hi {{customer_name}}, your crisp Mithila Makhana selection is still waiting in your cart! 🌾 Complete your order today and enjoy 15% off with code ROOTS15. Reply STOP to unsubscribe."
+    }
+  ],
+  "whatsappLogs": [
+    {
+      "id": "wlog-my8qzdkf-08080f",
+      "customerName": "riya",
+      "phone": "6354351080",
+      "country": "India",
+      "trigger": "order_confirmed",
+      "templateName": "Order Confirmation",
+      "messagePreview": "Thank you riya! 🌿 Your Eatsnroots order #ENR-2026-1010 (₹2,357) is confirmed. Our Mithila facility is preparing your fresh, crisp Makhana batch with care. Track anytime on our website!",
+      "category": "Transactional",
+      "status": "Delivered",
+      "timestamp": "2026-12-29T13:34:19.503Z"
+    },
+    {
+      "id": "wlog-my8qyoa5-140f1b",
+      "customerName": "riya",
+      "phone": "6354351080",
+      "country": "India",
+      "trigger": "thank_you",
+      "templateName": "Post-Purchase Thank You",
+      "messagePreview": "Warm thanks, riya ❤️ Every purchase of Eatsnroots directly supports Mithila's freshwater pond farmers. We're honoured to be part of your family's healthy snacking ritual!",
+      "category": "Transactional",
+      "status": "Delivered",
+      "timestamp": "2026-12-29T13:33:46.733Z"
+    },
+    {
+      "id": "wlog-my8qyoa4-2682f2",
+      "customerName": "riya",
+      "phone": "6354351080",
+      "country": "India",
+      "trigger": "order_confirmed",
+      "templateName": "Order Confirmation",
+      "messagePreview": "Thank you riya! 🌿 Your Eatsnroots order #ENR-2026-1010 (₹2,357) is confirmed. Our Mithila facility is preparing your fresh, crisp Makhana batch with care. Track anytime on our website!",
+      "category": "Transactional",
+      "status": "Delivered",
+      "timestamp": "2026-12-29T13:33:46.733Z"
+    },
+    {
+      "id": "wlog-my8hb4if-ce04a0",
+      "customerName": "karan",
+      "phone": "+916354351080",
+      "country": "India",
+      "trigger": "thank_you",
+      "templateName": "Post-Purchase Thank You",
+      "messagePreview": "Warm thanks, karan ❤️ Every purchase of Eatsnroots directly supports Mithila's freshwater pond farmers. We're honoured to be part of your family's healthy snacking ritual!",
+      "category": "Transactional",
+      "status": "Delivered",
+      "timestamp": "2026-12-29T09:03:31.479Z"
+    },
+    {
+      "id": "wlog-my8hb4if-72f3c8",
+      "customerName": "karan",
+      "phone": "+916354351080",
+      "country": "India",
+      "trigger": "order_confirmed",
+      "templateName": "Order Confirmation",
+      "messagePreview": "Thank you karan! 🌿 Your Eatsnroots order #ENR-2026-1009 (₹372) is confirmed. Our Mithila facility is preparing your fresh, crisp Makhana batch with care. Track anytime on our website!",
+      "category": "Transactional",
+      "status": "Delivered",
+      "timestamp": "2026-12-29T09:03:31.479Z"
+    },
+    {
+      "id": "wlog-my73v1pj-02c02a",
+      "customerId": "cust-4",
+      "customerName": "Liam Carter",
+      "phone": "+61 412345678",
+      "country": "Australia",
+      "trigger": "order_shipped",
+      "templateName": "Order Shipping Notification",
+      "messagePreview": "Great news, Liam Carter! 📦 Your Eatsnroots order #ENR-2026-1004 has been packed with love and dispatched from our facility. Status: Out for Delivery. From our roots to your table soon!",
+      "category": "Transactional",
+      "status": "Delivered",
+      "timestamp": "2026-12-28T09:59:20.167Z"
+    },
+    {
+      "id": "wlog-my2ybwvg-e9da76",
+      "customerId": "cust-mxzr8pu6-839e47",
+      "customerName": "ankita",
+      "phone": "6354351080",
+      "country": "India",
+      "trigger": "order_shipped",
+      "templateName": "Order Shipping Notification",
+      "messagePreview": "Great news, ankita! 📦 Your Eatsnroots order #ENR-2026-1008 has been packed with love and dispatched from our facility. Status: Shipped. From our roots to your table soon!",
+      "category": "Transactional",
+      "status": "Delivered",
+      "timestamp": "2026-12-25T12:13:24.652Z"
+    },
+    {
+      "id": "wlog-my1m1o25-172f7c",
+      "customerId": "cust-mxzr8pu6-839e47",
+      "customerName": "ankita",
+      "phone": "6354351080",
+      "country": "India",
+      "trigger": "thank_you",
+      "templateName": "Post-Purchase Thank You",
+      "messagePreview": "Warm thanks, ankita ❤️ Every purchase of Eatsnroots directly supports Mithila's freshwater pond farmers. We're honoured to be part of your family's healthy snacking ritual!",
+      "category": "Transactional",
+      "status": "Delivered",
+      "timestamp": "2026-12-24T13:41:45.101Z"
+    },
+    {
+      "id": "wlog-my1m1o25-3b72b6",
+      "customerId": "cust-mxzr8pu6-839e47",
+      "customerName": "ankita",
+      "phone": "6354351080",
+      "country": "India",
+      "trigger": "order_confirmed",
+      "templateName": "Order Confirmation",
+      "messagePreview": "Thank you ankita! 🌿 Your Eatsnroots order #ENR-2026-1008 (₹1,886) is confirmed. Our Mithila facility is preparing your fresh, crisp Makhana batch with care. Track anytime on our website!",
+      "category": "Transactional",
+      "status": "Delivered",
+      "timestamp": "2026-12-24T13:41:45.101Z"
+    },
+    {
+      "id": "wlog-my1lwppb-faba4e",
+      "customerId": "cust-mxzr8pu6-839e47",
+      "customerName": "ankita",
+      "phone": "+91 7861801556",
+      "country": "India",
+      "trigger": "thank_you",
+      "templateName": "Post-Purchase Thank You",
+      "messagePreview": "Warm thanks, ankita ❤️ Every purchase of Eatsnroots directly supports Mithila's freshwater pond farmers. We're honoured to be part of your family's healthy snacking ritual!",
+      "category": "Transactional",
+      "status": "Delivered",
+      "timestamp": "2026-12-24T13:37:53.951Z"
+    },
+    {
+      "id": "wlog-my1lwppb-efded7",
+      "customerId": "cust-mxzr8pu6-839e47",
+      "customerName": "ankita",
+      "phone": "+91 7861801556",
+      "country": "India",
+      "trigger": "order_confirmed",
+      "templateName": "Order Confirmation",
+      "messagePreview": "Thank you ankita! 🌿 Your Eatsnroots order #ENR-2026-1007 (₹340) is confirmed. Our Mithila facility is preparing your fresh, crisp Makhana batch with care. Track anytime on our website!",
+      "category": "Transactional",
+      "status": "Delivered",
+      "timestamp": "2026-12-24T13:37:53.951Z"
+    },
+    {
+      "id": "wlog-mxzrbl7v-86c5a0",
+      "customerId": "cust-mxzr8pu6-839e47",
+      "customerName": "ankita",
+      "phone": "+91 7861801556",
+      "country": "India",
+      "trigger": "thank_you",
+      "templateName": "Post-Purchase Thank You",
+      "messagePreview": "Warm thanks, ankita ❤️ Every purchase of Eatsnroots directly supports Mithila's freshwater pond farmers. We're honoured to be part of your family's healthy snacking ritual!",
+      "category": "Transactional",
+      "status": "Delivered",
+      "timestamp": "2026-12-23T06:33:53.708Z"
+    },
+    {
+      "id": "wlog-mxzrbl7v-f53cff",
+      "customerId": "cust-mxzr8pu6-839e47",
+      "customerName": "ankita",
+      "phone": "+91 7861801556",
+      "country": "India",
+      "trigger": "order_confirmed",
+      "templateName": "Order Confirmation",
+      "messagePreview": "Thank you ankita! 🌿 Your Eatsnroots order #ENR-2026-1006 (₹1,403) is confirmed. Our Mithila facility is preparing your fresh, crisp Makhana batch with care. Track anytime on our website!",
+      "category": "Transactional",
+      "status": "Delivered",
+      "timestamp": "2026-12-23T06:33:53.707Z"
+    },
+    {
+      "id": "wlog-mxzr8pu7-5fc8c4",
+      "customerId": "cust-mxzr8pu6-839e47",
+      "customerName": "ankita",
+      "phone": "+91 7861801556",
+      "country": "India",
+      "trigger": "welcome_hi",
+      "templateName": "Welcome Message (Hindi)",
+      "messagePreview": "नमस्ते ankita! ❤️\nEatsnroots परिवार में आपका हार्दिक स्वागत है! 🌱\nहर मखाने के पीछे एक खूबसूरत कहानी है। हमारे किसानों की मेहनत, प्रकृति का प्यार और शुद्धता की एक अनोखी यात्रा।\nहमें खुशी है कि आप हमारी इस यात्रा का हिस्सा बने।\nखेतों की मिट्टी से आपके घर की थाली तक, प्रकृति का प्यार पहुँचाने का हमारा वादा। 🌾\nस्नेह सहित,\nTeam Eatsnroots ❤️",
+      "category": "Transactional",
+      "status": "Delivered",
+      "timestamp": "2026-12-23T06:31:39.727Z"
+    },
+    {
+      "id": "wlog-1",
+      "customerId": "cust-1",
+      "customerName": "Ananya Sharma",
+      "phone": "+91 9820145678",
+      "country": "India",
+      "trigger": "welcome_hi",
+      "templateName": "Welcome Message (Hindi)",
+      "messagePreview": "नमस्ते Ananya Sharma! ❤️ Eatsnroots परिवार में आपका हार्दिक स्वागत है! 🌱...",
+      "category": "Transactional",
+      "status": "Read",
+      "timestamp": "2026-11-27T10:00:00.000Z"
+    },
+    {
+      "id": "wlog-2",
+      "customerId": "cust-2",
+      "customerName": "Oliver Bennett",
+      "phone": "+44 7700900412",
+      "country": "UK",
+      "trigger": "order_shipped",
+      "templateName": "Order Shipping Notification",
+      "messagePreview": "Great news, Oliver Bennett! 📦 Your Eatsnroots order #ENR-2026-1002 has been dispatched...",
+      "category": "Transactional",
+      "status": "Delivered",
+      "timestamp": "2026-12-12T10:00:00.000Z"
+    },
+    {
+      "id": "wlog-3",
+      "customerId": "cust-3",
+      "customerName": "Priya Patel",
+      "phone": "+1 4155550194",
+      "country": "USA",
+      "trigger": "order_confirmed",
+      "templateName": "Order Confirmation",
+      "messagePreview": "Thank you Priya Patel! 🌿 Your Eatsnroots order #ENR-2026-1003 is confirmed...",
+      "category": "Transactional",
+      "status": "Read",
+      "timestamp": "2026-12-13T10:00:00.000Z"
+    },
+    {
+      "id": "wlog-4",
+      "customerId": "cust-4",
+      "customerName": "Liam Carter",
+      "phone": "+61 412345678",
+      "country": "Australia",
+      "trigger": "welcome_en",
+      "templateName": "Welcome Message (English)",
+      "messagePreview": "Hello Liam Carter! ❤️ Welcome to the Eatsnroots family! 🌱 Every little seed has a beautiful story...",
+      "category": "Transactional",
+      "status": "Read",
+      "timestamp": "2026-12-03T10:00:00.000Z"
+    }
+  ],
+  "coupons": [
+    {
+      "id": "cpn-1",
+      "code": "ROOTS15",
+      "description": "15% off on all Mithila Makhana orders above ₹500",
+      "discountType": "percentage",
+      "discountValue": 15,
+      "minOrderINR": 500,
+      "maxDiscountINR": 750,
+      "expiryDate": "2027-06-30",
+      "usageLimit": 500,
+      "usedCount": 64,
+      "applicableProductIds": [],
+      "active": true
+    },
+    {
+      "id": "cpn-2",
+      "code": "WELCOME100",
+      "description": "Flat ₹100 off on your first Eatsnroots order above ₹799",
+      "discountType": "flat",
+      "discountValue": 100,
+      "minOrderINR": 799,
+      "expiryDate": "2027-12-31",
+      "usageLimit": 1000,
+      "usedCount": 112,
+      "applicableProductIds": [],
+      "active": true
+    },
+    {
+      "id": "cpn-3",
+      "code": "EXPORT10",
+      "description": "10% off on international export orders above ₹2,500",
+      "discountType": "percentage",
+      "discountValue": 10,
+      "minOrderINR": 2500,
+      "maxDiscountINR": 1500,
+      "expiryDate": "2027-09-30",
+      "usageLimit": 250,
+      "usedCount": 19,
+      "applicableProductIds": [],
+      "active": true
+    },
+    {
+      "id": "cpn-4",
+      "code": "ROYAL20",
+      "description": "20% off exclusively on Royal 6-Suta Handpicked Phool Makhana",
+      "discountType": "percentage",
+      "discountValue": 20,
+      "minOrderINR": 500,
+      "maxDiscountINR": 600,
+      "expiryDate": "2027-03-31",
+      "usageLimit": 200,
+      "usedCount": 28,
+      "applicableProductIds": [
+        "prod-royal-6suta"
+      ],
+      "active": true
+    }
+  ],
+  "reviews": [
+    {
+      "id": "rev-1",
+      "productId": "prod-royal-6suta",
+      "productName": "Royal 6-Suta Handpicked Phool Makhana",
+      "customerName": "Ananya Sharma",
+      "customerLocation": "Mumbai, India",
+      "rating": 5,
+      "title": "Biggest, whitest Makhana puffs I have ever bought!",
+      "comment": "Zero hard husks, incredible crunch straight out of the tin, and knowing it comes directly from Mithila farmers makes it our household staple.",
+      "imageUrl": "/images/product-raw-phool.jpg",
+      "verifiedPurchase": true,
+      "status": "Approved",
+      "featuredOnHomepage": true,
+      "createdAt": "2026-12-01T10:00:00.000Z"
+    },
+    {
+      "id": "rev-2",
+      "productId": "prod-himalayan-salt",
+      "productName": "Himalayan Pink Salt & Cracked Pepper",
+      "customerName": "Oliver Bennett",
+      "customerLocation": "London, UK",
+      "rating": 5,
+      "title": "Arrived super crisp in London — replaced our popcorn!",
+      "comment": "Ordered to the UK after reading their pond-to-table story. The nitrogen packaging kept every lotus seed delightfully crisp and the cracked pepper balance is refined.",
+      "imageUrl": "/images/product-himalayan-salt.jpg",
+      "verifiedPurchase": true,
+      "status": "Approved",
+      "featuredOnHomepage": true,
+      "createdAt": "2026-12-05T10:00:00.000Z"
+    },
+    {
+      "id": "rev-3",
+      "productId": "prod-jaggery-cardamom",
+      "productName": "Organic Jaggery & Green Cardamom",
+      "customerName": "Priya Patel",
+      "customerLocation": "San Francisco, USA",
+      "rating": 5,
+      "title": "Pure nostalgia without refined sugar",
+      "comment": "The cardamom aroma hits the moment you open the jar. My kids love it after school and the WhatsApp order updates made international delivery feel effortless.",
+      "imageUrl": "/images/product-caramel-jaggery.jpg",
+      "verifiedPurchase": true,
+      "status": "Approved",
+      "featuredOnHomepage": true,
+      "createdAt": "2026-12-08T10:00:00.000Z"
+    },
+    {
+      "id": "rev-4",
+      "productId": "prod-peri-peri",
+      "productName": "Smoky Peri-Peri & Kashmiri Chili",
+      "customerName": "Liam Carter",
+      "customerLocation": "Sydney, Australia",
+      "rating": 5,
+      "title": "Clean ingredients, serious crunch",
+      "comment": "Hard to find authentic roasted Indian fox nuts in Sydney that aren’t drenched in oil. Eatsnroots nailed the spice profile and export quality.",
+      "verifiedPurchase": true,
+      "status": "Approved",
+      "featuredOnHomepage": true,
+      "createdAt": "2026-12-11T10:00:00.000Z"
+    },
+    {
+      "id": "rev-5",
+      "productId": "prod-mint-pudina",
+      "productName": "Garden Mint & Pudina Zing",
+      "customerName": "Meera Nair",
+      "customerLocation": "Bengaluru, India",
+      "rating": 4,
+      "title": "Refreshing evening tea companion",
+      "comment": "Loved the real pudina and kala namak tang. Would love a 1kg family tin option too!",
+      "verifiedPurchase": true,
+      "status": "Pending",
+      "featuredOnHomepage": false,
+      "createdAt": "2026-12-14T10:00:00.000Z"
+    }
+  ],
+  "settings": {
+    "brandName": "EatsnRoots",
+    "legalName": "Eatsnroots LLP",
+    "tagline": "From Our Roots to Your Home",
+    "logoText": "EATSNROOTS",
+    "logoUrl": "/images/eatsnroots-logo.png",
+    "contactEmail": "care@eatsnroots.com",
+    "supportPhone": "+91 98765 43210",
+    "whatsappBusinessNumber": "919876543210",
+    "address": "Eatsnroots LLP, Tower B, Business Enclave, Patna, Bihar 800001, India",
+    "factoryAddress": "Eatsnroots Processing & Export Facility, Industrial Area, Darbhanga, Mithila, Bihar 846004, India",
+    "socialLinks": {
+      "instagram": "https://instagram.com/eatsnroots",
+      "facebook": "https://facebook.com/eatsnroots",
+      "youtube": "https://youtube.com/@eatsnroots",
+      "linkedin": "https://linkedin.com/company/eatsnroots-llp"
+    },
+    "emailSettings": {
+      "senderName": "Team Eatsnroots LLP",
+      "senderEmail": "orders@eatsnroots.com",
+      "orderNotificationsEnabled": true
+    },
+    "currencies": {
+      "defaultCurrency": "INR",
+      "ratesFromINR": {
+        "INR": 1,
+        "GBP": 0.0094,
+        "USD": 0.0119,
+        "AUD": 0.0184
+      }
+    },
+    "shipping": {
+      "domesticFlatINR": 79,
+      "freeDomesticAboveINR": 999,
+      "internationalRatesINR": {
+        "UK": 1450,
+        "USA": 1650,
+        "Australia": 1550,
+        "Other": 1800
+      }
+    },
+    "tax": {
+      "gstNumber": "24ABGFK6947B1ZE",
+      "gstPercent": 5,
+      "exportZeroRated": true,
+      "lutNumber": "AD100426008914E"
+    },
+    "policies": {
+      "privacyPolicy": "Eatsnroots LLP respects your privacy across India, the UK, USA, and Australia. We collect only the information required to process retail or wholesale orders, generate compliant GST/export invoices, and deliver order updates.\n\nPayment Security: All online transactions are handled via PCI-DSS compliant payment gateways. Eatsnroots never stores your credit/debit card numbers or CVV on our servers.\n\nWhatsApp & Marketing Consent: Promotional WhatsApp reminders (including abandoned cart alerts and offers) are sent ONLY if you explicitly opt in. You can opt out anytime from your Account Preferences or by replying STOP on WhatsApp.",
+      "termsAndConditions": "By placing an order or submitting a wholesale enquiry with Eatsnroots LLP, you agree to transparent pricing, batch traceability, and export compliance terms.\n\nRetail Orders: Prices include applicable Indian GST on domestic orders or zero-rated Export LUT documentation for international deliveries (UK, USA, Australia). Local import duties, if any, follow destination country customs regulations.\n\nWholesale & Bulk Orders: Minimum Order Quantities (MOQ) start at 50 kg depending on Suta grade and private-label specifications. Formal quotations remain valid for 15–30 days as indicated on your quotation document.",
+      "returnRefundPolicy": "We take immense pride in the crispness and purity of every Mithila Makhana batch. Because food products are perishable, unopened packs or items received damaged/compromised during transit are eligible for replacement or full/partial refund within 7 days of delivery.\n\nRefund Processing: Approved refunds are initiated directly from our Order Management system back to your original payment method (UPI, card, net banking, or international card) within 5–7 business days."
+    }
+  },
+  "adminUsers": [
+    {
+      "id": "adm-1",
+      "name": "Ankita Deshmukh",
+      "email": "superadmin@eatsnroots.com",
+      "password": "Admin@123",
+      "role": "Super Admin",
+      "active": true,
+      "twoFactorEnabled": true,
+      "lastLoginAt": "2026-12-29T13:33:59.830Z",
+      "createdAt": "2026-08-17T10:00:00.000Z"
+    },
+    {
+      "id": "adm-2",
+      "name": "Aarav Mishra",
+      "email": "products@eatsnroots.com",
+      "password": "Admin@123",
+      "role": "Product Manager",
+      "active": true,
+      "twoFactorEnabled": true,
+      "lastLoginAt": "2026-12-25T12:42:00.222Z",
+      "createdAt": "2026-09-16T10:00:00.000Z"
+    },
+    {
+      "id": "adm-3",
+      "name": "Neha Kulkarni",
+      "email": "orders@eatsnroots.com",
+      "password": "Admin@123",
+      "role": "Order Manager",
+      "active": true,
+      "twoFactorEnabled": false,
+      "lastLoginAt": "2026-12-14T10:00:00.000Z",
+      "createdAt": "2026-09-21T10:00:00.000Z"
+    },
+    {
+      "id": "adm-4",
+      "name": "Rohan Jha",
+      "email": "content@eatsnroots.com",
+      "password": "Admin@123",
+      "role": "Content Manager",
+      "active": true,
+      "twoFactorEnabled": false,
+      "lastLoginAt": "2026-12-13T10:00:00.000Z",
+      "createdAt": "2026-10-06T10:00:00.000Z"
+    },
+    {
+      "id": "adm-5",
+      "name": "Simran Kaur",
+      "email": "marketing@eatsnroots.com",
+      "password": "Admin@123",
+      "role": "Marketing Manager",
+      "active": true,
+      "twoFactorEnabled": true,
+      "lastLoginAt": "2026-12-14T10:00:00.000Z",
+      "createdAt": "2026-10-16T10:00:00.000Z"
+    },
+    {
+      "id": "adm-6",
+      "name": "Vikram Singh",
+      "email": "wholesale@eatsnroots.com",
+      "password": "Admin@123",
+      "role": "Wholesale Manager",
+      "active": true,
+      "twoFactorEnabled": true,
+      "lastLoginAt": "2026-12-29T09:16:14.743Z",
+      "createdAt": "2026-10-21T10:00:00.000Z"
+    }
+  ],
+  "security": {
+    "sessionTimeoutMinutes": 30,
+    "requireTwoFactor": false,
+    "lastBackupAt": "2026-12-14T10:00:00.000Z",
+    "activityLogs": [
+      {
+        "id": "act-my8qzofd-a4e9ad",
+        "adminName": "Ankita Deshmukh",
+        "role": "Super Admin",
+        "action": "Updated Order Status",
+        "module": "Orders",
+        "details": "Order ENR-2026-1010 → Packed",
+        "timestamp": "2026-12-29T13:34:33.577Z"
+      },
+      {
+        "id": "act-my8qzdkf-098326",
+        "adminName": "Ankita Deshmukh",
+        "role": "Super Admin",
+        "action": "Updated Order Status",
+        "module": "Orders",
+        "details": "Order ENR-2026-1010 → Confirmed",
+        "timestamp": "2026-12-29T13:34:19.503Z"
+      },
+      {
+        "id": "act-my8qz7ko-1e2261",
+        "adminName": "Ankita Deshmukh",
+        "role": "Super Admin",
+        "action": "Updated Order Status",
+        "module": "Orders",
+        "details": "Order ENR-2026-1010 → Processing",
+        "timestamp": "2026-12-29T13:34:11.736Z"
+      },
+      {
+        "id": "act-my8ilivp-4802e4",
+        "adminName": "Ankita Deshmukh",
+        "role": "Super Admin",
+        "action": "Updated Homepage CMS",
+        "module": "Homepage CMS",
+        "details": "Modified homepage content & section visibility",
+        "timestamp": "2026-12-29T09:39:36.278Z"
+      },
+      {
+        "id": "act-my8hw4sx-8108ee",
+        "adminName": "Ankita Deshmukh",
+        "role": "Super Admin",
+        "action": "Updated Homepage CMS",
+        "module": "Homepage CMS",
+        "details": "Modified homepage content & section visibility",
+        "timestamp": "2026-12-29T09:19:51.633Z"
+      },
+      {
+        "id": "act-my8hc5cp-3fe471",
+        "adminName": "Ankita Deshmukh",
+        "role": "Super Admin",
+        "action": "Updated Order Status",
+        "module": "Orders",
+        "details": "Order ENR-2026-1009 → New Order",
+        "timestamp": "2026-12-29T09:04:19.225Z"
+      },
+      {
+        "id": "act-my73w1an-2c1438",
+        "adminName": "Ankita Deshmukh",
+        "role": "Super Admin",
+        "action": "Updated Order Status",
+        "module": "Orders",
+        "details": "Order ENR-2026-1004 → Packed",
+        "timestamp": "2026-12-28T10:00:06.287Z"
+      },
+      {
+        "id": "act-my73v1pj-844257",
+        "adminName": "Ankita Deshmukh",
+        "role": "Super Admin",
+        "action": "Updated Order Status",
+        "module": "Orders",
+        "details": "Order ENR-2026-1004 → Out for Delivery",
+        "timestamp": "2026-12-28T09:59:20.167Z"
+      },
+      {
+        "id": "act-my2yerbb-f3184b",
+        "adminName": "Ankita Deshmukh",
+        "role": "Super Admin",
+        "action": "Updated Homepage CMS",
+        "module": "Homepage CMS",
+        "details": "Modified homepage content & section visibility",
+        "timestamp": "2026-12-25T12:15:37.415Z"
+      },
+      {
+        "id": "act-my2ydo8y-162982",
+        "adminName": "Ankita Deshmukh",
+        "role": "Super Admin",
+        "action": "Updated Homepage CMS",
+        "module": "Homepage CMS",
+        "details": "Modified homepage content & section visibility",
+        "timestamp": "2026-12-25T12:14:46.786Z"
+      },
+      {
+        "id": "act-my2ybwvg-2b2fa9",
+        "adminName": "Ankita Deshmukh",
+        "role": "Super Admin",
+        "action": "Updated Order Status",
+        "module": "Orders",
+        "details": "Order ENR-2026-1008 → Shipped",
+        "timestamp": "2026-12-25T12:13:24.652Z"
+      },
+      {
+        "id": "act-my2ybule-b4ddd8",
+        "adminName": "Ankita Deshmukh",
+        "role": "Super Admin",
+        "action": "Updated Order Status",
+        "module": "Orders",
+        "details": "Order ENR-2026-1008 → Processing",
+        "timestamp": "2026-12-25T12:13:21.698Z"
+      },
+      {
+        "id": "act-my1k8vx8-2fe8e0",
+        "adminName": "Ankita Deshmukh",
+        "role": "Super Admin",
+        "action": "Inventory Stock In",
+        "module": "Inventory",
+        "details": "+100 kg — Raw Makhana Guri Bulk",
+        "timestamp": "2026-12-24T12:51:22.652Z"
+      },
+      {
+        "id": "act-my1k8v81-b8055b",
+        "adminName": "Ankita Deshmukh",
+        "role": "Super Admin",
+        "action": "Inventory Stock In",
+        "module": "Inventory",
+        "details": "+100 kg — Raw Makhana Guri Bulk",
+        "timestamp": "2026-12-24T12:51:21.745Z"
+      },
+      {
+        "id": "act-my04tr3z-f81f24",
+        "adminName": "Ankita Deshmukh",
+        "role": "Super Admin",
+        "action": "Updated Order Status",
+        "module": "Orders",
+        "details": "Order ENR-2026-1006 → Processing",
+        "timestamp": "2026-12-23T12:51:56.159Z"
+      },
+      {
+        "id": "act-mxzrvdj7-e5f04e",
+        "adminName": "Ankita Deshmukh",
+        "role": "Super Admin",
+        "action": "Updated Coupon",
+        "module": "Offers & Coupons",
+        "details": "Updated code ROOTS15",
+        "timestamp": "2026-12-23T06:49:16.867Z"
+      },
+      {
+        "id": "act-mxzrvcr8-a5be6d",
+        "adminName": "Ankita Deshmukh",
+        "role": "Super Admin",
+        "action": "Updated Coupon",
+        "module": "Offers & Coupons",
+        "details": "Updated code ROOTS15",
+        "timestamp": "2026-12-23T06:49:15.860Z"
+      },
+      {
+        "id": "act-1",
+        "adminName": "Ankita Deshmukh",
+        "role": "Super Admin",
+        "action": "Updated Export LUT Settings",
+        "module": "Website Settings",
+        "details": "Verified GST & Export Zero-Rated LUT configuration for UK/USA/AU orders.",
+        "timestamp": "2026-12-14T10:00:00.000Z"
+      },
+      {
+        "id": "act-2",
+        "adminName": "Vikram Singh",
+        "role": "Wholesale Manager",
+        "action": "Generated Wholesale Quotation",
+        "module": "Wholesale & Bulk Orders",
+        "details": "Issued quotation QT-ENR-2026-019 for Mayfair Wholefoods Ltd (500 kg).",
+        "timestamp": "2026-12-13T10:00:00.000Z"
+      },
+      {
+        "id": "act-3",
+        "adminName": "Aarav Mishra",
+        "role": "Product Manager",
+        "action": "Logged Raw Makhana Intake",
+        "module": "Inventory",
+        "details": "Added +1,200 kg Darbhanga Farmer Cooperative Lot #D-88 to Raw Stock.",
+        "timestamp": "2026-12-12T10:00:00.000Z"
+      }
+    ],
+    "loginHistory": [
+      {
+        "id": "log-my8qyydy-687533",
+        "adminName": "Ankita Deshmukh",
+        "email": "superadmin@eatsnroots.com",
+        "role": "Super Admin",
+        "status": "2FA Verified",
+        "ip": "::1",
+        "device": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleW",
+        "timestamp": "2026-12-29T13:33:59.830Z"
+      },
+      {
+        "id": "log-my8huc3z-129356",
+        "adminName": "Ankita Deshmukh",
+        "email": "superadmin@eatsnroots.com",
+        "role": "Super Admin",
+        "status": "2FA Verified",
+        "ip": "::1",
+        "device": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleW",
+        "timestamp": "2026-12-29T09:18:27.791Z"
+      },
+      {
+        "id": "log-my8hrhg7-fa78e8",
+        "adminName": "Vikram Singh",
+        "email": "wholesale@eatsnroots.com",
+        "role": "Wholesale Manager",
+        "status": "2FA Verified",
+        "ip": "::1",
+        "device": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleW",
+        "timestamp": "2026-12-29T09:16:14.743Z"
+      },
+      {
+        "id": "log-my8hbos2-364178",
+        "adminName": "Ankita Deshmukh",
+        "email": "superadmin@eatsnroots.com",
+        "role": "Super Admin",
+        "status": "2FA Verified",
+        "ip": "::1",
+        "device": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleW",
+        "timestamp": "2026-12-29T09:03:57.746Z"
+      },
+      {
+        "id": "log-my73u35e-5a31d7",
+        "adminName": "Ankita Deshmukh",
+        "email": "superadmin@eatsnroots.com",
+        "role": "Super Admin",
+        "status": "2FA Verified",
+        "ip": "::1",
+        "device": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleW",
+        "timestamp": "2026-12-28T09:58:35.378Z"
+      },
+      {
+        "id": "log-my2zfxzz-a95faf",
+        "adminName": "Ankita Deshmukh",
+        "email": "superadmin@eatsnroots.com",
+        "role": "Super Admin",
+        "status": "2FA Verified",
+        "ip": "::1",
+        "device": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleW",
+        "timestamp": "2026-12-25T12:44:32.351Z"
+      },
+      {
+        "id": "log-my2zcom6-330ead",
+        "adminName": "Aarav Mishra",
+        "email": "products@eatsnroots.com",
+        "role": "Product Manager",
+        "status": "2FA Verified",
+        "ip": "::1",
+        "device": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleW",
+        "timestamp": "2026-12-25T12:42:00.222Z"
+      },
+      {
+        "id": "log-my2y9ctg-f3a6d7",
+        "adminName": "Ankita Deshmukh",
+        "email": "superadmin@eatsnroots.com",
+        "role": "Super Admin",
+        "status": "2FA Verified",
+        "ip": "::1",
+        "device": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleW",
+        "timestamp": "2026-12-25T12:11:25.348Z"
+      },
+      {
+        "id": "log-my1lryfs-851974",
+        "adminName": "Ankita Deshmukh",
+        "email": "superadmin@eatsnroots.com",
+        "role": "Super Admin",
+        "status": "2FA Verified",
+        "ip": "::1",
+        "device": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleW",
+        "timestamp": "2026-12-24T13:34:11.992Z"
+      },
+      {
+        "id": "log-my1kwnz0-51e6a9",
+        "adminName": "Vikram Singh",
+        "email": "wholesale@eatsnroots.com",
+        "role": "Wholesale Manager",
+        "status": "2FA Verified",
+        "ip": "::1",
+        "device": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleW",
+        "timestamp": "2026-12-24T13:09:52.092Z"
+      },
+      {
+        "id": "log-my1krz9c-e8d063",
+        "adminName": "Aarav Mishra",
+        "email": "products@eatsnroots.com",
+        "role": "Product Manager",
+        "status": "2FA Verified",
+        "ip": "::1",
+        "device": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleW",
+        "timestamp": "2026-12-24T13:06:13.440Z"
+      },
+      {
+        "id": "log-my1k8qnc-14ac46",
+        "adminName": "Ankita Deshmukh",
+        "email": "superadmin@eatsnroots.com",
+        "role": "Super Admin",
+        "status": "2FA Verified",
+        "ip": "::1",
+        "device": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleW",
+        "timestamp": "2026-12-24T12:51:15.815Z"
+      },
+      {
+        "id": "log-my04t8yd-22abc1",
+        "adminName": "Ankita Deshmukh",
+        "email": "superadmin@eatsnroots.com",
+        "role": "Super Admin",
+        "status": "2FA Verified",
+        "ip": "::1",
+        "device": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleW",
+        "timestamp": "2026-12-23T12:51:32.629Z"
+      },
+      {
+        "id": "log-mxzqdgqg-4eadc7",
+        "adminName": "Ankita Deshmukh",
+        "email": "superadmin@eatsnroots.com",
+        "role": "Super Admin",
+        "status": "2FA Verified",
+        "ip": "::1",
+        "device": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleW",
+        "timestamp": "2026-12-23T06:07:21.592Z"
+      },
+      {
+        "id": "log-1",
+        "adminName": "Ankita Deshmukh",
+        "email": "superadmin@eatsnroots.com",
+        "role": "Super Admin",
+        "status": "2FA Verified",
+        "ip": "103.82.14.91",
+        "device": "Chrome 131 · Windows 11",
+        "timestamp": "2026-12-15T10:00:00.000Z"
+      },
+      {
+        "id": "log-2",
+        "adminName": "Vikram Singh",
+        "email": "wholesale@eatsnroots.com",
+        "role": "Wholesale Manager",
+        "status": "Success",
+        "ip": "103.82.14.94",
+        "device": "Safari · macOS",
+        "timestamp": "2026-12-15T10:00:00.000Z"
+      },
+      {
+        "id": "log-3",
+        "adminName": "Unknown",
+        "email": "test@eatsnroots.com",
+        "role": "Super Admin",
+        "status": "Failed",
+        "ip": "185.22.90.14",
+        "device": "Firefox · Linux",
+        "timestamp": "2026-12-13T10:00:00.000Z"
+      }
+    ]
+  },
+  "newsletterSubscribers": [
+    {
+      "id": "news-my78jbb4-10f633",
+      "email": "mithila.qa@example.com",
+      "source": "Footer Harvest Letters",
+      "subscribedAt": "2026-12-28T12:10:10.820Z"
+    },
+    {
+      "id": "news-1",
+      "email": "priya.kapoor@example.com",
+      "source": "Footer Harvest Letters",
+      "subscribedAt": "2026-12-06T10:00:00.000Z"
+    },
+    {
+      "id": "news-2",
+      "email": "procurement@londonwholefoods.co.uk",
+      "source": "Footer Harvest Letters",
+      "subscribedAt": "2026-12-10T10:00:00.000Z"
+    },
+    {
+      "id": "news-3",
+      "email": "sanjay.verma@example.in",
+      "source": "Footer Harvest Letters",
+      "subscribedAt": "2026-12-13T10:00:00.000Z"
+    }
+  ]
+}

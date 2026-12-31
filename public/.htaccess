@@ -1,0 +1,23 @@
+Options -MultiViews
+
+<IfModule mod_rewrite.c>
+  RewriteEngine On
+
+  # Resolve relative asset requests on nested SPA routes (e.g. /product/assets/..., /policies/images/...)
+  RewriteCond %{REQUEST_FILENAME} !-f
+  RewriteRule ^(?:.+/)?(assets|images|videos)/(.+)$ $1/$2 [L]
+
+  # SPA fallback so refreshing /shop, /product/:slug, /track-order, /policies/:type, /admin works cleanly
+  RewriteCond %{REQUEST_FILENAME} !-f
+  RewriteCond %{REQUEST_FILENAME} !-d
+  RewriteRule ^ index.html [L]
+</IfModule>
+
+<IfModule mod_headers.c>
+  <FilesMatch "^index\.html$">
+    Header set Cache-Control "no-cache, no-store, must-revalidate"
+  </FilesMatch>
+  <FilesMatch "\.(js|css|png|jpg|jpeg|webp|svg|woff2|mp4)$">
+    Header set Cache-Control "public, max-age=86400"
+  </FilesMatch>
+</IfModule>
