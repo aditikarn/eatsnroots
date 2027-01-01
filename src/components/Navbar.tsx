@@ -21,6 +21,7 @@ export function Navbar() {
     cartCount,
     setCartOpen,
     currentCustomer,
+    setEmailEnquiryOpen,
   } = useStore();
   const [mobileOpen, setMobileOpen] = useState(false);
   const [announcementDismissed, setAnnouncementDismissed] = useState<boolean>(() => {
@@ -60,11 +61,10 @@ export function Navbar() {
   }
 
   function navLinkClass({ isActive }: { isActive: boolean }) {
-    return `whitespace-nowrap text-[13px] font-medium tracking-wide transition-colors ${
-      isActive
-        ? 'text-[#A94F32] font-semibold underline decoration-[#A94F32] decoration-2 underline-offset-8'
-        : 'text-[#4A2F24] hover:text-[#A94F32]'
-    }`;
+    return `whitespace-nowrap text-[13px] font-medium tracking-wide transition-colors ${isActive
+      ? 'text-[#A94F32] font-semibold underline decoration-[#A94F32] decoration-2 underline-offset-8'
+      : 'text-[#4A2F24] hover:text-[#A94F32]'
+      }`;
   }
 
   return (
@@ -163,14 +163,15 @@ export function Navbar() {
                 <Phone className="h-4 w-4" />
               </a>
 
-              <a
-                href={`mailto:${supportEmail}`}
-                aria-label={`Email Eats nRoots at ${supportEmail}`}
+              <button
+                type="button"
+                onClick={() => setEmailEnquiryOpen(true)}
+                aria-label={`Email Eats nRoots (${supportEmail})`}
                 title={`Email ${supportEmail}`}
                 className="flex h-9 w-9 shrink-0 items-center justify-center rounded-full border border-[#DECBA2] bg-[#FCF6E3] text-[#263E24] transition-all duration-200 hover:-translate-y-0.5 hover:border-[#263E24] hover:bg-[#263E24] hover:text-[#F7EBCB]"
               >
                 <Mail className="h-4 w-4" />
-              </a>
+              </button>
 
               <Link
                 to="/account"
@@ -198,9 +199,8 @@ export function Navbar() {
                   id="enr-header-bag-count"
                   data-count={cartCount}
                   aria-hidden={cartCount === 0}
-                  className={`pointer-events-none absolute -top-1.5 -right-1.5 flex h-[19px] min-w-[19px] items-center justify-center rounded-full border-[1.5px] border-[#F7EBCB] bg-[#A94F32] px-1 text-[10px] font-bold leading-none tabular-nums text-[#FCF6E3] shadow-xs transition-all duration-300 ${
-                    cartCount > 0 ? 'scale-100 opacity-100' : 'scale-0 opacity-0'
-                  }`}
+                  className={`pointer-events-none absolute -top-1.5 -right-1.5 flex h-[19px] min-w-[19px] items-center justify-center rounded-full border-[1.5px] border-[#F7EBCB] bg-[#A94F32] px-1 text-[10px] font-bold leading-none tabular-nums text-[#FCF6E3] shadow-xs transition-all duration-300 ${cartCount > 0 ? 'scale-100 opacity-100' : 'scale-0 opacity-0'
+                    }`}
                 >
                   {cartCount}
                 </span>
@@ -242,10 +242,9 @@ export function Navbar() {
                     to={item.to}
                     onClick={() => setMobileOpen(false)}
                     className={({ isActive }) =>
-                      `rounded-xl px-3 py-2.5 text-sm font-medium ${
-                        isActive
-                          ? 'bg-[#263E24] text-[#F7EBCB]'
-                          : 'text-[#4A2F24] hover:bg-[#EFE0BA]'
+                      `rounded-xl px-3 py-2.5 text-sm font-medium ${isActive
+                        ? 'bg-[#263E24] text-[#F7EBCB]'
+                        : 'text-[#4A2F24] hover:bg-[#EFE0BA]'
                       }`
                     }
                   >

@@ -10,6 +10,7 @@ import { CartDrawer } from './components/CartDrawer';
 import { AddToBagChoreography } from './components/AddToBagChoreography';
 import { QuickViewModal } from './components/QuickViewModal';
 import { WhatsAppWidget } from './components/WhatsAppWidget';
+import { EmailEnquiryModal } from './components/EmailEnquiryModal';
 import { ToastContainer } from './components/ToastContainer';
 import { LuxuryChrome } from './components/LuxuryChrome';
 import { BrandPreloader } from './components/BrandPreloader';
@@ -99,6 +100,7 @@ function AppShell() {
           {!isAdmin && <AddToBagChoreography />}
           {!isAdmin && <QuickViewModal />}
           {!isAdmin && <WhatsAppWidget />}
+          {!isAdmin && <EmailEnquiryModal />}
           <ToastContainer />
         </>
       )}

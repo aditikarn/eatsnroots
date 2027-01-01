@@ -38,7 +38,7 @@ const FOOTER_MOTES: {
 ];
 
 export function Footer() {
-  const { db, pushToast, refresh } = useStore();
+  const { db, pushToast, refresh, setEmailEnquiryOpen } = useStore();
   const prefersReduced = useReducedMotion();
   const [newsletterEmail, setNewsletterEmail] = useState('');
   const [submitting, setSubmitting] = useState(false);
@@ -343,12 +343,13 @@ export function Footer() {
             </div>
             <div className="flex items-center gap-2.5">
               <Mail className="h-3.5 w-3.5 shrink-0 text-[#D9A441]" />
-              <a
-                href={`mailto:${s?.contactEmail || 'care@eatsnroots.com'}`}
-                className="enr-footer-link"
+              <button
+                type="button"
+                onClick={() => setEmailEnquiryOpen(true)}
+                className="enr-footer-link text-left"
               >
                 {s?.contactEmail || 'care@eatsnroots.com'}
-              </a>
+              </button>
             </div>
           </motion.div>
 

@@ -89,6 +89,8 @@ interface StoreContextValue {
   pushWhatsAppPreview: (log: WhatsAppLog) => void;
   whatsappPreviewOpen: boolean;
   setWhatsappPreviewOpen: (open: boolean) => void;
+  emailEnquiryOpen: boolean;
+  setEmailEnquiryOpen: (open: boolean) => void;
 }
 
 const StoreContext = createContext<StoreContextValue | undefined>(undefined);
@@ -117,6 +119,7 @@ export function StoreProvider({ children }: { children: React.ReactNode }) {
     }
   });
   const [cartOpen, setCartOpen] = useState(false);
+  const [emailEnquiryOpen, setEmailEnquiryOpen] = useState(false);
   const [quickViewProduct, setQuickViewProduct] = useState<Product | null>(null);
   const [lastFlightRequest, setLastFlightRequest] = useState<BagFlightRequest | null>(null);
   const flightSeqRef = useRef(0);
@@ -381,6 +384,8 @@ export function StoreProvider({ children }: { children: React.ReactNode }) {
         pushWhatsAppPreview,
         whatsappPreviewOpen,
         setWhatsappPreviewOpen,
+        emailEnquiryOpen,
+        setEmailEnquiryOpen,
       }}
     >
       {children}

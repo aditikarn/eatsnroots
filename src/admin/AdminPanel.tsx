@@ -11,6 +11,7 @@ import {
   Factory,
   LayoutTemplate,
   Building2,
+  Mail,
   MessageCircle,
   Tag,
   Star,
@@ -41,6 +42,7 @@ import {
   JourneyCmsModule,
 } from './modules/ContentCmsModules';
 import { WholesaleModule } from './modules/WholesaleModule';
+import { EmailEnquiriesModule } from './modules/EmailEnquiriesModule';
 import {
   CouponsAdminModule,
   ReviewsAdminModule,
@@ -164,6 +166,16 @@ export const ADMIN_MODULES_META: SidebarItem[] = [
     storefrontPath: '/wholesale',
     storefrontLabel: 'Wholesale Page',
     icon: Building2,
+  },
+  {
+    key: 'enquiries',
+    num: '11',
+    label: 'Email Enquiries',
+    shortDesc: 'Website mail enquiries, replies & status',
+    group: 'Wholesale & Growth',
+    storefrontPath: '/',
+    storefrontLabel: 'Header Mail Icon',
+    icon: Mail,
   },
   {
     key: 'whatsapp',
@@ -348,6 +360,8 @@ export function AdminPanel() {
         return <HomepageCmsModule />;
       case 'wholesale':
         return <WholesaleModule />;
+      case 'enquiries':
+        return <EmailEnquiriesModule />;
       case 'whatsapp':
         return <WhatsAppAdminModule />;
       case 'coupons':

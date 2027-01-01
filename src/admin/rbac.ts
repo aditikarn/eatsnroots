@@ -11,6 +11,7 @@ export type AdminModuleKey =
   | 'factory'
   | 'cms'
   | 'wholesale'
+  | 'enquiries'
   | 'whatsapp'
   | 'coupons'
   | 'reviews'
@@ -31,6 +32,7 @@ export const ROLE_PERMISSIONS: Record<AdminRole, AdminModuleKey[]> = {
     'factory',
     'cms',
     'wholesale',
+    'enquiries',
     'whatsapp',
     'coupons',
     'reviews',
@@ -40,10 +42,10 @@ export const ROLE_PERMISSIONS: Record<AdminRole, AdminModuleKey[]> = {
     'security',
   ],
   'Product Manager': ['dashboard', 'products', 'categories', 'inventory', 'reports'],
-  'Order Manager': ['dashboard', 'orders', 'customers', 'reports'],
+  'Order Manager': ['dashboard', 'orders', 'customers', 'enquiries', 'reports'],
   'Content Manager': ['dashboard', 'journey', 'factory', 'cms'],
-  'Marketing Manager': ['dashboard', 'whatsapp', 'coupons', 'reviews', 'reports'],
-  'Wholesale Manager': ['dashboard', 'wholesale', 'reports'],
+  'Marketing Manager': ['dashboard', 'enquiries', 'whatsapp', 'coupons', 'reviews', 'reports'],
+  'Wholesale Manager': ['dashboard', 'wholesale', 'enquiries', 'reports'],
 };
 
 export const ROLE_DESCRIPTIONS: Record<AdminRole, string> = {

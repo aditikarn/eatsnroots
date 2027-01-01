@@ -552,6 +552,22 @@ export interface NewsletterSubscriber {
   subscribedAt: string;
 }
 
+export type EmailEnquiryStatus = 'New' | 'In Progress' | 'Replied' | 'Resolved';
+
+export interface EmailEnquiry {
+  id: string;
+  name: string;
+  email: string;
+  phone?: string;
+  subject: string;
+  message: string;
+  source: string;
+  status: EmailEnquiryStatus;
+  adminNotes?: string;
+  createdAt: string;
+  updatedAt: string;
+}
+
 export interface DatabaseState {
   categories: Category[];
   products: Product[];
@@ -563,6 +579,7 @@ export interface DatabaseState {
   factoryMedia: FactoryMedia[];
   homepageCMS: HomepageCMS;
   wholesaleEnquiries: WholesaleEnquiry[];
+  emailEnquiries?: EmailEnquiry[];
   whatsappTemplates: WhatsAppTemplate[];
   whatsappLogs: WhatsAppLog[];
   coupons: Coupon[];

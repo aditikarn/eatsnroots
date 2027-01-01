@@ -148,6 +148,7 @@ export function DashboardModule({ onNavigate }: { onNavigate: (mod: string) => v
     (w) => !['Confirmed', 'Rejected'].includes(w.status),
   ).length;
   const pendingReviews = db.reviews.filter((r) => r.status === 'Pending').length;
+  const newEmailEnquiries = (db.emailEnquiries || []).filter((e) => e.status === 'New').length;
 
   const moduleStat: Record<AdminModuleKey, string> = {
     dashboard: 'Live Sync',
@@ -160,6 +161,7 @@ export function DashboardModule({ onNavigate }: { onNavigate: (mod: string) => v
     factory: `${db.factoryMedia.length} Assets`,
     cms: `${db.homepageCMS.priceTicker?.items?.length || 4} Suta Rates`,
     wholesale: `${openWholesale} Leads · ${db.bulkCatalogue.length} Bulk`,
+    enquiries: `${newEmailEnquiries} New · ${(db.emailEnquiries || []).length} Total`,
     whatsapp: `${db.whatsappTemplates.length} Templates`,
     coupons: `${db.coupons.filter((c) => c.active).length} Active`,
     reviews: `${pendingReviews} Pending`,

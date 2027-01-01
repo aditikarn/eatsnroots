@@ -34,6 +34,10 @@ function loadDb() {
       loaded.newsletterSubscribers = seed.newsletterSubscribers;
       dirty = true;
     }
+    if (!Array.isArray(loaded.emailEnquiries)) {
+      loaded.emailEnquiries = [];
+      dirty = true;
+    }
     if (loaded?.settings?.tax && (!loaded.settings.tax.gstNumber || loaded.settings.tax.gstNumber === '10AAEFE4829K1Z5')) {
       loaded.settings.tax.gstNumber = '24ABGFK6947B1ZE';
       dirty = true;
@@ -544,6 +548,45 @@ app.post('/api/newsletter', (req, res) => {
   return res.status(201).json({ subscriber });
 });
 
+// Public Email / Contact Enquiry Submission
+app.post('/api/enquiries', (req, res) => {
+  const name = String(req.body?.name || '').trim();
+  const email = String(req.body?.email || '').trim();
+  const phone = String(req.body?.phone || '').trim();
+  const subject = String(req.body?.subject || 'General Enquiry').trim();
+  const message = String(req.body?.message || '').trim();
+  const source = String(req.body?.source || 'Header Mail Icon').trim();
+
+  if (!name) {
+    return res.status(400).json({ error: 'Please enter your name.' });
+  }
+  if (!email || !email.includes('@')) {
+    return res.status(400).json({ error: 'Please enter a valid email address.' });
+  }
+  if (!message) {
+    return res.status(400).json({ error: 'Please write your enquiry message.' });
+  }
+
+  if (!Array.isArray(db.emailEnquiries)) db.emailEnquiries = [];
+  const now = new Date().toISOString();
+  const enquiry = {
+    id: uid('enq'),
+    name,
+    email,
+    phone: phone || undefined,
+    subject,
+    message,
+    source,
+    status: 'New',
+    adminNotes: '',
+    createdAt: now,
+    updatedAt: now,
+  };
+  db.emailEnquiries.unshift(enquiry);
+  saveDb();
+  return res.status(201).json({ enquiry });
+});
+
 // ================= ADMIN AUTH & SECURITY =================
 
 app.post('/api/admin/login', (req, res) => {
@@ -1027,6 +1070,44 @@ app.delete('/api/admin/bulk-catalogue/:id', (req, res) => {
 app.delete('/api/admin/newsletter/:id', (req, res) => {
   if (!Array.isArray(db.newsletterSubscribers)) db.newsletterSubscribers = [];
   db.newsletterSubscribers = db.newsletterSubscribers.filter((n) => n.id !== req.params.id);
+  saveDb();
+  return res.json({ ok: true });
+});
+
+// Admin Email Enquiries Update & Delete
+app.patch('/api/admin/enquiries/:id', (req, res) => {
+  if (!Array.isArray(db.emailEnquiries)) db.emailEnquiries = [];
+  const idx = db.emailEnquiries.findIndex((e) => e.id === req.params.id);
+  if (idx === -1) return res.status(404).json({ error: 'Enquiry not found' });
+  const { status, adminNotes, actor } = req.body || {};
+  db.emailEnquiries[idx] = {
+    ...db.emailEnquiries[idx],
+    ...(status ? { status } : {}),
+    ...(typeof adminNotes === 'string' ? { adminNotes } : {}),
+    updatedAt: new Date().toISOString(),
+  };
+  logActivity(
+    actor?.name,
+    actor?.role,
+    'Updated Email Enquiry',
+    'Email Enquiries',
+    `${db.emailEnquiries[idx].name} (${db.emailEnquiries[idx].email}) → ${db.emailEnquiries[idx].status}`,
+  );
+  saveDb();
+  return res.json({ enquiry: db.emailEnquiries[idx] });
+});
+
+app.delete('/api/admin/enquiries/:id', (req, res) => {
+  if (!Array.isArray(db.emailEnquiries)) db.emailEnquiries = [];
+  const existing = db.emailEnquiries.find((e) => e.id === req.params.id);
+  db.emailEnquiries = db.emailEnquiries.filter((e) => e.id !== req.params.id);
+  logActivity(
+    req.body?.actor?.name,
+    req.body?.actor?.role,
+    'Deleted Email Enquiry',
+    'Email Enquiries',
+    `Removed enquiry from ${existing?.email || req.params.id}`,
+  );
   saveDb();
   return res.json({ ok: true });
 });
