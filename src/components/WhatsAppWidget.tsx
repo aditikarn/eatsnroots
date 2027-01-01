@@ -1,4 +1,4 @@
-import { MessageCircle, X, ExternalLink, CheckCheck, ShieldCheck } from 'lucide-react';
+import { X, ExternalLink, CheckCheck, ShieldCheck } from 'lucide-react';
 import { useStore } from '../context/StoreContext';
 import { buildWhatsAppLink, formatDateTime } from '../lib/utils';
 import { assetUrl } from '../lib/assetUrl';
@@ -112,19 +112,19 @@ export function WhatsAppWidget() {
       {/* Floating Icon-Only WhatsApp FAB */}
       <button
         onClick={() => setWhatsappPreviewOpen(!whatsappPreviewOpen)}
-        className="relative flex h-12 w-12 items-center justify-center rounded-full bg-[#1C8E53] text-white shadow-xl hover:bg-[#147342] hover:scale-105 transition-all"
-        aria-label="WhatsApp"
-        title="WhatsApp"
+        className="relative ml-auto flex h-12 w-12 items-center justify-center rounded-full bg-[#25D366] text-white shadow-xl ring-2 ring-white/85 transition-transform duration-200 hover:scale-105 hover:bg-[#1EBD59]"
+        aria-label="WhatsApp Business Concierge"
+        title="Chat on WhatsApp"
       >
         <svg
-          viewBox="0 0 24 24"
+          viewBox="0 0 32 32"
           className="h-6 w-6 fill-current"
           aria-hidden="true"
         >
-          <path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2.05 22l5.25-1.38c1.45.79 3.08 1.21 4.74 1.21 5.46 0 9.91-4.45 9.91-9.91C21.95 6.45 17.5 2 12.04 2zm5.79 14.08c-.24.68-1.42 1.3-1.97 1.38-.5.08-1.15.11-1.85-.11-.43-.14-.98-.32-1.69-.63-2.98-1.29-4.92-4.29-5.07-4.49-.15-.2-1.21-1.61-1.21-3.07 0-1.46.76-2.18 1.03-2.48.27-.3.59-.38.79-.38.2 0 .4 0 .57.01.18.01.43-.07.67.51.24.59.84 2.04.91 2.19.07.15.12.32.02.52-.1.2-.15.32-.3.5-.15.18-.31.4-.45.54-.15.15-.3.31-.13.61.18.3.78 1.29 1.68 2.09 1.15 1.03 2.13 1.35 2.43 1.5.3.15.48.12.66-.07.18-.2.76-.88.96-1.18.2-.3.4-.25.67-.15.27.1 1.74.82 2.04.97.3.15.5.22.57.35.07.12.07.72-.17 1.4z" />
+          <path d="M16.004 3.2C8.94 3.2 3.2 8.94 3.2 16.004c0 2.257.59 4.46 1.71 6.404L3.1 28.9l6.65-1.744a12.76 12.76 0 0 0 6.254 1.63h.005c7.06 0 12.801-5.74 12.801-12.782C28.81 8.94 23.068 3.2 16.004 3.2Zm7.454 18.17c-.315.887-1.844 1.696-2.55 1.8-.65.098-1.473.139-2.376-.148-.548-.174-1.251-.407-2.152-.796-3.787-1.635-6.26-5.447-6.449-5.7-.188-.252-1.54-2.049-1.54-3.908 0-1.86.974-2.773 1.32-3.151.346-.378.755-.472 1.007-.472.251 0 .503.003.723.014.232.012.543-.088.85.649.315.756 1.07 2.616 1.164 2.805.094.189.157.409.031.661-.126.252-.189.409-.377.63-.189.22-.397.492-.567.66-.189.189-.386.394-.166.772.22.378.979 1.615 2.102 2.615 1.444 1.287 2.662 1.686 3.04 1.875.377.189.597.157.817-.095.22-.252.943-1.102 1.195-1.48.251-.378.503-.315.849-.189.346.126 2.201 1.039 2.578 1.228.377.189.629.283.723.441.095.157.095.913-.22 1.8Z" />
         </svg>
         {liveWhatsAppFeed.length > 0 && (
-          <span className="absolute -top-1 -right-1 flex h-5 min-w-5 items-center justify-center rounded-full bg-white px-1 text-[10px] font-bold text-[#147342] shadow">
+          <span className="absolute -right-1 -top-1 flex h-5 min-w-5 items-center justify-center rounded-full bg-[#263E24] px-1 text-[10px] font-bold text-[#F7EBCB] ring-2 ring-white">
             {liveWhatsAppFeed.length}
           </span>
         )}

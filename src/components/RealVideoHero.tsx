@@ -145,12 +145,6 @@ export function RealVideoHero() {
           }}
         />
 
-        {/* Light Bottom Scrim Only Behind Chapter Controls (No Dark Full-Screen Veil) */}
-        <div
-          aria-hidden="true"
-          className="pointer-events-none absolute inset-x-0 bottom-0 h-24 bg-gradient-to-t from-[#162415]/55 via-[#162415]/18 to-transparent"
-        />
-
         {/* Mobile Compact Interactive Pack Strip (< lg) */}
         <div className="relative z-20 mx-auto w-full max-w-7xl px-5 pb-16 sm:px-8 lg:hidden">
           <HeroMobileShowcaseStrip />

@@ -7,6 +7,7 @@ import {
   Menu,
   X,
   Phone,
+  Mail,
 } from 'lucide-react';
 import { useStore } from '../context/StoreContext';
 import { assetUrl } from '../lib/assetUrl';
@@ -47,6 +48,7 @@ export function Navbar() {
 
   const allNavItems = [...leftNavItems, ...rightNavItems];
   const supportPhone = settings?.supportPhone || '+91 98765 43210';
+  const supportEmail = settings?.contactEmail || 'hello@eatsnroots.com';
 
   function handleDismissAnnouncement() {
     setAnnouncementDismissed(true);
@@ -159,6 +161,15 @@ export function Navbar() {
                 className="flex h-9 w-9 shrink-0 items-center justify-center rounded-full border border-[#DECBA2] bg-[#FCF6E3] text-[#263E24] transition-all duration-200 hover:-translate-y-0.5 hover:border-[#A94F32] hover:bg-[#A94F32] hover:text-[#F7EBCB]"
               >
                 <Phone className="h-4 w-4" />
+              </a>
+
+              <a
+                href={`mailto:${supportEmail}`}
+                aria-label={`Email Eats nRoots at ${supportEmail}`}
+                title={`Email ${supportEmail}`}
+                className="flex h-9 w-9 shrink-0 items-center justify-center rounded-full border border-[#DECBA2] bg-[#FCF6E3] text-[#263E24] transition-all duration-200 hover:-translate-y-0.5 hover:border-[#263E24] hover:bg-[#263E24] hover:text-[#F7EBCB]"
+              >
+                <Mail className="h-4 w-4" />
               </a>
 
               <Link
