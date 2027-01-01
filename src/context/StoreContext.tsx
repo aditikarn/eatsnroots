@@ -91,6 +91,7 @@ interface StoreContextValue {
   setWhatsappPreviewOpen: (open: boolean) => void;
   emailEnquiryOpen: boolean;
   setEmailEnquiryOpen: (open: boolean) => void;
+  wsStatus: 'connecting' | 'live' | 'reconnecting';
 }
 
 const StoreContext = createContext<StoreContextValue | undefined>(undefined);
@@ -120,6 +121,7 @@ export function StoreProvider({ children }: { children: React.ReactNode }) {
   });
   const [cartOpen, setCartOpen] = useState(false);
   const [emailEnquiryOpen, setEmailEnquiryOpen] = useState(false);
+  const [wsStatus, setWsStatus] = useState<'connecting' | 'live' | 'reconnecting'>('connecting');
   const [quickViewProduct, setQuickViewProduct] = useState<Product | null>(null);
   const [lastFlightRequest, setLastFlightRequest] = useState<BagFlightRequest | null>(null);
   const flightSeqRef = useRef(0);
@@ -201,6 +203,111 @@ export function StoreProvider({ children }: { children: React.ReactNode }) {
   useEffect(() => {
     refresh();
     // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, []);
+
+  // Real-time WebSocket sync for instant Admin Panel & Storefront updates
+  const refreshRef = useRef(refresh);
+  refreshRef.current = refresh;
+  const pushToastRef = useRef(pushToast);
+  pushToastRef.current = pushToast;
+
+  useEffect(() => {
+    let ws: WebSocket | null = null;
+    let reconnectTimer: number | null = null;
+    let debounceTimer: number | null = null;
+    let closedByCleanup = false;
+    let retryDelay = 1500;
+
+    function connect() {
+      if (closedByCleanup) return;
+      const protocol = window.location.protocol === 'https:' ? 'wss:' : 'ws:';
+      const wsUrl = `${protocol}//${window.location.host}/ws`;
+
+      try {
+        ws = new WebSocket(wsUrl);
+      } catch {
+        setWsStatus('reconnecting');
+        reconnectTimer = window.setTimeout(connect, retryDelay);
+        return;
+      }
+
+      ws.onopen = () => {
+        retryDelay = 1500;
+        setWsStatus('live');
+      };
+
+      ws.onmessage = (msgEvent) => {
+        try {
+          const parsed = JSON.parse(msgEvent.data) as {
+            event?: string;
+            payload?: Record<string, unknown>;
+          };
+          const evt = parsed.event;
+          if (!evt || evt === 'ws:connected') return;
+
+          if (evt === 'db:updated') {
+            if (debounceTimer) window.clearTimeout(debounceTimer);
+            debounceTimer = window.setTimeout(() => {
+              refreshRef.current();
+            }, 180);
+            return;
+          }
+
+          if (window.location.pathname.startsWith('/admin')) {
+            const p = parsed.payload || {};
+            if (evt === 'enquiry:new') {
+              pushToastRef.current({
+                title: `New Email Enquiry from ${String(p.name || 'Visitor')}`,
+                description: String(p.subject || 'Website Enquiry'),
+                variant: 'info',
+              });
+            } else if (evt === 'order:new') {
+              pushToastRef.current({
+                title: `New Order ${String(p.id || '')}`,
+                description: `${String(p.customerName || 'Customer')} · ₹${Number(p.totalINR || 0).toLocaleString('en-IN')}`,
+                variant: 'success',
+              });
+            } else if (evt === 'wholesale:new') {
+              pushToastRef.current({
+                title: `New Wholesale Lead: ${String(p.businessName || '')}`,
+                description: `${String(p.quantityKg || '')} kg requirement`,
+                variant: 'info',
+              });
+            } else if (evt === 'review:new') {
+              pushToastRef.current({
+                title: `New Product Review (${String(p.rating || 5)}★)`,
+                description: `Submitted by ${String(p.customerName || 'Customer')}`,
+                variant: 'info',
+              });
+            }
+          }
+        } catch {
+          // ignore malformed frames
+        }
+      };
+
+      ws.onclose = () => {
+        if (closedByCleanup) return;
+        setWsStatus('reconnecting');
+        reconnectTimer = window.setTimeout(() => {
+          retryDelay = Math.min(8000, Math.round(retryDelay * 1.5));
+          connect();
+        }, retryDelay);
+      };
+
+      ws.onerror = () => {
+        ws?.close();
+      };
+    }
+
+    connect();
+
+    return () => {
+      closedByCleanup = true;
+      if (reconnectTimer) window.clearTimeout(reconnectTimer);
+      if (debounceTimer) window.clearTimeout(debounceTimer);
+      ws?.close();
+    };
   }, []);
 
   useEffect(() => {
@@ -386,6 +493,7 @@ export function StoreProvider({ children }: { children: React.ReactNode }) {
         setWhatsappPreviewOpen,
         emailEnquiryOpen,
         setEmailEnquiryOpen,
+        wsStatus,
       }}
     >
       {children}

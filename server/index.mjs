@@ -1,6 +1,7 @@
 import express from 'express';
 import cors from 'cors';
 import fs from 'node:fs';
+import http from 'node:http';
 import path from 'node:path';
 import crypto from 'node:crypto';
 import { fileURLToPath } from 'node:url';
@@ -54,11 +55,49 @@ function loadDb() {
 }
 
 let db = loadDb();
+const wsClients = new Set();
+
+function encodeWsTextFrame(text) {
+  const payload = Buffer.from(text, 'utf8');
+  const len = payload.length;
+  let header;
+  if (len < 126) {
+    header = Buffer.from([0x81, len]);
+  } else if (len < 65536) {
+    header = Buffer.alloc(4);
+    header[0] = 0x81;
+    header[1] = 126;
+    header.writeUInt16BE(len, 2);
+  } else {
+    header = Buffer.alloc(10);
+    header[0] = 0x81;
+    header[1] = 127;
+    header.writeBigUInt64BE(BigInt(len), 2);
+  }
+  return Buffer.concat([header, payload]);
+}
+
+function broadcastRealtime(event, payload = {}) {
+  if (wsClients.size === 0) return;
+  const frame = encodeWsTextFrame(JSON.stringify({ event, payload, timestamp: new Date().toISOString() }));
+  for (const client of wsClients) {
+    if (client.writable && !client.destroyed) {
+      try {
+        client.write(frame);
+      } catch {
+        wsClients.delete(client);
+      }
+    } else {
+      wsClients.delete(client);
+    }
+  }
+}
 
 function saveDb() {
   const tmpPath = `${DB_PATH}.tmp`;
   fs.writeFileSync(tmpPath, JSON.stringify(db, null, 2), 'utf-8');
   fs.renameSync(tmpPath, DB_PATH);
+  broadcastRealtime('db:updated', { timestamp: new Date().toISOString() });
 }
 
 function uid(prefix = 'id') {
@@ -413,6 +452,11 @@ app.post('/api/orders', (req, res) => {
   }
 
   saveDb();
+  broadcastRealtime('order:new', {
+    id: order.id,
+    customerName: order.customerName,
+    totalINR: order.totalINR,
+  });
   return res.status(201).json({ order, whatsappNotifications });
 });
 
@@ -482,6 +526,11 @@ app.post('/api/wholesale', (req, res) => {
 
   db.wholesaleEnquiries.unshift(enquiry);
   saveDb();
+  broadcastRealtime('wholesale:new', {
+    id: enquiry.id,
+    businessName: enquiry.businessName,
+    quantityKg: enquiry.quantityKg,
+  });
   return res.status(201).json({ enquiry });
 });
 
@@ -508,6 +557,11 @@ app.post('/api/reviews', (req, res) => {
   };
   db.reviews.unshift(review);
   saveDb();
+  broadcastRealtime('review:new', {
+    id: review.id,
+    customerName: review.customerName,
+    rating: review.rating,
+  });
   return res.status(201).json({ review });
 });
 
@@ -584,6 +638,11 @@ app.post('/api/enquiries', (req, res) => {
   };
   db.emailEnquiries.unshift(enquiry);
   saveDb();
+  broadcastRealtime('enquiry:new', {
+    id: enquiry.id,
+    name: enquiry.name,
+    subject: enquiry.subject,
+  });
   return res.status(201).json({ enquiry });
 });
 
@@ -1299,10 +1358,75 @@ if (fs.existsSync(DIST_DIR)) {
 }
 
 const PORT = Number(process.env.PORT) || 4000;
-app.listen(PORT, (err) => {
+const httpServer = http.createServer(app);
+
+// Native RFC 6455 WebSocket endpoint (/ws) for real-time Admin & Storefront sync
+httpServer.on('upgrade', (req, socket) => {
+  const reqPath = (req.url || '').split('?')[0];
+  if (reqPath !== '/ws') {
+    socket.destroy();
+    return;
+  }
+  const key = req.headers['sec-websocket-key'];
+  if (!key) {
+    socket.destroy();
+    return;
+  }
+  const acceptKey = crypto
+    .createHash('sha1')
+    .update(`${key}258EAFA5-E914-47DA-95CA-C5AB0DC85B11`)
+    .digest('base64');
+
+  socket.write(
+    [
+      'HTTP/1.1 101 Switching Protocols',
+      'Upgrade: websocket',
+      'Connection: Upgrade',
+      `Sec-WebSocket-Accept: ${acceptKey}`,
+      '\r\n',
+    ].join('\r\n'),
+  );
+  socket.setNoDelay(true);
+  wsClients.add(socket);
+
+  // Send immediate hello frame
+  try {
+    socket.write(encodeWsTextFrame(JSON.stringify({ event: 'ws:connected', timestamp: new Date().toISOString() })));
+  } catch {
+    wsClients.delete(socket);
+  }
+
+  // Handle client close frames (opcode 0x8) & keep connection alive
+  socket.on('data', (buf) => {
+    if (buf.length > 0 && (buf[0] & 0x0f) === 0x08) {
+      wsClients.delete(socket);
+      socket.end();
+    }
+  });
+  socket.on('close', () => wsClients.delete(socket));
+  socket.on('error', () => wsClients.delete(socket));
+});
+
+// Periodic WebSocket ping frame (0x89) every 25s so proxies/Nginx never time out idle connections
+setInterval(() => {
+  const pingFrame = Buffer.from([0x89, 0x00]);
+  for (const client of wsClients) {
+    if (client.writable && !client.destroyed) {
+      try {
+        client.write(pingFrame);
+      } catch {
+        wsClients.delete(client);
+      }
+    } else {
+      wsClients.delete(client);
+    }
+  }
+}, 25000).unref();
+
+httpServer.listen(PORT, (err) => {
   if (err) {
     console.error(`Failed to bind Eatsnroots server on port ${PORT}:`, err.message);
     process.exit(1);
   }
-  console.log(`Eatsnroots LLP API server running on http://localhost:${PORT}`);
+  console.log(`Eatsnroots LLP API + WebSocket server running on http://localhost:${PORT}`);
 });

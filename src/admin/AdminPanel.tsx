@@ -258,7 +258,7 @@ const GROUP_ORDER: SidebarItem['group'][] = [
 ];
 
 export function AdminPanel() {
-  const { db, currentAdmin, setCurrentAdmin, pushToast } = useStore();
+  const { db, currentAdmin, setCurrentAdmin, pushToast, wsStatus } = useStore();
   const [activeMod, setActiveMod] = useState<AdminModuleKey>('dashboard');
   const [sidebarOpen, setSidebarOpen] = useState(false);
   const [navSearch, setNavSearch] = useState('');
@@ -562,12 +562,26 @@ export function AdminPanel() {
             </div>
 
             <div className="flex flex-wrap items-center gap-2 text-xs">
-              <span className="hidden md:inline-flex items-center gap-1.5 rounded-full border border-[#DECBA2] bg-[#F7EBCB] px-3 py-1.5 text-[11px] font-semibold text-[#263E24]">
+              <span
+                className={`hidden md:inline-flex items-center gap-1.5 rounded-full border px-3 py-1.5 text-[11px] font-semibold ${
+                  wsStatus === 'live'
+                    ? 'border-[#DECBA2] bg-[#F7EBCB] text-[#263E24]'
+                    : 'border-amber-300 bg-amber-50 text-amber-800'
+                }`}
+              >
                 <span className="relative flex h-2 w-2">
-                  <span className="absolute inline-flex h-full w-full animate-ping rounded-full bg-emerald-500 opacity-75" />
-                  <span className="relative inline-flex h-2 w-2 rounded-full bg-emerald-600" />
+                  <span
+                    className={`absolute inline-flex h-full w-full animate-ping rounded-full opacity-75 ${
+                      wsStatus === 'live' ? 'bg-emerald-500' : 'bg-amber-500'
+                    }`}
+                  />
+                  <span
+                    className={`relative inline-flex h-2 w-2 rounded-full ${
+                      wsStatus === 'live' ? 'bg-emerald-600' : 'bg-amber-600'
+                    }`}
+                  />
                 </span>
-                Shared DB Synced
+                {wsStatus === 'live' ? 'Live WebSocket Synced' : 'Reconnecting WS...'}
               </span>
 
               <span className="hidden xl:inline-flex items-center gap-1.5 rounded-full border border-[#DECBA2] bg-[#F7EBCB] px-3 py-1.5 text-[11px] font-medium text-[#6E5344]">
