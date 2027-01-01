@@ -35,25 +35,6 @@ import {
 import { buildWhatsAppLink } from '../lib/utils';
 import { assetUrl } from '../lib/assetUrl';
 
-const BRAND_PILLARS = [
-  {
-    title: 'Rooted',
-    desc: 'Honours Mithila heritage, regional craft & freshwater pond tradition.',
-  },
-  {
-    title: 'Wholesome',
-    desc: 'Everyday goodness communicated with warmth, honesty & clarity.',
-  },
-  {
-    title: 'Contemporary',
-    desc: 'Makes timeless Indian superfoods effortless for modern lifestyles.',
-  },
-  {
-    title: 'Expressive',
-    desc: 'Rich folk storytelling & earthy craft without visual clutter.',
-  },
-];
-
 export function HomePage() {
   const { db } = useStore();
   const [selectedCategory, setSelectedCategory] = useState<string>('all');
@@ -120,39 +101,67 @@ export function HomePage() {
                 across India, UK, USA &amp; Australia — traceable purity with zero middlemen.
               </p>
 
-              {/* Official 4 Brand Positioning Pillars — Staggered Entrance */}
-              <StaggerGrid className="mt-7 grid grid-cols-2 gap-3.5" stagger={0.07}>
-                {BRAND_PILLARS.map((pillar) => (
-                  <StaggerItem key={pillar.title}>
-                    <div className="mithila-frame-sm mithila-frame-hover h-full bg-[#FCF6E3] p-3.5">
-                      <p className="text-[11px] font-bold uppercase tracking-[0.16em] text-[#A94F32]">
-                        {pillar.title}
-                      </p>
-                      <p className="mt-1 text-xs leading-relaxed text-[#6E5344]">{pillar.desc}</p>
+              {/* Mithila Pond Circle Community Banner */}
+              <div className="mt-7 overflow-hidden rounded-2xl border border-[#D9A441]/30 bg-gradient-to-br from-[#263E24] via-[#21381F] to-[#192B18] p-5 sm:p-6 text-[#F7EBCB] shadow-lg">
+                <div className="flex flex-wrap items-center justify-between gap-3">
+                  <div className="flex items-center gap-3">
+                    <div className="flex -space-x-2.5">
+                      <img
+                        src={assetUrl('/images/journey-03-harvesting.jpg')}
+                        alt="Mithila pond farmer"
+                        className="h-9 w-9 rounded-full object-cover ring-2 ring-[#263E24]"
+                      />
+                      <img
+                        src={assetUrl('/images/journey-04-cleaning-drying.jpg')}
+                        alt="Makhana sun drying"
+                        className="h-9 w-9 rounded-full object-cover ring-2 ring-[#263E24]"
+                      />
+                      <img
+                        src={assetUrl('/images/about-farmers-portrait.jpg')}
+                        alt="Mithila farming family"
+                        className="h-9 w-9 rounded-full object-cover ring-2 ring-[#263E24]"
+                      />
+                      <span className="flex h-9 w-9 items-center justify-center rounded-full bg-[#D9A441] text-[10px] font-bold text-[#192B18] ring-2 ring-[#263E24]">
+                        +250
+                      </span>
                     </div>
-                  </StaggerItem>
-                ))}
-              </StaggerGrid>
+                    <div>
+                      <div className="flex items-center gap-1.5 text-[11px] font-bold uppercase tracking-[0.16em] text-[#D9A441]">
+                        <BrandLotusIcon className="h-3.5 w-4" tone="ivory" />
+                        <span>Mithila Pond Circle</span>
+                      </div>
+                      <p className="text-xs font-medium text-[#F7EBCB]/85">
+                        250+ Farming Families · Direct Harvest Community
+                      </p>
+                    </div>
+                  </div>
+                </div>
 
-              <div className="mt-8 flex flex-wrap items-center gap-3.5">
-                <a
-                  href={buildWhatsAppLink(
-                    db.settings.whatsappBusinessNumber,
-                    'Namaste Eats nRoots! I would like to join the Eats nRoots community & receive harvest updates.',
-                  )}
-                  target="_blank"
-                  rel="noreferrer"
-                  className="inline-flex items-center gap-2 rounded-full bg-[#A94F32] px-6 py-3.5 text-xs sm:text-sm font-semibold text-[#F7EBCB] shadow-sm transition-all duration-300 hover:-translate-y-0.5 hover:bg-[#263E24]"
-                >
-                  <MessageCircle className="h-4 w-4" />
-                  Join Our Community
-                </a>
-                <Link
-                  to="/about"
-                  className="inline-flex items-center gap-1.5 rounded-full border border-[#263E24]/35 bg-[#FCF6E3] px-6 py-3.5 text-xs sm:text-sm font-semibold text-[#263E24] transition-all duration-300 hover:-translate-y-0.5 hover:border-[#263E24] hover:bg-[#263E24] hover:text-[#F7EBCB]"
-                >
-                  Read Our Story <ArrowRight className="h-4 w-4" />
-                </Link>
+                <p className="mt-3.5 text-xs sm:text-sm leading-relaxed text-[#F7EBCB]/85">
+                  Receive seasonal Darbhanga &amp; Madhubani harvest dispatches, pond-to-popping
+                  stories, and first access to fresh-popped 6-Suta batches.
+                </p>
+
+                <div className="mt-5 flex flex-wrap items-center gap-3">
+                  <a
+                    href={buildWhatsAppLink(
+                      db.settings.whatsappBusinessNumber,
+                      'Namaste Eats nRoots! I would like to join the Eats nRoots Mithila Pond Circle community & receive harvest updates.',
+                    )}
+                    target="_blank"
+                    rel="noreferrer"
+                    className="inline-flex items-center gap-2 rounded-full bg-[#A94F32] px-5 py-2.5 text-xs sm:text-sm font-semibold text-[#F7EBCB] shadow-sm transition-all duration-300 hover:-translate-y-0.5 hover:bg-[#D9A441] hover:text-[#192B18]"
+                  >
+                    <MessageCircle className="h-4 w-4" />
+                    Join Our Community
+                  </a>
+                  <Link
+                    to="/about"
+                    className="inline-flex items-center gap-1.5 rounded-full border border-[#F7EBCB]/30 bg-[#F7EBCB]/10 px-5 py-2.5 text-xs sm:text-sm font-semibold text-[#F7EBCB] transition-all duration-300 hover:-translate-y-0.5 hover:bg-[#F7EBCB] hover:text-[#263E24]"
+                  >
+                    Read Our Story <ArrowRight className="h-4 w-4" />
+                  </Link>
+                </div>
               </div>
             </SectionReveal>
 

@@ -1,6 +1,5 @@
 import { useEffect, useRef, useState } from 'react';
 import { motion, AnimatePresence } from 'framer-motion';
-import { Play, Pause } from 'lucide-react';
 import { assetUrl } from '../lib/assetUrl';
 
 interface MakhanaStoryStage {
@@ -108,45 +107,17 @@ const MAKHANA_STORY_STAGES: MakhanaStoryStage[] = [
 export function EatsnRootsCommunityVideo({ customVideoUrl }: { customVideoUrl?: string }) {
   const customVideoRef = useRef<HTMLVideoElement>(null);
   const [idx, setIdx] = useState(0);
-  const [playing, setPlaying] = useState(true);
-  const [stageProgress, setStageProgress] = useState(0);
 
   const stage = MAKHANA_STORY_STAGES[idx] || MAKHANA_STORY_STAGES[0];
 
   // Continuous automatic progression from Stage 01 (Freshwater Pond) -> Stage 08 (Home Table) -> loops seamlessly!
   useEffect(() => {
-    if (customVideoUrl || !playing) return;
-
-    const startTime = performance.now();
-    const duration = stage.durationMs;
-    setStageProgress(0);
-
-    const interval = window.setInterval(() => {
-      const elapsed = performance.now() - startTime;
-      const pct = Math.min(100, (elapsed / duration) * 100);
-      setStageProgress(pct);
-      if (elapsed >= duration) {
-        window.clearInterval(interval);
-        setIdx((prev) => (prev + 1) % MAKHANA_STORY_STAGES.length);
-      }
-    }, 50);
-
-    return () => window.clearInterval(interval);
-  }, [idx, playing, customVideoUrl, stage.durationMs]);
-
-  function togglePlay() {
-    if (customVideoUrl && customVideoRef.current) {
-      if (customVideoRef.current.paused) {
-        customVideoRef.current.play().catch(() => {});
-        setPlaying(true);
-      } else {
-        customVideoRef.current.pause();
-        setPlaying(false);
-      }
-      return;
-    }
-    setPlaying((p) => !p);
-  }
+    if (customVideoUrl) return;
+    const timer = window.setTimeout(() => {
+      setIdx((prev) => (prev + 1) % MAKHANA_STORY_STAGES.length);
+    }, stage.durationMs);
+    return () => window.clearTimeout(timer);
+  }, [idx, customVideoUrl, stage.durationMs]);
 
   return (
     <div className="relative mx-auto w-full max-w-[530px] select-none">
@@ -210,7 +181,7 @@ export function EatsnRootsCommunityVideo({ customVideoUrl }: { customVideoUrl?: 
                   src={assetUrl(stage.src)}
                   alt={stage.subtitle}
                   initial={stage.motionFrom}
-                  animate={playing ? stage.motionTo : stage.motionFrom}
+                  animate={stage.motionTo}
                   transition={{ duration: stage.durationMs / 1000, ease: 'linear' }}
                   className="h-full w-full object-cover will-change-transform"
                 />
@@ -248,54 +219,6 @@ export function EatsnRootsCommunityVideo({ customVideoUrl }: { customVideoUrl?: 
               </motion.p>
             </AnimatePresence>
           </div>
-        )}
-      </div>
-
-      {/* Unclipped Minimal Play/Pause & Live Progress Stage Bars Below Blob */}
-      <div className="mt-5 flex items-center justify-center gap-3">
-        <button
-          type="button"
-          onClick={togglePlay}
-          className="flex h-8 w-8 items-center justify-center rounded-full border border-[#DECBA2] bg-[#FCF6E3] text-[#263E24] shadow-2xs hover:bg-[#263E24] hover:text-[#F7EBCB] transition-colors"
-          aria-label={playing ? 'Pause Makhana story film' : 'Play Makhana story film'}
-        >
-          {playing ? <Pause className="h-3.5 w-3.5" /> : <Play className="h-3.5 w-3.5 ml-0.5" />}
-        </button>
-
-        {!customVideoUrl && (
-          <div className="flex items-center gap-1.5">
-            {MAKHANA_STORY_STAGES.map((c, i) => {
-              const isActive = i === idx;
-              return (
-                <button
-                  key={c.id}
-                  type="button"
-                  onClick={() => {
-                    setIdx(i);
-                    setPlaying(true);
-                  }}
-                  title={c.step}
-                  aria-label={`Jump to ${c.step}`}
-                  className={`relative h-1.5 overflow-hidden rounded-full transition-all duration-300 ${
-                    isActive ? 'w-9 bg-[#4A2F24]/20' : 'w-2 bg-[#4A2F24]/25 hover:bg-[#263E24]'
-                  }`}
-                >
-                  {isActive && (
-                    <span
-                      className="absolute inset-y-0 left-0 rounded-full bg-[#A94F32]"
-                      style={{ width: `${stageProgress}%` }}
-                    />
-                  )}
-                </button>
-              );
-            })}
-          </div>
-        )}
-
-        {!customVideoUrl && (
-          <span className="text-[10px] font-bold uppercase tracking-wider text-[#6E5344]">
-            {String(idx + 1).padStart(2, '0')} / {String(MAKHANA_STORY_STAGES.length).padStart(2, '0')}
-          </span>
         )}
       </div>
     </div>
