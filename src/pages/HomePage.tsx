@@ -101,48 +101,38 @@ export function HomePage() {
                 across India, UK, USA &amp; Australia — traceable purity with zero middlemen.
               </p>
 
-              {/* Mithila Pond Circle Community Banner */}
-              <div className="mt-7 overflow-hidden rounded-2xl border border-[#D9A441]/30 bg-gradient-to-br from-[#263E24] via-[#21381F] to-[#192B18] p-5 sm:p-6 text-[#F7EBCB] shadow-lg">
-                <div className="flex flex-wrap items-center justify-between gap-3">
-                  <div className="flex items-center gap-3">
-                    <div className="flex -space-x-2.5">
-                      <img
-                        src={assetUrl('/images/journey-03-harvesting.jpg')}
-                        alt="Mithila pond farmer"
-                        className="h-9 w-9 rounded-full object-cover ring-2 ring-[#263E24]"
-                      />
-                      <img
-                        src={assetUrl('/images/journey-04-cleaning-drying.jpg')}
-                        alt="Makhana sun drying"
-                        className="h-9 w-9 rounded-full object-cover ring-2 ring-[#263E24]"
-                      />
-                      <img
-                        src={assetUrl('/images/about-farmers-portrait.jpg')}
-                        alt="Mithila farming family"
-                        className="h-9 w-9 rounded-full object-cover ring-2 ring-[#263E24]"
-                      />
-                      <span className="flex h-9 w-9 items-center justify-center rounded-full bg-[#D9A441] text-[10px] font-bold text-[#192B18] ring-2 ring-[#263E24]">
-                        +250
-                      </span>
-                    </div>
-                    <div>
-                      <div className="flex items-center gap-1.5 text-[11px] font-bold uppercase tracking-[0.16em] text-[#D9A441]">
-                        <BrandLotusIcon className="h-3.5 w-4" tone="ivory" />
-                        <span>Mithila Pond Circle</span>
-                      </div>
-                      <p className="text-xs font-medium text-[#F7EBCB]/85">
-                        250+ Farming Families · Direct Harvest Community
-                      </p>
-                    </div>
+              {/* Open-Air Mithila Community Invitation (No Box, No Clutter) */}
+              <div className="mt-8 border-t border-[#DECBA2]/80 pt-6">
+                <div className="flex flex-wrap items-center gap-3.5">
+                  <div className="flex -space-x-2.5">
+                    <img
+                      src={assetUrl('/images/journey-03-harvesting.jpg')}
+                      alt="Mithila pond farmer"
+                      className="h-10 w-10 rounded-full object-cover ring-2 ring-[#F7EBCB] shadow-xs"
+                    />
+                    <img
+                      src={assetUrl('/images/journey-04-cleaning-drying.jpg')}
+                      alt="Makhana sun drying"
+                      className="h-10 w-10 rounded-full object-cover ring-2 ring-[#F7EBCB] shadow-xs"
+                    />
+                    <img
+                      src={assetUrl('/images/about-farmers-portrait.jpg')}
+                      alt="Mithila farming family"
+                      className="h-10 w-10 rounded-full object-cover ring-2 ring-[#F7EBCB] shadow-xs"
+                    />
+                    <span className="flex h-10 w-10 items-center justify-center rounded-full bg-[#D9A441] text-[11px] font-bold text-[#192B18] ring-2 ring-[#F7EBCB] shadow-xs">
+                      +250
+                    </span>
                   </div>
+                  <p className="font-serif-display text-sm italic text-[#4A2F24]/90">
+                    250+ Mithila farming families ·{' '}
+                    <span className="not-italic font-sans text-xs font-semibold uppercase tracking-[0.14em] text-[#A94F32]">
+                      Direct Harvest Circle
+                    </span>
+                  </p>
                 </div>
 
-                <p className="mt-3.5 text-xs sm:text-sm leading-relaxed text-[#F7EBCB]/85">
-                  Receive seasonal Darbhanga &amp; Madhubani harvest dispatches, pond-to-popping
-                  stories, and first access to fresh-popped 6-Suta batches.
-                </p>
-
-                <div className="mt-5 flex flex-wrap items-center gap-3">
+                <div className="mt-5">
                   <a
                     href={buildWhatsAppLink(
                       db.settings.whatsappBusinessNumber,
@@ -150,17 +140,16 @@ export function HomePage() {
                     )}
                     target="_blank"
                     rel="noreferrer"
-                    className="inline-flex items-center gap-2 rounded-full bg-[#A94F32] px-5 py-2.5 text-xs sm:text-sm font-semibold text-[#F7EBCB] shadow-sm transition-all duration-300 hover:-translate-y-0.5 hover:bg-[#D9A441] hover:text-[#192B18]"
+                    className="group relative inline-flex items-center gap-3 overflow-hidden rounded-full bg-[#A94F32] px-7 py-3.5 text-sm font-semibold tracking-wide text-[#F7EBCB] shadow-[0_10px_28px_-8px_rgba(169,79,50,0.55)] transition-all duration-300 hover:-translate-y-0.5 hover:bg-[#263E24] hover:shadow-[0_14px_32px_-8px_rgba(38,62,36,0.5)]"
                   >
-                    <MessageCircle className="h-4 w-4" />
-                    Join Our Community
+                    <span
+                      aria-hidden="true"
+                      className="pointer-events-none absolute inset-0 -translate-x-full bg-gradient-to-r from-transparent via-[#D9A441]/25 to-transparent transition-transform duration-700 group-hover:translate-x-full"
+                    />
+                    <BrandLotusIcon className="relative h-4 w-4.5 transition-transform duration-300 group-hover:scale-110" tone="ivory" />
+                    <span className="relative">Join Our Community</span>
+                    <ArrowRight className="relative h-4 w-4 transition-transform duration-300 group-hover:translate-x-1" />
                   </a>
-                  <Link
-                    to="/about"
-                    className="inline-flex items-center gap-1.5 rounded-full border border-[#F7EBCB]/30 bg-[#F7EBCB]/10 px-5 py-2.5 text-xs sm:text-sm font-semibold text-[#F7EBCB] transition-all duration-300 hover:-translate-y-0.5 hover:bg-[#F7EBCB] hover:text-[#263E24]"
-                  >
-                    Read Our Story <ArrowRight className="h-4 w-4" />
-                  </Link>
                 </div>
               </div>
             </SectionReveal>
