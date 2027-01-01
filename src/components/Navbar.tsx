@@ -7,7 +7,6 @@ import {
   Menu,
   X,
   Phone,
-  MessageCircle,
 } from 'lucide-react';
 import { useStore } from '../context/StoreContext';
 import { assetUrl } from '../lib/assetUrl';
@@ -21,7 +20,6 @@ export function Navbar() {
     cartCount,
     setCartOpen,
     currentCustomer,
-    setWhatsappPreviewOpen,
   } = useStore();
   const [mobileOpen, setMobileOpen] = useState(false);
   const [announcementDismissed, setAnnouncementDismissed] = useState<boolean>(() => {
@@ -162,16 +160,6 @@ export function Navbar() {
               >
                 <Phone className="h-4 w-4" />
               </a>
-
-              <button
-                type="button"
-                onClick={() => setWhatsappPreviewOpen(true)}
-                aria-label="WhatsApp Concierge & Updates"
-                title="WhatsApp Concierge & Updates"
-                className="flex h-9 w-9 shrink-0 items-center justify-center rounded-full border border-[#DECBA2] bg-[#FCF6E3] text-[#263E24] transition-all duration-200 hover:-translate-y-0.5 hover:border-[#263E24] hover:bg-[#263E24] hover:text-[#F7EBCB]"
-              >
-                <MessageCircle className="h-4 w-4" />
-              </button>
 
               <Link
                 to="/account"

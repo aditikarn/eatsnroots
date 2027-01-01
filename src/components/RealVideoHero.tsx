@@ -1,6 +1,5 @@
 import { useEffect, useRef, useState } from 'react';
 import { AnimatePresence, motion, useScroll, useTransform } from 'framer-motion';
-import { Pause, Play } from 'lucide-react';
 import { useStore } from '../context/StoreContext';
 import { assetUrl } from '../lib/assetUrl';
 import { BrandValueStrip, MithilaHeritageBorder } from './BrandMotifs';
@@ -47,7 +46,6 @@ export function RealVideoHero() {
   const sectionRef = useRef<HTMLDivElement>(null);
   const videoRef = useRef<HTMLVideoElement>(null);
   const [activeIdx, setActiveIdx] = useState(0);
-  const [playing, setPlaying] = useState(true);
 
   const { scrollYProgress } = useScroll({
     target: sectionRef,
@@ -68,26 +66,12 @@ export function RealVideoHero() {
 
   // Auto-cycle smoothly across authentic Mithila pond & village chapters
   useEffect(() => {
-    if (customMp4 || !playing) return;
+    if (customMp4) return;
     const timer = window.setTimeout(() => {
       setActiveIdx((prev) => (prev + 1) % HERO_SLIDES.length);
     }, active.durationMs);
     return () => window.clearTimeout(timer);
-  }, [activeIdx, playing, customMp4, active.durationMs]);
-
-  function togglePlay() {
-    if (videoRef.current) {
-      if (videoRef.current.paused) {
-        videoRef.current.play().catch(() => {});
-        setPlaying(true);
-      } else {
-        videoRef.current.pause();
-        setPlaying(false);
-      }
-      return;
-    }
-    setPlaying((p) => !p);
-  }
+  }, [activeIdx, customMp4, active.durationMs]);
 
   return (
     <section className="relative overflow-hidden bg-[#263E24]">
@@ -140,7 +124,7 @@ export function RealVideoHero() {
                     src={assetUrl(active.src)}
                     alt={active.label}
                     initial={{ scale: 1.03, x: '-1%' }}
-                    animate={playing ? { scale: 1.12, x: '1%' } : { scale: 1.03, x: '-1%' }}
+                    animate={{ scale: 1.12, x: '1%' }}
                     transition={{ duration: active.durationMs / 1000, ease: 'linear' }}
                     style={{ filter: VIDEO_ENHANCE_FILTER }}
                     className="h-full w-full object-cover"
@@ -174,45 +158,6 @@ export function RealVideoHero() {
 
         {/* Right-Side 30% Curved Pond-Side Image Showcase (lg+) */}
         <HeroMithilaShowcase />
-
-        {/* Bottom-Left Live Video Chapter Controls */}
-        <motion.div
-          initial={{ opacity: 0, y: 12 }}
-          animate={{ opacity: 1, y: 0 }}
-          transition={{ duration: 0.7, delay: 0.45 }}
-          className="pointer-events-none absolute inset-x-0 bottom-4 z-20"
-        >
-          <div className="mx-auto flex max-w-7xl items-center justify-between px-5 sm:px-8 lg:pr-[34%]">
-            <div className="pointer-events-auto flex flex-nowrap items-center gap-1.5 sm:gap-2 overflow-x-auto">
-              <button
-                type="button"
-                onClick={togglePlay}
-                className="flex h-8 w-8 shrink-0 items-center justify-center rounded-full border border-[#F7EBCB]/45 bg-[#263E24]/70 text-[#F7EBCB] backdrop-blur-md hover:bg-[#F7EBCB] hover:text-[#263E24] transition-colors"
-                aria-label={playing ? 'Pause background video' : 'Play background video'}
-              >
-                {playing ? <Pause className="h-3.5 w-3.5" /> : <Play className="h-3.5 w-3.5 ml-0.5" />}
-              </button>
-              {!customMp4 &&
-                HERO_SLIDES.map((slide, i) => (
-                  <button
-                    key={slide.id}
-                    type="button"
-                    onClick={() => {
-                      setActiveIdx(i);
-                      setPlaying(true);
-                    }}
-                    className={`hidden sm:inline-block shrink-0 whitespace-nowrap rounded-full px-3 py-1.5 text-[11px] font-medium backdrop-blur-md transition-all ${
-                      i === activeIdx
-                        ? 'bg-[#F7EBCB] text-[#263E24] font-semibold'
-                        : 'bg-[#263E24]/65 text-[#F7EBCB]/90 hover:bg-[#263E24]/85'
-                    }`}
-                  >
-                    {slide.label}
-                  </button>
-                ))}
-            </div>
-          </div>
-        </motion.div>
       </div>
 
       {/* Official Page 06 Brand Iconography Strip (5 Single-Line Botanical Pillars) */}
