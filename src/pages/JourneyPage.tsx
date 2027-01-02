@@ -1,7 +1,7 @@
 import { useRef, useState } from 'react';
 import { Link } from 'react-router-dom';
 import { motion, useScroll, useSpring } from 'framer-motion';
-import { ArrowRight, Play, Quote } from 'lucide-react';
+import { Play, Quote } from 'lucide-react';
 import { useStore } from '../context/StoreContext';
 import { EditorialReveal } from '../components/EditorialMotion';
 import {
@@ -214,7 +214,7 @@ export function JourneyPage() {
                 to="/shop"
                 className="inline-flex items-center gap-2 rounded-full bg-[#A94F32] px-8 py-3.5 text-xs sm:text-sm font-semibold text-[#F7EBCB] shadow-md transition-all duration-300 hover:-translate-y-0.5 hover:bg-[#D9A441] hover:text-[#263E24]"
               >
-                Shop the Harvest <ArrowRight className="h-4 w-4" />
+                Shop the Harvest
               </Link>
               <Link
                 to="/factory"

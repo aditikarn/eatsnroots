@@ -1,5 +1,5 @@
 import { Link } from 'react-router-dom';
-import { HeartHandshake, Award, Target, Eye, Quote, ArrowRight } from 'lucide-react';
+import { HeartHandshake, Award, Target, Eye, Quote } from 'lucide-react';
 import { useStore } from '../context/StoreContext';
 import { EditorialReveal } from '../components/EditorialMotion';
 import {
@@ -211,7 +211,7 @@ export function AboutPage() {
                 to="/shop"
                 className="inline-flex items-center gap-2 rounded-full bg-[#A94F32] px-7 py-3.5 text-sm font-semibold text-[#F7EBCB] shadow-md transition-all duration-300 hover:-translate-y-0.5 hover:bg-[#D9A441] hover:text-[#263E24]"
               >
-                Shop Makhana Collection <ArrowRight className="h-4 w-4" />
+                Shop Makhana Collection
               </Link>
               <Link
                 to="/journey"

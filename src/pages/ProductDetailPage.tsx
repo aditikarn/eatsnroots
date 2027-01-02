@@ -320,7 +320,7 @@ export function ProductDetailPage() {
                 Ordering 50kg+ for retail, HoReCa, or private label?
               </span>
               <Link to="/wholesale" className="font-bold text-[#1E3A2F] underline">
-                Request Bulk Quote →
+                Request Bulk Quote
               </Link>
             </div>
           </div>

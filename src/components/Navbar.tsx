@@ -87,7 +87,7 @@ export function Navbar() {
                     to={announcement.ctaLink || '/shop'}
                     className="font-semibold text-[#D9A441] underline underline-offset-4 hover:text-[#F7EBCB] transition-colors"
                   >
-                    {announcement.ctaLabel} →
+                    {announcement.ctaLabel}
                   </Link>
                 )}
               </div>

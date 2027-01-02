@@ -1,7 +1,7 @@
 import { useState } from 'react';
 import { Link } from 'react-router-dom';
 import { AnimatePresence, motion } from 'framer-motion';
-import { Factory, Play, X, ShieldCheck, Award, CheckCircle2, ArrowRight } from 'lucide-react';
+import { Factory, Play, X, ShieldCheck, Award, CheckCircle2 } from 'lucide-react';
 import { useStore } from '../context/StoreContext';
 import { EditorialReveal } from '../components/EditorialMotion';
 import { MithilaHeritageBorder, FolkGeometryDivider } from '../components/BrandMotifs';
@@ -192,7 +192,7 @@ export function FactoryPage() {
               to="/wholesale"
               className="shrink-0 inline-flex items-center gap-2 rounded-full bg-[#A94F32] px-7 py-3.5 text-xs sm:text-sm font-semibold text-[#F7EBCB] shadow-sm transition-all duration-300 hover:-translate-y-0.5 hover:bg-[#263E24]"
             >
-              Request B2B Dossier <ArrowRight className="h-4 w-4" />
+              Request B2B Dossier
             </Link>
           </div>
         </SectionReveal>

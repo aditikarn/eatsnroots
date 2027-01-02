@@ -1,7 +1,6 @@
 import { useRef, useState } from 'react';
 import { Link } from 'react-router-dom';
 import {
-  ArrowRight,
   MessageCircle,
   Store,
   Package,
@@ -19,7 +18,6 @@ import { EatsnRootsCommunityVideo } from '../components/EatsnRootsCommunityVideo
 import { ProductCard } from '../components/ProductCard';
 import { MithilaStoryCard } from '../components/MithilaStoryCard';
 import { ScrollGrowingSideRoots } from '../components/ScrollGrowingSideRoots';
-import { FarmToTableVideoPlayer } from '../components/FarmToTableVideoPlayer';
 import {
   FolkGeometryDivider,
   MithilaHeritageBorder,
@@ -38,7 +36,6 @@ import { assetUrl } from '../lib/assetUrl';
 export function HomePage() {
   const { db } = useStore();
   const [selectedCategory, setSelectedCategory] = useState<string>('all');
-  const [showAllStages, setShowAllStages] = useState(false);
   const collectionRef = useRef<HTMLDivElement>(null);
 
   if (!db) return null;
@@ -51,11 +48,6 @@ export function HomePage() {
       ? activeProducts.filter((p) => p.featured).slice(0, 6)
       : activeProducts.filter((p) => p.categoryId === selectedCategory);
 
-  const publishedStages = [...db.journeyStages]
-    .filter((s) => s.published)
-    .sort((a, b) => a.order - b.order);
-
-  const visibleStages = showAllStages ? publishedStages : publishedStages.slice(0, 6);
   const publishedFactory = db.factoryMedia.filter((m) => m.published).slice(0, 4);
   const featuredReviews = db.reviews
     .filter((r) => r.status === 'Approved' && r.featuredOnHomepage)
@@ -148,7 +140,6 @@ export function HomePage() {
                     />
                     <BrandLotusIcon className="relative h-4 w-4.5 transition-transform duration-300 group-hover:scale-110" tone="ivory" />
                     <span className="relative">Join Our Community</span>
-                    <ArrowRight className="relative h-4 w-4 transition-transform duration-300 group-hover:translate-x-1" />
                   </a>
                 </div>
               </div>
@@ -213,7 +204,7 @@ export function HomePage() {
                   to="/shop"
                   className="inline-flex items-center gap-2 rounded-full border border-[#263E24] bg-[#FCF6E3] px-5 py-2.5 text-xs font-semibold text-[#263E24] transition-all duration-300 hover:-translate-y-0.5 hover:bg-[#263E24] hover:text-[#F7EBCB] shrink-0"
                 >
-                  View All Products <ArrowRight className="h-3.5 w-3.5" />
+                  View All Products
                 </Link>
               </div>
             </SectionReveal>
@@ -292,17 +283,8 @@ export function HomePage() {
                     to="/journey"
                     className="inline-flex items-center gap-2 rounded-full bg-[#263E24] px-6 py-3 text-xs font-semibold text-[#F7EBCB] transition-all duration-300 hover:-translate-y-0.5 hover:bg-[#A94F32]"
                   >
-                    Explore Full 11-Stage Timeline <ArrowRight className="h-3.5 w-3.5" />
+                    Explore Full 11-Stage Timeline
                   </Link>
-                  <button
-                    type="button"
-                    onClick={() => setShowAllStages((v) => !v)}
-                    className="rounded-full border border-[#A94F32] bg-[#FCF6E3] px-5 py-3 text-xs font-semibold text-[#A94F32] transition-all duration-300 hover:-translate-y-0.5 hover:bg-[#A94F32] hover:text-[#F7EBCB]"
-                  >
-                    {showAllStages
-                      ? 'Show Core 6 Highlights'
-                      : `Show All ${publishedStages.length} Stages`}
-                  </button>
                 </div>
               </SectionReveal>
 
@@ -319,43 +301,8 @@ export function HomePage() {
               </div>
             </div>
 
-            <FolkGeometryDivider className="my-12" />
-
-            {/* Clean Step-by-Step Visual Journey Cards — Staggered Cascade */}
-            <StaggerGrid
-              key={showAllStages ? 'all-11' : 'core-6'}
-              className="grid grid-cols-1 gap-6 sm:grid-cols-2 lg:grid-cols-3"
-              stagger={0.07}
-            >
-              {visibleStages.map((stage) => (
-                <StaggerItem key={stage.id}>
-                  <article className="group mithila-frame mithila-frame-hover h-full bg-[#FCF6E3] shadow-sm">
-                    <div className="relative aspect-[16/10] overflow-hidden bg-[#EFE0BA]">
-                      <img
-                        src={stage.image}
-                        alt={stage.title}
-                        loading="lazy"
-                        className="h-full w-full object-cover transition-transform duration-700 group-hover:scale-105"
-                      />
-                      <span className="absolute left-3.5 top-3.5 rounded-full bg-[#263E24]/92 px-3 py-1 text-[10px] font-bold tracking-wider uppercase text-[#F7EBCB]">
-                        Stage {String(stage.order).padStart(2, '0')} · {stage.phase}
-                      </span>
-                    </div>
-                    <div className="p-5">
-                      <h3 className="font-serif-display text-xl font-bold text-[#263E24] group-hover:text-[#A94F32] transition-colors">
-                        {stage.title}
-                      </h3>
-                      <p className="mt-1.5 text-xs leading-relaxed text-[#6E5344] line-clamp-3">
-                        {stage.description}
-                      </p>
-                    </div>
-                  </article>
-                </StaggerItem>
-              ))}
-            </StaggerGrid>
-
             {/* Informative Suta Size & Grading Guide on Subtle LOTUS REPEAT Linen */}
-            <SectionReveal className="mt-16 mithila-frame-lg bg-lotus-repeat p-7 sm:p-10 shadow-sm">
+            <SectionReveal className="mt-12 mithila-frame-lg bg-lotus-repeat p-7 sm:p-10 shadow-sm">
               <div className="grid grid-cols-1 items-center gap-8 lg:grid-cols-12">
                 <div className="lg:col-span-5">
                   <p className="text-xs font-bold uppercase tracking-[0.22em] text-[#A94F32]">
@@ -428,21 +375,6 @@ export function HomePage() {
         </section>
       )}
 
-      {/* ================= 5. REAL HD VIDEO: "FROM FARM TO YOUR TABLE" (PDF 2 A2 — 8 SCENES) ================= */}
-      {vis.video && (
-        <div id="farm-to-table-video">
-          <MithilaHeritageBorder variant="forest" />
-          <FarmToTableVideoPlayer
-            eyebrow={cms.farmToTableVideo.eyebrow}
-            title={cms.farmToTableVideo.title}
-            subtitle={cms.farmToTableVideo.subtitle}
-            customVideoUrl={cms.farmToTableVideo.customVideoUrl}
-            scenes={cms.farmToTableVideo.scenes}
-          />
-          <MithilaHeritageBorder variant="ivory" />
-        </div>
-      )}
-
       {/* ================= 6. WHOLESALE, PRIVATE LABEL & PACKAGING SHOWCASE (PDF 2 A4 + PDF 1 PAGE 13) ================= */}
       {vis.wholesale && (
         <section className="bg-floral-repeat py-20 sm:py-26">
@@ -495,7 +427,7 @@ export function HomePage() {
                     to="/wholesale"
                     className="inline-flex items-center gap-2 rounded-full bg-[#A94F32] px-7 py-3.5 text-xs sm:text-sm font-semibold text-[#F7EBCB] shadow-sm transition-all duration-300 hover:-translate-y-0.5 hover:bg-[#263E24]"
                   >
-                    Request a Bulk Quote <ArrowRight className="h-4 w-4" />
+                    Request a Bulk Quote
                   </Link>
                   <a
                     href={buildWhatsAppLink(
@@ -629,7 +561,7 @@ export function HomePage() {
                     to="/about"
                     className="inline-flex items-center gap-2 rounded-full bg-[#263E24] px-6 py-3 text-xs sm:text-sm font-semibold text-[#F7EBCB] transition-all duration-300 hover:-translate-y-0.5 hover:bg-[#A94F32]"
                   >
-                    Read Our Story <ArrowRight className="h-4 w-4" />
+                    Read Our Story
                   </Link>
                   <Link
                     to="/factory"

@@ -1,6 +1,6 @@
 import { useMemo, useRef, useState } from 'react';
 import { Link } from 'react-router-dom';
-import { Search, SlidersHorizontal, Heart, ArrowUpDown, ArrowRight, Package } from 'lucide-react';
+import { Search, SlidersHorizontal, Heart, ArrowUpDown, Package } from 'lucide-react';
 import { useStore } from '../context/StoreContext';
 import { ProductCard } from '../components/ProductCard';
 import { ScrollGrowingSideRoots } from '../components/ScrollGrowingSideRoots';
@@ -219,7 +219,7 @@ export function ShopPage() {
                   to="/wholesale"
                   className="font-semibold text-[#A94F32] underline underline-offset-4 hover:text-[#263E24] transition-colors"
                 >
-                  Looking for 50kg+ Bulk / Export Sacks? Visit Wholesale Catalogue →
+                  Looking for 50kg+ Bulk / Export Sacks? Visit Wholesale Catalogue
                 </Link>
               </div>
             </div>
@@ -293,7 +293,7 @@ export function ShopPage() {
               to="/wholesale"
               className="shrink-0 inline-flex items-center gap-2 rounded-full bg-[#263E24] px-7 py-3.5 text-xs sm:text-sm font-semibold text-[#F7EBCB] shadow-sm transition-all duration-300 hover:-translate-y-0.5 hover:bg-[#A94F32]"
             >
-              Explore Wholesale &amp; Bulk <ArrowRight className="h-4 w-4" />
+              Explore Wholesale &amp; Bulk
             </Link>
           </div>
         </SectionReveal>

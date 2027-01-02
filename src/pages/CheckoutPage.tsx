@@ -14,7 +14,6 @@ import {
   XCircle,
   RefreshCw,
   FileText,
-  ArrowRight,
   MessageCircle,
 } from 'lucide-react';
 import { useStore } from '../context/StoreContext';
@@ -304,7 +303,7 @@ export function CheckoutPage() {
                 to={`/track-order?id=${completedOrder.id}`}
                 className="inline-flex items-center gap-2 rounded-full border border-[#1E3A2F] px-6 py-3 text-sm font-semibold text-[#1E3A2F] hover:bg-[#EFE7D8]"
               >
-                Track Live Order Status <ArrowRight className="h-4 w-4" />
+                Track Live Order Status
               </Link>
             </div>
           </div>

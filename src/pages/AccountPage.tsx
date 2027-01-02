@@ -302,7 +302,7 @@ export function AccountPage() {
                             to={`/track-order?id=${ord.id}`}
                             className="font-semibold text-[#A94F32] underline decoration-[#D9A441] underline-offset-2 hover:text-[#263E24]"
                           >
-                            Open Full Track Order Page →
+                            Open Full Track Order Page
                           </Link>
                           <span className="text-sm font-bold text-[#263E24]">
                             Total: {formatMoney(ord.totalINR, ord.currency, rates)}

@@ -52,96 +52,100 @@ export function ProductCard({ product }: { product: Product }) {
 
   return (
     <article className="group mithila-frame mithila-frame-hover flex h-full flex-col bg-[#FCF6E3] shadow-sm">
-      {/* Studio Product Photography Frame — Edge-to-Edge Inside Inner Madhubani Ink Line */}
+      {/* Studio Product Photography Frame + Non-Overlapping Title Strip Inside Image Block */}
       <div
         ref={photoStageRef}
         data-product-stage={product.id}
-        className="relative aspect-[4/4] w-full overflow-hidden bg-[#EFE0BA]"
+        className="flex flex-col overflow-hidden bg-[#EFE0BA]"
       >
-        <Link to={`/product/${product.slug}`} className="block h-full w-full">
-          <img
-            src={product.images[0]}
-            alt={product.name}
-            loading="lazy"
-            className="h-full w-full object-cover transition-transform duration-700 ease-out group-hover:scale-105"
-          />
-          {secondaryImg !== product.images[0] && (
+        <div className="relative h-44 sm:h-48 w-full overflow-hidden">
+          <Link to={`/product/${product.slug}`} className="block h-full w-full">
             <img
-              src={secondaryImg}
-              alt={`${product.name} detail`}
+              src={product.images[0]}
+              alt={product.name}
               loading="lazy"
-              className="absolute inset-0 h-full w-full object-cover opacity-0 transition-all duration-700 ease-out group-hover:scale-105 group-hover:opacity-100"
+              className="h-full w-full object-cover transition-transform duration-700 ease-out group-hover:scale-105"
             />
+            {secondaryImg !== product.images[0] && (
+              <img
+                src={secondaryImg}
+                alt={`${product.name} detail`}
+                loading="lazy"
+                className="absolute inset-0 h-full w-full object-cover opacity-0 transition-all duration-700 ease-out group-hover:scale-105 group-hover:opacity-100"
+              />
+            )}
+          </Link>
+
+          {/* Quiet Official Terracotta/Ivory Badge */}
+          {product.badge && (
+            <span className="absolute left-3 top-3 rounded-full border border-[#DECBA2] bg-[#F7EBCB]/95 px-2.5 py-0.5 text-[10px] font-bold tracking-wider uppercase text-[#A94F32] shadow-2xs backdrop-blur-xs">
+              {product.badge}
+            </span>
           )}
-        </Link>
 
-        {/* Quiet Official Terracotta/Ivory Badge */}
-        {product.badge && (
-          <span className="absolute left-3.5 top-3.5 rounded-full border border-[#DECBA2] bg-[#F7EBCB]/95 px-3 py-1 text-[10px] font-bold tracking-wider uppercase text-[#A94F32] shadow-2xs backdrop-blur-xs">
-            {product.badge}
-          </span>
-        )}
+          {/* Live In-Bag Counter Pill (appears cleanly once product is added) */}
+          {inBagQty > 0 && (
+            <span
+              data-in-bag-badge={product.id}
+              className="absolute bottom-2.5 left-3 rounded-full border border-[#D9A441]/70 bg-[#263E24]/92 px-2.5 py-0.5 text-[10.5px] font-bold text-[#F7EBCB] shadow-xs backdrop-blur-xs"
+            >
+              {inBagQty} in bag
+            </span>
+          )}
 
-        {/* Live In-Bag Counter Pill (appears cleanly once product is added) */}
-        {inBagQty > 0 && (
-          <span
-            data-in-bag-badge={product.id}
-            className="absolute bottom-3 left-3.5 rounded-full border border-[#D9A441]/70 bg-[#263E24]/92 px-2.5 py-0.5 text-[10.5px] font-bold text-[#F7EBCB] shadow-xs backdrop-blur-xs"
-          >
-            {inBagQty} in bag
-          </span>
-        )}
+          {/* Top-Right Action Pills: Wishlist + Quick View */}
+          <div className="absolute right-3 top-3 flex flex-col gap-1.5">
+            <button
+              type="button"
+              onClick={() => toggleWishlist(product.id)}
+              className={`flex h-7.5 w-7.5 items-center justify-center rounded-full shadow-2xs transition-colors ${isWishlisted
+                ? 'bg-[#A94F32] text-[#F7EBCB]'
+                : 'bg-[#F7EBCB]/92 text-[#263E24] hover:bg-[#FCF6E3]'
+                }`}
+              aria-label="Save to wishlist"
+              title="Save to wishlist"
+            >
+              <Heart className={`h-3.5 w-3.5 ${isWishlisted ? 'fill-[#F7EBCB]' : ''}`} />
+            </button>
 
-        {/* Top-Right Action Pills: Wishlist + Quick View */}
-        <div className="absolute right-3.5 top-3.5 flex flex-col gap-2">
-          <button
-            type="button"
-            onClick={() => toggleWishlist(product.id)}
-            className={`flex h-8 w-8 items-center justify-center rounded-full shadow-2xs transition-colors ${isWishlisted
-              ? 'bg-[#A94F32] text-[#F7EBCB]'
-              : 'bg-[#F7EBCB]/92 text-[#263E24] hover:bg-[#FCF6E3]'
-              }`}
-            aria-label="Save to wishlist"
-            title="Save to wishlist"
-          >
-            <Heart className={`h-3.5 w-3.5 ${isWishlisted ? 'fill-[#F7EBCB]' : ''}`} />
-          </button>
+            <button
+              type="button"
+              data-quick-view-btn={product.id}
+              onClick={() => setQuickViewProduct(product)}
+              className="flex h-7.5 w-7.5 items-center justify-center rounded-full bg-[#F7EBCB]/92 text-[#263E24] shadow-2xs transition-colors hover:bg-[#263E24] hover:text-[#F7EBCB]"
+              aria-label={`Quick view ${product.name}`}
+              title="Quick View"
+            >
+              <Eye className="h-3.5 w-3.5" />
+            </button>
+          </div>
+        </div>
 
-          <button
-            type="button"
-            data-quick-view-btn={product.id}
-            onClick={() => setQuickViewProduct(product)}
-            className="flex h-8 w-8 items-center justify-center rounded-full bg-[#F7EBCB]/92 text-[#263E24] shadow-2xs transition-colors hover:bg-[#263E24] hover:text-[#F7EBCB]"
-            aria-label={`Quick view ${product.name}`}
-            title="Quick View"
-          >
-            <Eye className="h-3.5 w-3.5" />
-          </button>
+        {/* Product Title Docked Cleanly Below Photo (Zero Photo Overlap) */}
+        <div className="border-t border-[#DECBA2]/80 bg-[#FCF6E3] px-4 pt-2.5 pb-1.5">
+          <div className="flex items-center justify-between text-[10.5px]">
+            <span className="truncate font-semibold text-[#A94F32]">{product.grade}</span>
+            <span className="ml-2 inline-flex shrink-0 items-center gap-1 font-semibold text-[#4A2F24]">
+              <Star className="h-3 w-3 fill-[#D9A441] text-[#D9A441]" />
+              {product.rating.toFixed(1)}
+            </span>
+          </div>
+          <Link to={`/product/${product.slug}`} className="mt-0.5 block">
+            <h3 className="font-serif-display text-base sm:text-[17px] font-bold leading-snug text-[#263E24] transition-colors group-hover:text-[#A94F32] line-clamp-1">
+              {product.name}
+            </h3>
+          </Link>
         </div>
       </div>
 
-      {/* Warm Uncoated Ivory Product Info Body */}
-      <div className="flex flex-1 flex-col bg-[#FCF6E3] px-5 pt-5 pb-4">
-        <div className="flex items-center justify-between text-[11px]">
-          <span className="font-semibold text-[#A94F32]">{product.grade}</span>
-          <span className="inline-flex items-center gap-1 font-semibold text-[#4A2F24]">
-            <Star className="h-3 w-3 fill-[#D9A441] text-[#D9A441]" />
-            {product.rating.toFixed(1)}
-          </span>
-        </div>
-
-        <Link to={`/product/${product.slug}`} className="mt-1.5 block">
-          <h3 className="font-serif-display text-xl font-bold leading-snug text-[#263E24] transition-colors group-hover:text-[#A94F32]">
-            {product.name}
-          </h3>
-        </Link>
-
-        <p className="mt-1 text-xs leading-relaxed text-[#6E5344] line-clamp-2">
+      {/* Compact Tagline + Weight Pills */}
+      <div className="flex flex-1 flex-col bg-[#FCF6E3] px-4 pt-0.5 pb-3">
+        <p className="text-[11.5px] leading-snug text-[#6E5344] line-clamp-1">
           {product.tagline}
         </p>
 
         {/* Weight Pills */}
-        <div className="mt-auto flex flex-wrap gap-1.5 pt-4">
+        <div className="mt-auto flex flex-wrap gap-1.5 pt-2.5">
           {product.variants.map((v) => {
             const active = v.id === variant.id;
             return (
@@ -149,7 +153,7 @@ export function ProductCard({ product }: { product: Product }) {
                 key={v.id}
                 type="button"
                 onClick={() => setSelectedVariantId(v.id)}
-                className={`rounded-full px-3 py-1 text-[11px] font-semibold transition-all ${active
+                className={`rounded-full px-2.5 py-0.5 text-[11px] font-semibold transition-all ${active
                   ? 'bg-[#263E24] text-[#F7EBCB]'
                   : 'border border-[#DECBA2] bg-[#F7EBCB] text-[#4A2F24] hover:border-[#A94F32]'
                   }`}
@@ -164,7 +168,7 @@ export function ProductCard({ product }: { product: Product }) {
       {/* Botanical Makhana Blossom & Olive Leaf Price & CTA Plinth (Design 5) */}
       <div
         data-price-box={product.id}
-        className="enr-blossom-plinth relative overflow-hidden px-7 pt-7 pb-6 sm:px-8 sm:pt-7 sm:pb-7"
+        className="enr-blossom-plinth relative overflow-hidden px-5 pt-5 pb-4 sm:px-6 sm:pt-5 sm:pb-4.5"
       >
         {/* Top Olive & Antique Gold Twin-Leaf Botanical Divider + Hover Shimmer Rail */}
         <div
